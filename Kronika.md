@@ -116,13 +116,19 @@ W lipcu 1897 roku majątek wystawiono na sprzedaż. Miał dobre budynki, około
 
 Czy ktoś coś wtedy kupił? Nie wiadomo. Gamp w każdym razie nie wyjechał. Trzy tygodnie po tym terminie znów szukał pracownika. W sierpniu 1899 roku chciał zatrudnić starszego inspektora do pilnowania ludzi, za 250 marek rocznie. W maju 1900 roku potrzebna była starsza dziewczyna albo niania do czworga małych dzieci. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_199_264684/page/n6/mode/1up) [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n10/mode/1up) [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201/page/n11/mode/1up)
 
-Imię poznajemy z księgi adresowej z 1903 roku. Właścicielem był Traugott Gamp. Majątek miał 425 hektarów, w tym 384 hektary pól, 35 hektarów pastwisk i tylko 5 hektarów lasu. W stajniach i oborach naliczono 28 koni, 80 sztuk bydła, 500 owiec i 40 świń. Sześć lat wcześniej na sprzedaż wystawiono przeszło 430 hektarów, więc prawie cała ziemia nadal była w jednym ręku. Mniej było tylko lasu. Od kiedy Gamp tu gospodarował i kto przyszedł po nim, nie wiadomo. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+Imię poznajemy z księgi adresowej z 1903 roku. Właścicielem był Traugott Gamp. Majątek miał 425 hektarów, w tym 384 hektary pól, 35 hektarów pastwisk i tylko 5 hektarów lasu. W stajniach i oborach naliczono 28 koni, 80 sztuk bydła, 500 owiec i 40 świń. Sześć lat wcześniej na sprzedaż wystawiono przeszło 430 hektarów, więc prawie cała ziemia nadal była w jednym ręku. Mniej było tylko lasu. Od kiedy Gamp tu gospodarował, nie wiadomo. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 ![Traugott Gamp i jego majątek](assets/adr03.webp)
 
 Księga adresowa z 1903 r., s. 144 i 145. Złożono nagłówki tabeli i wiersz Marienhof z obu stron. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 Latem 1899 roku majątek znalazł się na skraju ćwiczeń artylerii. 15 lipca 36. pułk artylerii polowej strzelał ostrą amunicją między Trabehn, Hammerstein, Falkenwalde a Marienhof, w stronę poligonu. Od szóstej do dziewiątej rano nie wolno było wchodzić na pola ani na drogi łączące te miejscowości. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
+
+### 450 000 marek pod choinkę
+
+Kolejnym znanym właścicielem był Splettstößer. Znamy go z jednej wiadomości, tej, w której się z majątkiem żegnał. 22 grudnia 1912 roku pisano z Czarnego, że sprzedał dobra Marienhof, położone około czterech kilometrów od miasta. Zapłacono 450 000 marek. Kupił je Kumm z Bydgoszczy, człowiek żyjący z kapitału. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
+
+W gazecie stoi, że majątek miał 17 000 mórg. To byłoby ponad cztery tysiące hektarów. Zecer najpewniej dołożył jedno zero. W ogłoszeniu z 1897 roku ziemi było około 1700 mórg, a w 1903 roku 425 hektarów, czyli mniej więcej tyle samo. Nie ustaliliśmy, kiedy majątek trafił do Splettstößera i czy dostał go prosto od Gampa. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up) [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up) [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 ### Siedemdziesiąty czwarty Marienhof
 
@@ -191,6 +197,12 @@ S. 18. W górnym wycinku wiersz gminy, w dolnym nazwy miejscowości. Rok 1930 
 ### Wojna i ślad w archiwum
 
 Dla gminy Falkenwalde odnotowano 419 osób w 1933 i 376 w 1939 roku. Opracowanie gminy Czarne wspomina jeńców Stalagu II B Hammerstein pracujących w Sokolu w latach 1939–1942 oraz późniejszą pracę przymusową. Nie ustaliliśmy, czy i kogo kierowano stamtąd do samego Marienhof. [13](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [1](https://czarne.pl/solectwo-sokole.html)
+
+Rodzina Kumma trzymała majątek jeszcze trzydzieści lat po zakupie. W książce telefonicznej z 1942 roku pod numerem 318 w sieci Czarnego zapisano *Kumm’sche Erben, Marienhof*, czyli spadkobierców Kumma. Sam nabywca najpewniej już nie żył. [85](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1068/mode/1up) [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
+
+![Numer 318, Marienhof](assets/tel42.webp)
+
+S. 1043 książki telefonicznej z 1942 r. W środku wpis Kumm’sche Erben. [85](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1068/mode/1up)
 
 Na początku 1945 roku Falkenwalde podlegało jeszcze urzędowi w Krzemieniewie i sądowi w Czarnem. W niemieckim wykazie powojennej dokumentacji dawnych społeczności oznaczono jedną listę mieszkańców dla Falkenwalde. Dopiero jej lektura może wyjaśnić, czy wyodrębniono na niej domy Marienhof. [15](https://www.territorial.de/pommern/schlocha/gem1945.htm) [16](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
@@ -499,6 +511,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1910** — Urząd stanu cywilnego w Czarnem. [9](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+**XII 1912** — Splettstößer sprzedaje majątek Kummowi za 450 000 marek. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
+
 **1912–1913** — Dwa tomy leksykonu prowadzą do majątku. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033)
 
 **1925** — Trzy miejscowości pod numerem 25. [10](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
@@ -508,6 +522,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1935** — Na arkuszu Hammerstein widać dojazd do podwórza. [14](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
 
 **1939–1945** — Świadectwa pracy przymusowej w sąsiednim Sokolu. [1](https://czarne.pl/solectwo-sokole.html)
+
+**1942** — Majątek w rękach spadkobierców Kumma. [85](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1068/mode/1up)
 
 **1945–1950** — Marianów i Sokole I. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16)
 
@@ -601,6 +617,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Wdowa Bartelsche** — Wpis w katastrze dla Falckenwalde
 
 **Traugott Gamp** — Właściciel Marienhof · 1894–1903
+
+**Splettstößer** — Właściciel Marienhof · do 1912
+
+**Kumm z Bydgoszczy** — Właściciel Marienhof · od 1912
 
 **Karl Gehrke** — Nauczyciel w sąsiednim Sokolu
 
@@ -961,6 +981,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [Ernst Petersen, Die frühgermanische Kultur in Ostdeutschland und Polen, 1929 r.](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up) · DE  
    S. 145–146, załącznik 22, poz. 21. Żelazne szczypczyki z Marienhof. — Odczyt ze skanu · XII 2026
+
+85. [Reichstelefonbuch, t. III, 1942, sieć Hammerstein](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1068/mode/1up) · DE  
+   S. 1043. Numer 318, Kumm’sche Erben, Marienhof. — Odczyt ze skanu · XII 2026
+
+86. [„Die Presse”, Toruń, nr 302, grudzień 1912 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up) · DE  
+   Obraz 5, wiadomość z Hammerstein z 22 grudnia. Splettstößer sprzedaje Marienhof Kummowi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
