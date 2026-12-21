@@ -50,7 +50,7 @@ W rejestrze poborowym z 1570 roku przy Falckenwalde widnieje ponownie 80 łan�
 
 ![Cztery nazwy obok siebie](assets/pobor.jpg)
 
-Rejestr poboru, s. 230. Pod Falckenwalde widać też dawne nazwy Nadziejewa, Domisławia i Wyczech. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+Rejestr poboru, s. 230. Pod Falckenwalde widać też dawne nazwy Nadziejewa, Domisławia i Raciniewa. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 ### Rodziny z okolicy w XVIII wieku
 
