@@ -32,6 +32,18 @@ Autorzy objaśnień do mapy Okonka zwracają uwagę na skupisko stanowisk archeo
 
 S. 42. Położenie obu stanowisk podano względem różnych wsi. Zdjęcie u góry całej strony dotyczy innego miejsca. [32](https://bazadata.pgi.gov.pl/data/mgsp/txt/mgsp0199.pdf#page=38)
 
+### Urna z nosem
+
+W niemieckim leksykonie prehistorii z lat dwudziestych XX wieku jest zdjęcie szerokiego glinianego naczynia z pokrywką. Na szyjce sterczy wydatny nos. Oczu ani ust na zdjęciu nie widać. Podpis wymienia Marienhof w powiecie człuchowskim. Naczynie przechowywano w muzeum w Gdańsku. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up)
+
+![Naczynie z Marienhof](assets/urna.webp)
+
+Tablica 117 leksykonu Maxa Eberta. Na szyjce, tuż pod pokrywką, widać nos. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up)
+
+Takie popielnice z zaznaczoną twarzą należą do kultury pomorskiej z wczesnej epoki żelaza. Z Marienhof pochodziły też żelazne szczypczyki o szerokich końcach. Archeolog Ernst Petersen, który je spisał, odesłał do sprawozdania gdańskiego muzeum za 1902 rok, strona 33. Tam najpewniej opisano okoliczności odkrycia. Do samego sprawozdania jeszcze nie dotarliśmy. [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up)
+
+Marienhof to dawna nazwa Kijna i innej miejscowości o tej nazwie w powiecie człuchowskim nie znaleźliśmy. Najpewniej więc oba przedmioty wydobyto z tutejszej ziemi, za czasów, gdy majątek należał do Gampa. Miejsca wykopu nie znamy, nie wiemy też, czy zabytki przetrwały wojnę. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up) [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up) [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+
 ### Krzew na granicy pól
 
 21 marca 1363 roku Johannes otrzymał przywilej dotyczący 80 włók w Valkenwalde, dzisiejszym Sokolu. Pół wieku później Henryk von Plauen nadał Mokrzenicę mieszkańcom Czarnego. Dokument z 1413 roku prowadzi czytelnika od ujścia strugi do Gwdy w górę jej biegu. Dalej mija ciernisty krzew i doprowadza do miejsca, gdzie stykały się granice Sokola, Mokrzenicy i Sierpowa. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -72,6 +84,10 @@ S. 130. Przy Falkenwalde widnieje określenie Dorf. Urzędy i parafie pomagają
 
 S. 131. Po powierzchni podano wszystkie budynki, budynki mieszkalne i liczbę ludności. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
+### Spis, w którym brakuje Marienhof
+
+Dziesięć lat przed Jacobsonem wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Oba należały do dóbr Hammerstein. Pod literą M nie ma Marienhof. Być może majątku jeszcze nie założono, ale redaktor mógł też pominąć małą osadę albo doliczyć ją do sąsiadów. Pewne jest, że w 1885 roku Marienhof już istniał. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
 ### 1 grudnia 1885 roku
 
 W spisie z tego dnia gmina wiejska Falkenwalde ma numer 25. Jej 1934 hektary zamieszkiwało 364 ludzi, po równo kobiet i mężczyzn. Urzędnicy naliczyli 42 domy i 66 gospodarstw domowych. Numer 25 powtórzyli u dołu prawej strony. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -87,6 +103,26 @@ S. 159. Poniżej wiersza całej gminy pokazujemy osobno przypis nr 25 z danymi 
 Z 42 domów cztery przypadały na Kijno i sześć na Mokrzenicę. Po odjęciu obu skupisk zostają 32 domy i 236 osób. W Kijnie na budynek mieszkalny wypadało średnio ponad siedemnaście osób. Liczby rodzin ani izb w tych domach spis tutaj nie podaje. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 W księdze gości dawnego powiatu Schlochau w 2006 roku pojawiło się pytanie o rodziców Karla Dumkego, urodzonego według autora wpisu w listopadzie 1885 roku w Falkenwalde. Data i dokładne miejsce urodzenia wymagają sprawdzenia w metryce. W opowieści wracamy do tego śladu w rozdziale „Miesiąc przed spisem”. [55](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+
+### Gospodarz nazwiskiem Gamp
+
+Spisy liczą mieszkańców, ale nie mówią, do kogo należał majątek. Nazwisko właściciela przyniosły drobne ogłoszenia w grudziądzkiej gazecie „Der Gesellige”. W marcu 1894 roku Gamp z Marienhof koło Hammerstein szukał młodego człowieka, który chciał nauczyć się gospodarowania. Dawał bezpłatne utrzymanie i miejsce przy rodzinie, ale bez prania. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_055_246728/page/n10/mode/1up)
+
+W lipcu 1897 roku majątek wystawiono na sprzedaż. Miał dobre budynki, około 1600 mórg ziemi ornej i pastwisk oraz mniej więcej 100 mórg lasu. W przeliczeniu na dzisiejsze miary to przeszło 430 hektarów. Całość albo pojedyncze działki można było kupić bez licytacji, a część ceny spłacać przez kilka lat. Na rozmowy zaproszono chętnych w środę 4 sierpnia od dziewiątej rano, prosto na podwórze Marienhof. Sprzedażą zajmował się H. Reichmann z Landsberga nad Wartą, dzisiejszego Gorzowa Wielkopolskiego. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
+
+![Marienhof na sprzedaż](assets/gamp97.webp)
+
+28 lipca 1897 r. Podano obszar, warunki zapłaty i termin spotkania na podwórzu majątku. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
+
+Czy ktoś coś wtedy kupił? Nie wiadomo. Gamp w każdym razie nie wyjechał. Trzy tygodnie po tym terminie znów szukał pracownika. W sierpniu 1899 roku chciał zatrudnić starszego inspektora do pilnowania ludzi, za 250 marek rocznie. W maju 1900 roku potrzebna była starsza dziewczyna albo niania do czworga małych dzieci. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_199_264684/page/n6/mode/1up) [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n10/mode/1up) [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201/page/n11/mode/1up)
+
+Imię poznajemy z księgi adresowej z 1903 roku. Właścicielem był Traugott Gamp. Majątek miał 425 hektarów, w tym 384 hektary pól, 35 hektarów pastwisk i tylko 5 hektarów lasu. W stajniach i oborach naliczono 28 koni, 80 sztuk bydła, 500 owiec i 40 świń. Sześć lat wcześniej na sprzedaż wystawiono przeszło 430 hektarów, więc prawie cała ziemia nadal była w jednym ręku. Mniej było tylko lasu. Od kiedy Gamp tu gospodarował i kto przyszedł po nim, nie wiadomo. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+
+![Traugott Gamp i jego majątek](assets/adr03.webp)
+
+Księga adresowa z 1903 r., s. 144 i 145. Złożono nagłówki tabeli i wiersz Marienhof z obu stron. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+
+Latem 1899 roku majątek znalazł się na skraju ćwiczeń artylerii. 15 lipca 36. pułk artylerii polowej strzelał ostrą amunicją między Trabehn, Hammerstein, Falkenwalde a Marienhof, w stronę poligonu. Od szóstej do dziewiątej rano nie wolno było wchodzić na pola ani na drogi łączące te miejscowości. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
 ### Siedemdziesiąty czwarty Marienhof
 
@@ -196,7 +232,7 @@ Rozstrzygają sąsiedzi. Kujanki przypisano do gminy Kramsk i urzędu stanu cyw
 
 ### Jak zmieniały się granice
 
-W 1954 roku gromada Sokole weszła w skład nowej gromady Sierpowo. W 1971 połączono obszary gromad Sierpowo i Wyczechy w gromadę Czarne. W grudniu 1972 roku Sokole znalazło się w wykazie sołectw tworzących gminę Czarne. Akty te pozwalają śledzić okolicę, ale nie rozstrzygają, kiedy Kijno dostało własnego sołtysa. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [22](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+W 1954 roku gromada Sokole weszła w skład nowej gromady Sierpowo. W 1971 połączono obszary gromad Sierpowo i Wyczechy w gromadę Czarne. W grudniu 1972 roku Sokole znalazło się w wykazie sołectw tworzących gminę Czarne. Własne sołectwo Kijno otrzymało dopiero w 1995 roku. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [22](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 ![Rada w Sierpowie](assets/gr3.jpg)
 
@@ -331,7 +367,9 @@ Z 2016 roku pochodzi jeszcze inny ślad wiejskiego święta. Na stronie sołect
 
 ### Kiedy Kijno miało już własnego sołtysa
 
-W październiku 1994 roku miejscowa gazeta wyliczyła osiem sołectw. Kijna na tej liście brakuje. Brakuje także Sokola, choć znamy je z wcześniejszego urzędowego wykazu. Trudno więc traktować prasowe wyliczenie jako pełny spis. Osiem lat później relacja z zawodów w Domisławiu daje nam pewniejszy punkt zaczepienia. W 2002 roku reporter pisał już osobno o sołtysie Kijna. [66](https://bibliotekacyfrowa.eu/Content/27362/29327-0001.pdf#page=7) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [48](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8)
+W październiku 1994 roku miejscowa gazeta wyliczyła osiem sołectw. Kijna na tej liście brakuje. Brakuje także Sokola, choć znamy je z wcześniejszego urzędowego wykazu. Trudno więc traktować prasowe wyliczenie jako pełny spis. [66](https://bibliotekacyfrowa.eu/Content/27362/29327-0001.pdf#page=7) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+Odpowiedź przyniosło lato następnego roku. Wiosną 1995 roku mieszkańcy Kijna złożyli wniosek o własne sołectwo. Poparło go zebranie ogólne sołectwa Sokole, a Rada Miejska podjęła uchwałę. 5 lipca gazeta podała, że sołectwo Sokole podzielono na dwa i gmina ma ich odtąd dziesięć. Daty samej uchwały nie zapisano. W 2002 roku w relacji z zawodów w Domisławiu osobno wspomniano już sołtysa Kijna. [74](https://bibliotekacyfrowa.eu/Content/29495/29578-0001.pdf#page=6) [48](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8)
 
 Rada Miejska w Czarnem przyjęła w 2007 roku osobny statut dla Kijna. Załącznik szósty zamyka opis granic w jednym zdaniu. W skład sołectwa wchodziła jedna miejscowość. Dla porównania w załączniku piątym dla Krzemieniewa wyliczono ich sześć, w dziesiątym dla Nadziejewa pięć. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
 
@@ -339,7 +377,7 @@ Rada Miejska w Czarnem przyjęła w 2007 roku osobny statut dla Kijna. Załąc
 
 Załącznik nr 6, pierwszy paragraf. Uchwałę podjęto w 2007 roku, a ogłoszono w maju następnego roku. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
 
-Gdzie szukać wcześniejszej daty? W drugim paragrafie uchwały głównej rada wskazała, że poprzednio obowiązywała uchwała XIV/68/99 z 26 października 1999 roku. Odszukanie jej załączników i późniejszych zmian pomogłoby ustalić, czy już wtedy Kijno otrzymało odrębny statut. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+Gdzie szukać wcześniejszego statutu? W drugim paragrafie uchwały głównej rada wskazała, że poprzednio obowiązywała uchwała XIV/68/99 z 26 października 1999 roku. Odszukanie jej załączników i późniejszych zmian pokazałoby, jaki statut miało sołectwo w pierwszych latach. Dzień jego utworzenia powinna podać uchwała z 1995 roku. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
 
 ### Dlaczego na kartce nadal jest Sokole
 
@@ -431,6 +469,8 @@ Załącznik nr 3 do zarządzenia burmistrza, część IX. W ostatnim wierszu dr
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
+**Wczesna epoka żelaza** — Popielnica z nosem, najpewniej z Kijna. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up)
+
 **1363** — Przywilej dla sąsiedniego Sokola. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **1413** — Ujście strugi i ciernisty krzew w opisie ziem Mokrzenicy. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -439,11 +479,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1772–1773** — Pruski kataster pod nazwą Falckenwalde. [5](https://www.odessa3.org/collections/land/wprussia/)
 
+**1858** — Księga adresowa wymienia Mokrzenicę, ale nie Marienhof. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+
 **1868** — Jacobson opisuje wieś Falkenwalde. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
 **1 XII 1885** — Cztery domy i 69 osób w Marienhof. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 **1887** — W szkole w Sokolu 64 dzieci. [8](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
+
+**1894** — Gamp z Marienhof szuka ucznia do gospodarstwa. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_055_246728/page/n10/mode/1up)
+
+**4 VIII 1897** — Rozmowy z kupcami na podwórzu majątku. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
+
+**15 VII 1899** — Artyleria strzela między Falkenwalde a Marienhof. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
+
+**1903** — Traugott Gamp ma w Marienhof 425 hektarów. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 **1910** — Nazwa Marienhof na egzemplarzu mapy z datą w dopisku. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Hammerstein_1910_UW.jpg)
 
@@ -497,6 +547,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **18 I 1995** — Gazeta pisze o potrzebach rodzin w pięciu miejscowościach. [67](https://bibliotekacyfrowa.eu/Content/29314/29436-0001.pdf#page=7)
 
+**VII 1995** — Prasa donosi o utworzeniu osobnego sołectwa Kijno. [74](https://bibliotekacyfrowa.eu/Content/29495/29578-0001.pdf#page=6)
+
 **II 1998** — Mieszkańcy Kijna włączają się w protest. [27](https://bibliotekacyfrowa.eu/Content/13383/outimg-0001.pdf#page=10)
 
 **20 XII 1999** — Informacja o dalszej pracy w oborach spółki. [68](https://bibliotekacyfrowa.eu/Content/14732/8477-0001.pdf#page=8)
@@ -547,6 +599,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Henryk von Plauen** — Nadanie dla Czarnego w 1413 r.
 
 **Wdowa Bartelsche** — Wpis w katastrze dla Falckenwalde
+
+**Traugott Gamp** — Właściciel Marienhof · 1894–1903
 
 **Karl Gehrke** — Nauczyciel w sąsiednim Sokolu
 
@@ -640,7 +694,7 @@ Na południu droga z Kijna dochodzi do długiego szeregu zagród. Wieś można 
 
 ## Marienhof bei Falkenwalde
 
-Das heutige Kijno liegt zwischen Sokole und Kijno in der Gemeinde Czarne. Der Wohnplatz Marienhof gehörte zur Landgemeinde Falkenwalde im Kreis Schlochau. Bei der Volkszählung vom 1. Dezember 1885 wurden für Marienhof vier Wohnhäuser und 69 Einwohner verzeichnet. Der entscheidende Hinweis steht in der Fußnote zur Gemeinde Nr. 25 auf Seite 159. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+Das heutige Kijno liegt zwischen Sokole und Sierpowo in der Gemeinde Czarne. Der Wohnplatz Marienhof gehörte zur Landgemeinde Falkenwalde im Kreis Schlochau. Bei der Volkszählung vom 1. Dezember 1885 wurden für Marienhof vier Wohnhäuser und 69 Einwohner verzeichnet. Der entscheidende Hinweis steht in der Fußnote zur Gemeinde Nr. 25 auf Seite 159. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 In Meyers Ortslexikon führt der Verweis unter Marienhof Nr. 74 zum Eintrag Falkenwalde Nr. 6. Dort sind 81 Einwohner für das Gut vermerkt. Das gleichnamige Gut in der Landgemeinde Kramsk heißt heute Kujanki. Auch der Landkreis allein genügt also nicht zur Unterscheidung. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
@@ -874,6 +928,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 73. [Burmistrz, zarządzenie nr 0050.74.2024 z 10 VI 2024 r.](https://bip.czarne.pl/pobierz/11743) · PL  
    BIP Czarne. W § 1 wskazano świetlicę w Kijnie oraz dwa terminy zebrania na 24 VI 2024 r. W § 2 porządek obrad. — Odczyt ze skanu · XII 2026
+
+74. [„Głos Czarnego”, 5 VII 1995 r.](https://bibliotekacyfrowa.eu/Content/29495/29578-0001.pdf#page=6) · PL  
+   S. 6, „10 sołectw”. Podział sołectwa Sokole na Sokole i Kijno oraz wykaz sołectw gminy. — Odczyt ze skanu · XII 2026
+
+75. [„Der Gesellige”, nr 55, 7 III 1894 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_055_246728/page/n10/mode/1up) · DE  
+   Obraz 10. Ogłoszenie Gampa. Praktykant do nauki gospodarowania. — Odczyt ze skanu · XII 2026
+
+76. [„Der Gesellige”, nr 174, 28 VII 1897 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up) · DE  
+   Obraz 9. Sprzedaż gospodarstwa Marienhof w całości lub w częściach. Podpisał H. Reichmann z Landsberga nad Wartą. — Odczyt ze skanu · XII 2026
+
+77. [„Der Gesellige”, nr 199, 26 VIII 1897 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_199_264684/page/n6/mode/1up) · DE  
+   Obraz 6. Gamp z Marienhof szuka młodego człowieka do pracy. — Odczyt ze skanu · XII 2026
+
+78. [„Der Gesellige”, nr 203, 30 VIII 1899 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n10/mode/1up) · DE  
+   Obraz 10. Gamp szuka starszego inspektora do nadzoru nad ludźmi. — Odczyt ze skanu · XII 2026
+
+79. [„Der Gesellige”, nr 104, 5 V 1900 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201/page/n11/mode/1up) · DE  
+   Obraz 11. Gamp szuka opiekunki do czworga dzieci. — Odczyt ze skanu · XII 2026
+
+80. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) · DE  
+   S. 199. Folwark Mokernitz, 43 osoby, należy do dóbr Hammerstein. W spisie powiatu brak nazwy Marienhof. — Odczyt ze skanu · XII 2026
+
+81. [„Der Gesellige”, nr 160, 11 VII 1899 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up) · DE  
+   Obraz 4. Ostre strzelanie 36. pułku artylerii polowej i zamknięcie dróg. — Odczyt ze skanu · XII 2026
+
+82. [Westpreußisches Güter-Adreßbuch, 1903 r.](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) · DE  
+   S. 144–145. Marienhof, obszar, inwentarz i właściciel Traugott Gamp. — Odczyt ze skanu · XII 2026
+
+83. [Max Ebert (red.), Reallexikon der Vorgeschichte, tom 4, część 1](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up) · DE  
+   Tablica 117, a. Urna z nosem, Marienhof w powiecie człuchowskim, muzeum w Gdańsku. — Odczyt ze skanu · XII 2026
+
+84. [Ernst Petersen, Die frühgermanische Kultur in Ostdeutschland und Polen, 1929 r.](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up) · DE  
+   S. 145–146, załącznik 22, poz. 21. Żelazne szczypczyki z Marienhof. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

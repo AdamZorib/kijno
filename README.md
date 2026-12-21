@@ -4,7 +4,7 @@ Kronika osady w gminie Czarne, powiat człuchowski. Wydanie z 21 grudnia 2026 r.
 
 ## Czytanie
 
-Po rozpakowaniu otwórz `index.html`. Liczba pozycji bibliograficznych wynosi 73. Kronika zawiera reprodukcje w czytelni (46), dwie mapy z punktami i niemieckie streszczenie. Wybierz przypis, żeby przejść do opisu źródła. Przy powiększaniu skanu można sprawdzić, co znajduje się w sąsiednich wierszach.
+Po rozpakowaniu otwórz `index.html`. Liczba pozycji bibliograficznych wynosi 84. Kronika zawiera reprodukcje w czytelni (48), dwie mapy z punktami i niemieckie streszczenie. Wybierz przypis, żeby przejść do opisu źródła. Przy powiększaniu skanu można sprawdzić, co znajduje się w sąsiednich wierszach.
 
 Osobną opowieść „Cztery domy” otwiera plik `opowiesc.html`. Prolog, 28 rozdziałów i epilog liczą łącznie 6564 słów tekstu głównego. Przy tempie 200 słów na minutę lektura zajmuje około 33 min. To wydanie tekstowe bez nagrania audio.
 
@@ -57,6 +57,7 @@ Nowe reprodukcje są fragmentami druków. Przypis pod każdą reprodukcją prowa
 - [„Głos Pomorza”, 15 IX 1988 r.](https://bibliotekacyfrowa.eu/Content/5596/Image001.pdf#page=6)
 - [„Głos Czarnego”, 26 X 1994 r.](https://bibliotekacyfrowa.eu/Content/27362/29327-0001.pdf#page=7)
 - [„Głos Czarnego”, 18 I 1995 r.](https://bibliotekacyfrowa.eu/Content/29314/29436-0001.pdf#page=7)
+- [„Głos Czarnego”, 5 VII 1995 r.](https://bibliotekacyfrowa.eu/Content/29495/29578-0001.pdf#page=6)
 - [„Głos Pomorza”, 20 XII 1999 r.](https://bibliotekacyfrowa.eu/Content/14732/8477-0001.pdf#page=8)
 - [„Dziennik Człuchowski”, 6 XII 2002 r.](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18)
 - [Uchwała Rady Miejskiej w Czarnem nr XII/79/07 z 21 XI 2007 r.](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
