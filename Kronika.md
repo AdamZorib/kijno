@@ -6,6 +6,8 @@ Kronika osady w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzi
 
 Najstarszy pewny ślad mieszkańców Kijna w tej kronice kryje się pod tabelą z 1885 roku. Żeby trafić na właściwą stronę, trzeba najpierw poznać nazwy trzech sąsiadów. Sokole, Mokrzenica i Sierpowo występują razem w opisie granic starszym o prawie pięć stuleci. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+> **W tej kronice**Dwie studnie. Skąd się wzięło Sokole II?Rodziny, których szukał PGR Kijno w 1970 rokuSkąd różnica stu hektarów?Wybory w świetlicy i dwa egzemplarze protokołu
+
 ### Granit na Górze Mokrzenica
 
 Geolodzy znaleźli pod Kijnem piaski ze żwirem i gliny zwałowe. Wśród kamieni przyniesionych przez lądolód wyróżnia się granit o obwodzie ośmiu i pół metra. W wykazie pomników przyrody podano miejscowość Kijno, Górę Mokrzenicę, oddział leśny 105 i rok 1978. [32](https://bazadata.pgi.gov.pl/data/mgsp/txt/mgsp0199.pdf#page=38)
@@ -212,19 +214,68 @@ Uchwała z 9 grudnia. Pomiędzy Sierpowem a Wyczechami jest Sokole. [23](https
 
 W 1973 roku zakład w Kijnie poszukiwał magazyniera i dwóch traktorzystów. Do pracy mogli zgłosić się także członkowie ich rodzin. Kto chciał zapytać o warunki, musiał przyjechać osobiście i na własny koszt. [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
+### Z której strony przyszło siedmioro dzieci
+
+W sierpniu 1946 roku nauczycielka Klementyna Dominas zapisała do szkoły w sąsiedniej Sokolej Dąbrowie jedenaścioro dzieci ze wsi i siedmioro z majątku. Siedmioro to dość mała grupa, żeby na szkolnym zdjęciu ktoś mógł rozpoznać wszystkich po kolei. Dość duża, by szukać kilku rodzin naraz. [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+Nauczycielka nie podała nazwy majątku. Dawne spisy przy Sokolu wymieniały i Kijno, i Mokrzenicę. Najcenniejsza byłaby więc pierwsza strona dziennika z rubryką na adres albo podpisane zdjęcie z nazwiskami i nazwą osady. Samo otwarcie szkoły Dominas opisała szczegółowo. Można o nim przeczytać w [kronice Sokola](https://adamzorib.github.io/sokole/#zapisy). [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+### Dwie drogi do nazwisk osadników
+
+Gdyby w dzienniku zapisano po prostu „Sokole”, warto byłoby sprawdzić, czy te same rodziny występują w wykazach ludności starostwa człuchowskiego. W Słupsku są to sygnatury 27/794/0 od 39 do 43. Materiały o ruchu ludności znajdują się dalej, w grupie od 44 do 52. Przy poszukiwaniu dawnego adresu przydadzą się też teczki dotyczące nazw miejscowych. [57](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76960)
+
+Druga droga prowadzi przez gminę Cierznie. W jej aktach z lat 1946–1954 zachowały się protokoły i zestawienia gospodarcze. Zanim potraktujemy liczbę gospodarstw w rubryce „Sokole” jako wynik dla samej wsi, sprawdźmy nagłówek. W spisie z 1948 roku pod jednym numerem gromady mieściły się także inne zabudowania. [56](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76966) [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+
 ### Od Sokola I do zakładu w Kijnie
 
-W 1968 roku magazyniera szukał PGR Sokole I. Obiecywał mieszkanie. Nazwa odpowiada powojennemu określeniu Kijna, jednak do potwierdzenia tożsamości obu jednostek przydałby się dokument organizacyjny gospodarstwa. Pięć lat później w ogłoszeniu K-1795 pojawiła się już wprost nazwa Kijno, poczta Czarne, oraz nazwa człuchowskiego przedsiębiorstwa rolniczo-przemysłowego. Kandydat do magazynu miał mieć średnie wykształcenie i dwa lata stażu. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
-
-W gminnym opisie gruntów ornych Sokola i Kijna w 1970 roku podano 1239 hektarów. Dwie składowe, 1171 hektarów w PGR i 168 u rolników indywidualnych, dają 1339. Różnica wynosi równe sto hektarów. Pozostawiamy sprawę otwartą. [1](https://czarne.pl/solectwo-sokole.html)
+W 1968 roku magazyniera szukał PGR Sokole I. Obiecywał mieszkanie. Tak samo, Sokole I, nazywano przejściowo Kijno po wojnie. W ogłoszeniu z 1973 roku o naborze do magazynu występują obok siebie nazwa Kijno, adres poczty w Czarnem i nazwa człuchowskiego przedsiębiorstwa rolniczo-przemysłowego. Kandydat miał mieć średnie wykształcenie i dwa lata stażu. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
 ![Pola wokół Kijna](assets/str32.jpg)
 
 W projekcie strategii zaliczono obszar między pięcioma miejscowościami do trzech kompleksów o największym potencjale rolniczym w gminie. [33](https://rada.czarne.pl/pliki/czarne/zalaczniki/67/strategia-rozwoju-gminy-czarne-do-roku-2032.pdf#page=42)
 
+### Dwie studnie i druga rzymska cyfra
+
+Przy Kijnie pojawia się też zapis „Sokole II”. Można go znaleźć w miejscu, w którym rzadko szuka się dawnych nazw wsi. Geolodzy opisujący arkusz Okonek zebrali dokumentację studni. Przy dwóch otworach podali wspólne określenie ujęcia, Kijno–Sokole II. Każdy z otworów ma własny numer w bazie HYDRO. Dzięki temu możemy śledzić go od jednej tabeli do drugiej. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
+
+*Ujęcie Kijno–Sokole II w opracowaniu PIG z 2004 r.*
+
+| Nr na mapie i w bazie HYDRO | Rok wykonania | Głębokość | Data analizy |
+|---|---|---|---|
+| 5 · 1990036 | 1971 | 38 m | 31 VIII 1964 [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) |
+| 110 · 1990017 | 1964 | 42 m | 11 II 1971 [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) |
+
+W pierwszym wierszu woda miałaby być zbadana prawie siedem lat przed wykonaniem otworu. Gdyby zamienić daty badań miejscami, wszystko wyglądałoby przekonująco. Wydruk pozostawiamy jednak bez zmian. Dopiero oryginalne karty otworów albo protokoły pobrania prób mogą wyjaśnić, skąd ta kolejność. Lata wykonania przepisano z tabel 1a i A, daty badań z C1 i C5. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
+
+Co pomaga zrozumieć dopisek z rzymską dwójką? W lipcu 1988 roku opublikowano wykaz dróg. Od zakładu w Kijnie biegła droga nr 39 06 114 Z. Zaraz pod nią wymieniono drogę Sokole–Sokole II o numerze 39 06 121 Z. W ówczesnej ewidencji drogowej dało się zatem wskazać dwa różne odcinki. Żeby je dokładnie narysować, potrzeba jeszcze planu. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+![Kijno i Sokole II w sąsiednich wierszach](assets/rozjazd88.jpg)
+
+Wykaz dróg, pozycje 24 i 25. Wiersz wyżej kończy się droga z Nadziejewa do Sokola. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+Dysponujemy nazwą osady z lat powojennych, nazwą pracodawcy z ogłoszenia i określeniem ujęcia wody w opracowaniu z 2004 roku. Z daty wiercenia studni nie wynika, że w 1964 roku gospodarstwo nosiło nazwę Sokole II. Odpowiedzi na pytanie o organizację PGR szukamy w aktach zjednoczenia w Koszalinie, zwłaszcza w dwóch kolejnych teczkach, 363 i 364. Ich opisy obejmują okres od 1962 do 1976 roku. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) [63](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/77682?_Zespol_cur=7&_Zespol_delta=60&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&_Zespol_resetCur=false)
+
+### Do pracy potrzebne dwie rodziny
+
+Najwcześniejsze spośród odnalezionych tu ogłoszeń, w których pracodawca przedstawia się jako Państwowe Gospodarstwo Rolne Kijno, ukazało się 3 lutego 1970 roku. Do obory miały się zgłosić dwie rodziny. Z każdej miały się zgłosić do pracy dwie osoby. Obiecano mieszkanie rodzinne. W kilku ostatnich słowach zmieściło się to, co mogło przesądzić o przeprowadzce z dziećmi. Szkoła, przedszkole, sklep i autobus. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4)
+
+W październiku 1971 roku czekano już na jedną rodzinę. Po raz pierwszy w tej serii ogłoszeń dowiadujemy się, że obora wydojowa była zmechanizowana. We wrześniu 1972 roku powrócił wymóg dwóch osób z każdej z dwóch rodzin. Tym razem podano staż pracy od trzech do pięciu lat. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
+
+Dokąd rano wychodziły dzieci? Pracodawca zapewniał, że potrzebne rodzinie usługi są na miejscu. W ogłoszeniu nie podano numeru szkoły ani adresu budynku. Takie zdanie nabiera znaczenia, jeżeli ktoś z dawnych mieszkańców ma jeszcze świadectwo szkolne i pamięta drogę spod domu do klasy. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4) [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
+
+### Sto hektarów na trzy sposoby
+
+W gminnym opisie gruntów ornych Sokola i Kijna w 1970 roku podano 1239 hektarów. Dwie składowe, 1171 hektarów w PGR i 168 u rolników indywidualnych, dają 1339. Różnica wynosi równe sto hektarów. [1](https://czarne.pl/solectwo-sokole.html)
+
+Jeśli poprawne są podany łączny areał i powierzchnia gospodarstw rodzinnych, na gospodarstwo państwowe przypadałoby 1071 hektarów. Jeśli przyjmiemy 1239 hektarów ogółem i 1171 państwowych, na prywatne pozostanie 68 hektarów. Możliwe też, że błędna jest suma, a obie składowe są poprawne. Każda z tych trzech możliwości zmienia obraz podziału gruntów pomiędzy gospodarzy i PGR. [1](https://czarne.pl/solectwo-sokole.html)
+
+W Koszalinie warto zacząć od jednostki o numerze 26/136/0/26/1084. W opisie figuruje Człuchów, a ostatni z ujętych lat gospodarczych to 1969/70. Trzeba będzie sprawdzić, czy dane schodzą do poziomu zakładu i czy wykazano osobno grunty orne. Zestawienie wszystkich użytków rolnych z samą ziemią orną wprowadziłoby kolejną różnicę. [64](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10819472)
+
 ### Projekt dla pięciuset krów
 
 W rubryce rolniczej prasa wymieniła Kijno wśród miejsc wytypowanych do budowy fermy według projektu UO-500 warszawskiego Bisprolu. Trzy pawilony miał łączyć z halą udojową korytarz dla krów. Liczba 500 oznaczała projektowaną obsadę. Brakuje protokołu odbioru obiektów w Kijnie i zestawienia rzeczywistej liczebności stada. [42](https://bibliotekacyfrowa.eu/Content/72832/PDF/78896s.pdf#page=6)
+
+Z wcześniejszego ogłoszenia wiemy już, że w Kijnie szukano pracowników do zmechanizowanej obory. Taką informację można teraz zestawić z rysunkiem projektowanej fermy. Mieszkańcy mogą pomóc odróżnić starszy budynek od nowych pawilonów, wskazując na zdjęciu miejsce doju i drogę, którą przepędzano zwierzęta. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) [42](https://bibliotekacyfrowa.eu/Content/72832/PDF/78896s.pdf#page=6)
 
 ### Co zostało z folwarku?
 
@@ -244,9 +295,21 @@ Na 31 maja 1983 roku w świetlicy Klubu Młodego Rolnika w Wyczechach zapowied
 
 Zakład miał własny dojazd. W wojewódzkim wykazie drogę od ZR Kijno do drogi 39 483 oznaczono numerem 39 06 114 Z. Z notatki o planach spółdzielni wiemy również o sklepie w Kijnie. Jego elewację miała odnowić ta sama grupa, która dostała podobne zadanie w Domisławiu i Krzemieniewie. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [47](https://bibliotekacyfrowa.eu/Content/3561/Image001.pdf#page=8)
 
+### Kosiarka oznaczona literami Ki
+
+W ogłoszeniu z 15 września 1988 roku PGR Wyczechy wystawił na przetarg ograniczony sprzęt z poszczególnych zakładów. Z Kijna pochodziła zawieszana kosiarka OSA 2, typ Z-034. Cenę wywoławczą ustalono na 27 916 złotych. W sąsiednim wierszu zaczynał się już wykaz maszyn z Bińcza. [65](https://bibliotekacyfrowa.eu/Content/5596/Image001.pdf#page=6)
+
+Najbardziej przydatny bywa drobiazg dopisany między nazwą maszyny i ceną. Przy kosiarce widnieje znak P/9/Ki. Jeśli odnajdzie się zeszyt z rozliczeniami, protokół oględzin albo karta sprzętu z takim samym oznaczeniem, będziemy mogli odróżnić tę jedną osę od wszystkich pozostałych maszyn tego typu pracujących na okolicznych łąkach. [65](https://bibliotekacyfrowa.eu/Content/5596/Image001.pdf#page=6)
+
 ### Stanisław Stachowiak
 
 20 października 1987 roku w „Głosie Pomorza” ukazały się kondolencje dla rodziny Stanisława Stachowiaka, wieloletniego magazyniera Zakładu Rolnego Kijno. Podpisały je m.in. dyrekcja i przedstawiciele załogi PGR Wyczechy oraz zakład w Kijnie. Nie znamy daty, kiedy podjął tu pracę. [45](https://bibliotekacyfrowa.eu/Content/5576/Image001.pdf#page=6)
+
+### Dwie pensje od jednego pracodawcy
+
+W styczniu 1995 roku „Głos Czarnego” podsumował pomoc udzieloną w poprzednim roku. Kijno wymieniono obok Wyczech, Bińcza, Krzemieniewa i Domisławia wśród miejscowości o największych potrzebach. W całej gminie z zasiłków celowych skorzystało 508 rodzin. Ilu rodzinom pomogły te pieniądze w samym Kijnie, tego z artykułu nie wiadomo. [67](https://bibliotekacyfrowa.eu/Content/29314/29436-0001.pdf#page=7)
+
+Wróćmy na chwilę do ogłoszenia z 1970 roku. Od jednej rodziny przyjmowano do pracy dwie osoby, a zakład zapewniał mieszkanie. Taki układ pozwala lepiej zrozumieć, dlaczego w osadach związanych z gospodarstwem państwowym utrata jednego pracodawcy mogła uderzyć w kilka osób przy tym samym stole. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4) [67](https://bibliotekacyfrowa.eu/Content/29314/29436-0001.pdf#page=7)
 
 ### W świetlicy Krzemieniewa
 
@@ -256,11 +319,65 @@ W lutym 1998 roku Robert Małolepszy opisał protest mieszkańców, którzy dom
 
 Do mieszkań, na boisko i do świetlicy. Tak można streścić uzasadnienie projektu drogi w Kijnie z 2025 roku. Każde z tych miejsc ma już własną historię. [50](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=109)
 
+### Co działo się w oborach
+
+W grudniu 1999 roku prasa wspomniała o opiece weterynaryjnej nad oborami spółki w Bińczu, Krzemieniewie i Kijnie. To krótka wiadomość o dalszym użytkowaniu obór po zmianach własnościowych. O tym, ilu dawnych pracowników znalazło zatrudnienie w spółce i czy wykorzystywano wszystkie zabudowania, artykuł milczy. [68](https://bibliotekacyfrowa.eu/Content/14732/8477-0001.pdf#page=8)
+
 ### Ferie, turniej wsi i dożynki
 
 W zimowym programie zajęć z 2001 roku wymieniono już osobno świetlice w Kijnie i Sokolu. Latem następnego roku na turnieju wsi w Domisławiu sołtysa Kijna zastępował Marcin Pietrzak. Najszybciej ze wszystkich zawodników wypił sok z niemowlęcej butelki. Puchar za cały turniej zdobyli gospodarze. [24](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [48](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8)
 
 Z 2016 roku pochodzi jeszcze inny ślad wiejskiego święta. Na stronie sołectwa gmina udostępnia film [„Dożynki w Gminie Czarne – Kijno 2016” ↗](https://www.youtube.com/watch?v=NyH4qPQSUog). [51](https://czarne.pl/solectwo-kijno.html) [52](https://www.youtube.com/watch?v=NyH4qPQSUog)
+
+### Kiedy Kijno miało już własnego sołtysa
+
+W październiku 1994 roku miejscowa gazeta wyliczyła osiem sołectw. Kijna na tej liście brakuje. Brakuje także Sokola, choć znamy je z wcześniejszego urzędowego wykazu. Trudno więc traktować prasowe wyliczenie jako pełny spis. Osiem lat później relacja z zawodów w Domisławiu daje nam pewniejszy punkt zaczepienia. W 2002 roku reporter pisał już osobno o sołtysie Kijna. [66](https://bibliotekacyfrowa.eu/Content/27362/29327-0001.pdf#page=7) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [48](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8)
+
+Rada Miejska w Czarnem przyjęła w 2007 roku osobny statut dla Kijna. Załącznik szósty zamyka opis granic w jednym zdaniu. W skład sołectwa wchodziła jedna miejscowość. Dla porównania w załączniku piątym dla Krzemieniewa wyliczono ich sześć, w dziesiątym dla Nadziejewa pięć. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+
+![Własny statut Kijna](assets/kij07.jpg)
+
+Załącznik nr 6, pierwszy paragraf. Uchwałę podjęto w 2007 roku, a ogłoszono w maju następnego roku. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+
+Gdzie szukać wcześniejszej daty? W drugim paragrafie uchwały głównej rada wskazała, że poprzednio obowiązywała uchwała XIV/68/99 z 26 października 1999 roku. Odszukanie jej załączników i późniejszych zmian pomogłoby ustalić, czy już wtedy Kijno otrzymało odrębny statut. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+
+### Dlaczego na kartce nadal jest Sokole
+
+W opublikowanym w 2016 roku programie ochrony zabytków przy opisie zespołu folwarcznego w Kijnie powraca Sokole. Tym razem chodzi o obręb ewidencyjny. To w nim szuka się działek na mapie gruntów. Granice wspólnoty wybierającej swojego sołtysa opisano gdzie indziej, w statucie. Oba zapisy można czytać równocześnie. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+
+![Folwark w obrębie Sokole](assets/folwark16.jpg)
+
+Fragment programu opieki nad zabytkami, s. 34, punkt 4. Przy nazwie osady wskazano obręb. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+### Trzy wieczory w świetlicy
+
+W środę 11 lutego 2015 roku mieszkańcy mieli się zebrać w świetlicy o piątej po południu. W poniedziałek 21 stycznia 2019 roku zaproszono ich pół godziny wcześniej. Latem, na 24 czerwca 2024 roku, burmistrz wyznaczył godzinę wpół do ósmej wieczorem. Za każdym razem mieszkańcy mieli wybrać sołtysa i radę sołecką. [71](https://bip.czarne.pl/pobierz/572) [72](https://bip.czarne.pl/pobierz/6520) [73](https://bip.czarne.pl/pobierz/11743)
+
+![Środa o siedemnastej](assets/wybory15.jpg)
+
+Zarządzenie z 16 stycznia 2015 r. W razie braku kworum drugi termin przypadał tego samego dnia. [71](https://bip.czarne.pl/pobierz/572)
+
+![W styczniu o wpół do piątej](assets/wybory19.jpg)
+
+Zarządzenie z 7 stycznia 2019 r. Miejscem zebrania pozostaje świetlica wiejska w Kijnie. [72](https://bip.czarne.pl/pobierz/6520)
+
+![Latem o wpół do ósmej](assets/wybory24.jpg)
+
+Zarządzenie z 10 czerwca 2024 r. Jeśli zabrakłoby kworum, drugie zebranie miało się zacząć o dwudziestej. [73](https://bip.czarne.pl/pobierz/11743)
+
+### Kto przechowywał drugi egzemplarz
+
+W każdym z zarządzeń widnieją dwie godziny rozpoczęcia. Na wypadek zbyt małej frekwencji zostawiono pół godziny do drugiego terminu. Żeby ustalić, o której rzeczywiście otwarto obrady, ilu mieszkańców przyszło i kogo wybrali, potrzebujemy innej kartki. Protokołu. [71](https://bip.czarne.pl/pobierz/572) [72](https://bip.czarne.pl/pobierz/6520) [73](https://bip.czarne.pl/pobierz/11743)
+
+Paragraf dwunasty statutu z 2007 roku wskazuje, że sporządzano dwa egzemplarze. Jeden zostawał u sołtysa, drugi miał w ciągu siedmiu dni dotrzeć do burmistrza. Gdyby pierwszy zaginął przy przekazywaniu obowiązków, jest więc jeszcze jeden adres do sprawdzenia. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+
+![Dwa egzemplarze protokołu](assets/protokol07.jpg)
+
+Historyczny statut Kijna, § 12. W protokole zapisywano m.in. datę i miejsce zebrania oraz podjęte decyzje. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+
+### Zanim powiat zaplanował zatokę
+
+Już w grudniu 2002 roku wśród planów drogowych dla gminy wymieniono Kijno, Bińcze i Łożę. O tych trzech wsiach pisano w czasie przyszłym. Jeszcze w tym samym roku asfalt miał pokryć bruk w Krzemieniewie. Dla odcinka w Kijnie gazeta nie podała tak bliskiego terminu. [69](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18)
 
 ### Cztery kilometry i 578 metrów
 
@@ -326,11 +443,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1885** — Cztery domy i 69 osób w Marienhof. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
+**1887** — W szkole w Sokolu 64 dzieci. [8](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
+
 **1910** — Nazwa Marienhof na egzemplarzu mapy z datą w dopisku. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Hammerstein_1910_UW.jpg)
+
+**1910** — Urząd stanu cywilnego w Czarnem. [9](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 **1912–1913** — Dwa tomy leksykonu prowadzą do majątku. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033)
 
 **1925** — Trzy miejscowości pod numerem 25. [10](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+**1927** — W wykazie szkoły w Sokolu 29 chłopców i 40 dziewcząt. [11](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
 **1935** — Na arkuszu Hammerstein widać dojazd do podwórza. [14](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
 
@@ -338,9 +461,27 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1945–1950** — Marianów i Sokole I. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16)
 
+**VIII 1946** — Do szkoły w Sokolu przychodzi siedmioro dzieci z majątku o nieustalonej nazwie. [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+**1948** — W wykazie gminy Cierznie brak osobnego wpisu dla Kijna. [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+
 **1950** — Urzędowy wykaz zawiera nazwę Kijno. [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
 **1954–1972** — Kolejne zmiany granic gromad wokół Sokola. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [22](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+**1964** — Rok wykonania otworu 110 według tabeli A. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
+
+**1968** — PGR Sokole I poszukuje magazyniera. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
+
+**1970** — W opisie areału Sokola i Kijna różnica stu hektarów. [1](https://czarne.pl/solectwo-sokole.html)
+
+**3 II 1970** — PGR Kijno proponuje pracę dwóm rodzinom. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4)
+
+**1971** — Rok wykonania otworu 5 według tabeli 1a. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
+
+**15 X 1971** — Ogłoszenie o pracy w zmechanizowanej oborze. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6)
+
+**29 IX 1972** — Wymagany staż od trzech do pięciu lat. [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
 
 **1973** — Ogłoszenie o trzech miejscach pracy w Kijnie. [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
@@ -350,17 +491,37 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 X 1987** — Pożegnanie wieloletniego magazyniera w prasie. [45](https://bibliotekacyfrowa.eu/Content/5576/Image001.pdf#page=6)
 
+**11 VII 1988** — Dwa odcinki dróg w wykazie, do zakładu w Kijnie i do Sokola II. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+**15 IX 1988** — Przetarg na kosiarkę z Kijna. [65](https://bibliotekacyfrowa.eu/Content/5596/Image001.pdf#page=6)
+
+**18 I 1995** — Gazeta pisze o potrzebach rodzin w pięciu miejscowościach. [67](https://bibliotekacyfrowa.eu/Content/29314/29436-0001.pdf#page=7)
+
 **II 1998** — Mieszkańcy Kijna włączają się w protest. [27](https://bibliotekacyfrowa.eu/Content/13383/outimg-0001.pdf#page=10)
 
+**20 XII 1999** — Informacja o dalszej pracy w oborach spółki. [68](https://bibliotekacyfrowa.eu/Content/14732/8477-0001.pdf#page=8)
+
 **2001–2002** — Ferie w świetlicy i turniej wsi. [24](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [48](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8)
+
+**6 XII 2002** — Zapowiedź remontu drogi w Kijnie. [69](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18)
+
+**2004** — Publikacja objaśnień do arkusza Okonek. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
+
+**21 XI 2007** — Rada uchwala statut sołectwa Kijno. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
 
 **2010** — Przetarg na przebudowę drogi z Czarnego. [49](https://bip.powiatczluchowski.org.pl/pliki/powiatczluchowski/zalaczniki/5684/04_Ogloszenie_Czarne_-_Kijno_13.05.pdf#page=1)
 
 **2015** — W programie ochrony zabytków informacja o rozebranym dworze. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
 
+**11 II 2015** — Pierwszy termin zebrania wyznaczono na godzinę 17. [71](https://bip.czarne.pl/pobierz/572)
+
 **2016** — Dożynki w Kijnie. [51](https://czarne.pl/solectwo-kijno.html) [52](https://www.youtube.com/watch?v=NyH4qPQSUog)
 
+**21 I 2019** — Wybory w świetlicy zapowiedziane na godzinę 16.30. [72](https://bip.czarne.pl/pobierz/6520)
+
 **2023–2024** — Rozbudowa świetlicy i spotkania klubu. [53](https://ops.czarne.pl/klub-senior-w-kijnie-opis-zrealizowanego-zadania-2023-rok.html) [54](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-kijnie-w-2024-r.html)
+
+**24 VI 2024** — Letnie zebranie zwołano na godzinę 19.30. [73](https://bip.czarne.pl/pobierz/11743)
 
 **2025** — 105 osób zameldowanych na koniec roku. [25](https://bip.czarne.pl/pobierz/13669#page=14)
 
@@ -396,6 +557,18 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Robert Małolepszy** — Autor reportażu o proteście
 
 **Marcin Pietrzak** — Reprezentant Kijna w 2002 r.
+
+**Johan Ketzell** — Kataster dla Falckenwalde · 1772–1773
+
+**Martin Konig** — Kataster dla Falckenwalde · 1772–1773
+
+**Ludwig Krause** — Kataster dla Falckenwalde · 1772–1773
+
+**Karl Dumke** — Poszukiwania rodziny w Falkenwalde
+
+**Klementyna Dominas** — Szkoła w sąsiednim Sokolu · 1946
+
+**Wojciech i Ewa Prussak** — Autorzy objaśnień do mapy · 2004
 
 ### Gdzie szukać śladów rodziny?
 
@@ -474,6 +647,10 @@ In Meyers Ortslexikon führt der Verweis unter Marienhof Nr. 74 zum Eintrag Falk
 Für die Familienforschung sind das Standesamt und die Kirchengemeinden in Hammerstein sowie die Gemeindeseelenliste für Falkenwalde im Bestand Ost-Dok 3 von Interesse. Ob die Liste die Bewohner von Marienhof gesondert aufführt, bleibt zu klären. [9](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [16](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
 Nach dem Krieg waren auch die Namen Marianów und Sokole I in Gebrauch. Kijno erscheint bereits 1950 im polnischen Amtsblatt. Das Gutshaus wurde abgebrochen. Die Bebauung aus der Zeit des staatlichen Landwirtschaftsbetriebs veränderte die Anlage grundlegend. Heute treffen sich im erweiterten Dorfgemeinschaftshaus auch die Mitglieder des Seniorenklubs. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [53](https://ops.czarne.pl/klub-senior-w-kijnie-opis-zrealizowanego-zadania-2023-rok.html) [54](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-kijnie-w-2024-r.html)
+
+Im Februar 1970 suchte der staatliche Landwirtschaftsbetrieb Kijno zwei Familien, von denen jeweils zwei Personen im Stall arbeiten sollten. Weitere Anzeigen stammen vom Oktober 1971 und September 1972. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4) [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
+
+Die hydrogeologischen Erläuterungen zum Kartenblatt Okonek verzeichnen zwei Brunnen unter der Bezeichnung Kijno–Sokole II. Daraus lässt sich keine Umbenennung des Betriebs Sokole I ableiten. Im Straßenverzeichnis von 1988 stehen die Zufahrt zum Betrieb Kijno und die Straße von Sokole nach Sokole II in getrennten Zeilen. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
 ## Źródła i opracowania
 
@@ -644,6 +821,60 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 55. [Heimatkreis Schlochau, Altes Gästebuch](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) · DE  
    Wpis z 30 V 2006 podpisany Buchholz, pytanie o rodziców Karla Dumkego z Falkenwalde. Data urodzenia wymaga sprawdzenia w metryce. — Pytanie rodzinne · XII 2026
 
+56. [Gmina wiejska Cierznie, 27/800/0](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76966) · AKTA  
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. 40 jednostek z lat 1946–1954, m.in. statystyki gospodarcze i protokoły. Katalog bez skanów. — Opis archiwalny · XII 2026
+
+57. [Starostwo Powiatowe w Człuchowie, 27/794/0](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76960) · AKTA  
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. Sygn. 12–28 dotyczą m.in. zmian nazw, 39–43 wykazów ludności, 44–52 m.in. powojennych migracji. Opis 55 jednostek bez skanów. — Opis archiwalny · XII 2026
+
+58. [Klementyna Dominas, wspomnienia w „Gryfie”, nr 7/1988](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27) · PL  
+   S. 27–29. O zapisach do szkoły w Sokolej Dąbrowie, dzisiejszym Sokolu. Nauczycielka nie wymienia nazwy majątku. — Odczyt ze skanu · XII 2026
+
+59. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Okonek (0199), PIG, Warszawa 2004](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) · PL  
+   Tabele 1a oraz A, obrazy 33 i 44, pozycje 5 i 110. Daty analiz z tabel C1 i C5, obrazy 47 i 51. Rozbieżności opisano w tekście. Wyszukaj numery 1990036 i 1990017. — Odczyt ze skanu · XII 2026
+
+60. [„Głos Słupski”, nr 34, 3 II 1970 r.](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4) · PL  
+   S. 4, K-248. Dwie rodziny do pracy w oborze, z mieszkaniem. — Tekst cyfrowy numeru · XII 2026
+
+61. [„Głos Słupski”, nr 288, 15 X 1971 r.](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) · PL  
+   S. 6. Ogłoszenie PGR Kijno. W treści wyraźnie zapisano, że obora była zmechanizowana. — Tekst cyfrowy numeru · XII 2026
+
+62. [„Głos Słupski”, nr 273, 29 IX 1972 r.](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6) · PL  
+   S. 6, K-4101. Wymagania wobec osób zgłaszających się do pracy przy doju. — Tekst cyfrowy numeru · XII 2026
+
+63. [Archiwum Państwowe w Koszalinie, Zjednoczenie Państwowych Przedsiębiorstw Gospodarki Rolnej, 26/136/0](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/77682?_Zespol_cur=7&_Zespol_delta=60&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&_Zespol_resetCur=false) · AKTA  
+   W katalogu sygn. 26/136/0/15/363 i 364 dotyczą organizacji podległych jednostek w latach 1962–1970 i 1971–1976. Bez skanów. — Opis archiwalny · XII 2026
+
+64. [Archiwum Państwowe w Koszalinie, 26/136/0/26/1084](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10819472) · AKTA  
+   Materiały dotyczące gospodarstw i inspektoratów w latach gospodarczych 1965/66–1969/70. W tytule m.in. Człuchów. Zawartość teczki wymaga zbadania. — Opis archiwalny · XII 2026
+
+65. [„Głos Pomorza”, 15 IX 1988 r.](https://bibliotekacyfrowa.eu/Content/5596/Image001.pdf#page=6) · PL  
+   S. 6. Przetarg ograniczony PGR Wyczechy. Pozycja z Zakładu Rolnego Kijno i cena kosiarki. — Tekst cyfrowy numeru · XII 2026
+
+66. [„Głos Czarnego”, 26 X 1994 r.](https://bibliotekacyfrowa.eu/Content/27362/29327-0001.pdf#page=7) · PL  
+   S. 7. Wykaz sołectw w relacji z wyborów. Brak Kijna i Sokola w wyliczeniu. — Tekst cyfrowy numeru · XII 2026
+
+67. [„Głos Czarnego”, 18 I 1995 r.](https://bibliotekacyfrowa.eu/Content/29314/29436-0001.pdf#page=7) · PL  
+   S. 7. Informacja o pomocy społecznej w poprzednim roku. Liczba rodzin dla całej gminy. — Tekst cyfrowy numeru · XII 2026
+
+68. [„Głos Pomorza”, 20 XII 1999 r.](https://bibliotekacyfrowa.eu/Content/14732/8477-0001.pdf#page=8) · PL  
+   S. 8. Wzmianka o opiece weterynaryjnej nad oborami spółki w Kijnie, Bińczu i Krzemieniewie. — Tekst cyfrowy numeru · XII 2026
+
+69. [„Dziennik Człuchowski”, 6 XII 2002 r.](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18) · PL  
+   S. 18. Zapowiedź remontów dróg w gminie Czarne. — Tekst cyfrowy numeru · XII 2026
+
+70. [Uchwała Rady Miejskiej w Czarnem nr XII/79/07 z 21 XI 2007 r.](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51) · PL  
+   Dz. Urz. Woj. Pomorskiego nr 34 z 8 V 2008 r., poz. 1051. Załącznik nr 6, § 1 ust. 2 na s. 3543 (obraz 51) i § 12 na s. 3545 (obraz 53). Źródło historyczne. — Odczyt ze skanu · XII 2026
+
+71. [Burmistrz, zarządzenie nr 0050.11.2015 z 16 I 2015 r.](https://bip.czarne.pl/pobierz/572) · PL  
+   BIP Czarne. W § 1 wskazano świetlicę w Kijnie oraz dwa terminy zebrania na 11 II 2015 r. W § 2 porządek obrad. — Odczyt ze skanu · XII 2026
+
+72. [Burmistrz, zarządzenie nr 0050.3.2019 z 7 I 2019 r.](https://bip.czarne.pl/pobierz/6520) · PL  
+   BIP Czarne. W § 1 wskazano świetlicę w Kijnie oraz dwa terminy zebrania na 21 I 2019 r. W § 2 porządek obrad. — Odczyt ze skanu · XII 2026
+
+73. [Burmistrz, zarządzenie nr 0050.74.2024 z 10 VI 2024 r.](https://bip.czarne.pl/pobierz/11743) · PL  
+   BIP Czarne. W § 1 wskazano świetlicę w Kijnie oraz dwa terminy zebrania na 24 VI 2024 r. W § 2 porządek obrad. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Dokumenty średniowieczne przytoczono za wydaniem Paula Panskego z 1921 roku. Informacje z prasy oparte częściowo na cyfrowym rozpoznaniu druku warto porównać z reprodukcjami. **Ilustracje** · Okładka jest współczesnym wyobrażeniem folwarku, wygenerowanym z pomocą AI. Budynki i ludzie są fikcyjni. Mapy pochodzą z Archiwum Map WIG, arkusz Hammerstein, egzemplarze UW, AMPG i Berkeley. Źródła reprodukcji podano pod każdą ilustracją. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie drugie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Dokumenty średniowieczne przytoczono za wydaniem Paula Panskego z 1921 roku. Informacje z prasy oparte częściowo na cyfrowym rozpoznaniu druku warto porównać z reprodukcjami. **Ilustracje** · Okładka jest współczesnym wyobrażeniem folwarku, wygenerowanym z pomocą AI. Budynki i ludzie są fikcyjni. Mapy pochodzą z Archiwum Map WIG, arkusz Hammerstein, egzemplarze UW, AMPG i Berkeley. Źródła reprodukcji podano pod każdą ilustracją. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
