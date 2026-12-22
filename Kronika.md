@@ -100,6 +100,8 @@ S. 138 i 139, nagłówki tabeli i jeden wiersz złożone razem. Liczby od lewej 
 
 ### Spis, w którym brakuje Marienhof
 
+31 grudnia 1861 roku urząd w Kwidzynie ogłosił, że folwark zbudowany na polach Falkenwalde, czyli Sokola, dostał nazwę Marienhof. To najstarsza znana nam wiadomość o dzisiejszym Kijnie. Kiedy folwark zbudowano, ogłoszenie nie mówi. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20)
+
 Dziesięć lat przed Jacobsonem wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Falkenwalde należało do dóbr Hammerstein. Mokernitz w spisie miejscowości jest „zu Hammerstein”, a w opisie miasta zaliczono go do dawnych folwarków miejskich. Pod literą M nie ma Marienhof. Być może osady jeszcze nie założono, ale redaktor mógł też pominąć małe miejsce albo doliczyć je do sąsiadów. Pewne jest, że w 1868 roku Marienhof już istniał. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Jeszcze starszy słownik Mützella, z 1822 roku, zna trzynaście miejscowości o nazwie Marienhof, ale żadnej w powiecie Schlochau. Taki brak też niczego nie dowodzi. [91](https://archive.org/details/10000947bsb/page/n167/mode/1up)
 
 Nie ma jej też w leksykonie Niemiec Eugena Huhna. W tomie z 1846 roku wymieniono ponad dwadzieścia miejscowości o nazwie Marienhof, ale żadnej w powiecie człuchowskim. [94](https://archive.org/details/11416182bsb/page/n314/mode/1up)
@@ -124,6 +126,8 @@ W księdze gości dawnego powiatu Schlochau w 2006 roku pojawiło się pytanie
 
 Spisy liczą mieszkańców, ale nie mówią, do kogo należał majątek. Nazwisko właściciela przyniosły drobne ogłoszenia w grudziądzkiej gazecie „Der Gesellige”. W marcu 1894 roku Gamp z Marienhof koło Hammerstein szukał młodego człowieka, który chciał nauczyć się gospodarowania. Dawał bezpłatne utrzymanie i miejsce przy rodzinie, ale bez prania. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_055_246728/page/n10/mode/1up)
 
+Ktoś z tej rodziny był tu już około 1870 roku. Na liście udziałowców przyszłej kolei jest F. Gamp, właściciel dóbr Marienhof, z kwotą 600 talarów. Czy zapłacił, nie wiemy. Wielu podpisanych po cichu zwolniono z wpłaty. Lista nie podaje powiatu, ale nazwisko pasuje do Kijna. Czy był krewnym Gampa z ogłoszeń, nie wiemy. [109](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
+
 W lipcu 1897 roku majątek wystawiono na sprzedaż. Miał dobre budynki, około 1600 mórg ziemi ornej i pastwisk oraz mniej więcej 100 mórg lasu. W przeliczeniu na dzisiejsze miary to przeszło 430 hektarów. Całość albo pojedyncze działki można było kupić bez licytacji, a część ceny spłacać przez kilka lat. Na rozmowy zaproszono chętnych w środę 4 sierpnia od dziewiątej rano, prosto na podwórze Marienhof. Sprzedażą zajmował się H. Reichmann z Landsberga nad Wartą, dzisiejszego Gorzowa Wielkopolskiego. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
 
 ![Marienhof na sprzedaż](assets/gamp97.webp)
@@ -140,7 +144,7 @@ W maju 1900 roku w Marienhof stały też na sprzedaż dwie klacze. Sześciolet
 
 W grudniu 1900 roku gazeta podała wyniki wyborów do sejmiku powiatu człuchowskiego. W grupie wielkich właścicieli ziemskich wybrano między innymi Gampa z Marienhof. Dopisku, o który Marienhof chodzi, w notatce nie ma. Na Kijno wskazuje nazwisko właściciela. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_294_260985/page/n4/mode/1up)
 
-Imię poznajemy z księgi adresowej z 1903 roku. Właścicielem był Traugott Gamp. Majątek miał 425 hektarów, w tym 384 hektary pól, 35 hektarów pastwisk i tylko 5 hektarów lasu. W stajniach i oborach naliczono 28 koni, 80 sztuk bydła, 500 owiec i 40 świń. Sześć lat wcześniej na sprzedaż wystawiono przeszło 430 hektarów, więc prawie cała ziemia nadal była w jednym ręku. Mniej było tylko lasu. Od kiedy Gamp tu gospodarował, nie wiadomo. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+Imię poznajemy z księgi adresowej z 1903 roku. Właścicielem był Traugott Gamp. Majątek miał 425 hektarów, w tym 384 hektary pól, 35 hektarów pastwisk i tylko 5 hektarów lasu. W stajniach i oborach naliczono 28 koni, 80 sztuk bydła, 500 owiec i 40 świń. Sześć lat wcześniej na sprzedaż wystawiono przeszło 430 hektarów, więc prawie cała ziemia nadal była w jednym ręku. Mniej było tylko lasu. Od kiedy ten Gamp tu gospodarował, nie wiadomo. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 ![Traugott Gamp i jego majątek](assets/adr03.webp)
 
@@ -1142,6 +1146,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Główny Urząd Statystyczny, Bank Danych Lokalnych, ludność miejscowości w spisach z 1988, 2002 i 2021 r.](https://bdl.stat.gov.pl/bdl/start) · PL  
    Kijno, identyfikator 0742517: 142 osoby w 1988 r., 158 w 2002 r. i 117 w 2021 r. Tematy P2883, P2867 i P4182. Bank podaje pierwszą liczbę pod rokiem 1998, ale temat nosi tytuł „Ludność wg faktycznego miejsca zamieszkania i płci (dane NSP - 1988)”. Odczytano przez interfejs programistyczny banku. — Sprawdzono ze źródłem · XII 2026
+
+108. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1862, s. 8, pkt 4](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20) · DE  
+   Ogłoszenie z 31 grudnia 1861 r.: folwark zbudowany na polach Falkenwalde w powiecie człuchowskim dostaje nazwę Marienhof. — Odczyt ze skanu · XII 2026
+
+109. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60) · DE  
+   S. 37–57. Poz. 374: „F. Gamp, Gutsbesitzer, Marienhof”, 600 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
