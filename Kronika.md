@@ -493,6 +493,10 @@ S. 2. Obok zatoki wymieniono zjazdy do domów i na pola. [49](https://bip.powia
 
 Uzasadnienie planu, obraz 109, punkt 3. W poprzednim punkcie jest mowa o drodze w pobliżu Sokola. [50](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=109)
 
+### Kanalizacja za osiem milionów
+
+Na 28 lutego 2022 roku wyznaczono końcowy odbiór kanalizacji w Kijnie, Sokolu i Sierpowie. Trzy miejscowości dostały razem 18,1 kilometra sieci i 88 podłączeń. Całość kosztowała 8 116 555,19 zł. Ile z tego przypadło na Kijno, raport nie podaje. [103](https://bip.czarne.pl/pobierz/9964)
+
 ### Cztery godziny po południu
 
 Po rozbudowie świetlicy w 2023 roku na potrzeby m.in. Klubu Senior+ powstały trzy pomieszczenia z dostępem do aneksu kuchennego i dwóch łazienek. Powierzchnia użytkowa wyniosła 136,10 m². W 2024 roku klub oferował zajęcia dziesięciu osobom z gminy od poniedziałku do piątku w godzinach 16–20. [53](https://ops.czarne.pl/klub-senior-w-kijnie-opis-zrealizowanego-zadania-2023-rok.html) [54](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-kijnie-w-2024-r.html)
@@ -502,6 +506,8 @@ Klubowicze robili kwiaty z bibuły, malowali dynie, składali origami i własn
 ### Kto mieszka w Kijnie?
 
 W 2002 roku spisano 52 gospodarstwa domowe. Najwięcej było trzyosobowych, aż trzynaście. Spis w 2021 roku dał wynik 117 mieszkańców. Według zestawienia gminnego od 1998 roku populacja zmalała o 17,6 procent. W projekcie strategii dla roku 2022 przy Kijnie widnieje 119 osób. [51](https://czarne.pl/solectwo-kijno.html) [33](https://rada.czarne.pl/pliki/czarne/zalaczniki/67/strategia-rozwoju-gminy-czarne-do-roku-2032.pdf#page=42)
+
+Spis z marca 2011 roku podaje 148 osób, po 74 kobiety i mężczyzn. Do następnego spisu w 2021 roku ubyło więc 31 mieszkańców. [102](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
 ![Między Sokolem a Biernatką](assets/str10.jpg)
 
@@ -643,6 +649,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2010** — Przetarg na przebudowę drogi z Czarnego. [49](https://bip.powiatczluchowski.org.pl/pliki/powiatczluchowski/zalaczniki/5684/04_Ogloszenie_Czarne_-_Kijno_13.05.pdf#page=1)
 
+**31 III 2011** — Spis powszechny: 148 mieszkańców. [102](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
 **2015** — W programie ochrony zabytków informacja o rozebranym dworze. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
 
 **11 II 2015** — Pierwszy termin zebrania wyznaczono na godzinę 17. [71](https://bip.czarne.pl/pobierz/572)
@@ -650,6 +658,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2016** — Dożynki w Kijnie. [51](https://czarne.pl/solectwo-kijno.html) [52](https://www.youtube.com/watch?v=NyH4qPQSUog)
 
 **21 I 2019** — Wybory w świetlicy zapowiedziane na godzinę 16.30. [72](https://bip.czarne.pl/pobierz/6520)
+
+**28 II 2022** — Termin odbioru kanalizacji w trzech miejscowościach. [103](https://bip.czarne.pl/pobierz/9964)
 
 **2023–2024** — Rozbudowa świetlicy i spotkania klubu. [53](https://ops.czarne.pl/klub-senior-w-kijnie-opis-zrealizowanego-zadania-2023-rok.html) [54](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-kijnie-w-2024-r.html)
 
@@ -1099,6 +1109,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 101. [Centralny Rejestr Form Ochrony Przyrody, głaz w obrębie Sokole](https://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2203023.7314) · PL  
    Kod PL.ZIPOP.1393.PP.2203023.7314. Data ustanowienia: 20 XI 1978 r. — Odczyt danych · XII 2026
+
+102. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
+   Arkusz GUS, stan na 31 III 2011 r. Kijno, symbol 0742517: 148 osób, w tym 74 mężczyzn i 74 kobiet. — Odczyt danych · XII 2026
+
+103. [Raport o stanie Gminy Czarne za 2021 rok](https://bip.czarne.pl/pobierz/9964) · PL  
+   S. 27, obraz 31. Kanalizacja Kijna, Sokola i Sierpowa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
