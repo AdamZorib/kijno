@@ -42,9 +42,9 @@ Tablica 117 leksykonu Maxa Eberta. Na szyjce, tuż pod pokrywką, widać nos. [8
 
 Takie popielnice z zaznaczoną twarzą należą do kultury pomorskiej z wczesnej epoki żelaza. Z Marienhof pochodziły też żelazne szczypczyki o szerokich końcach. Archeolog Ernst Petersen, który je spisał, odesłał do sprawozdania gdańskiego muzeum za 1902 rok, strona 33. Tam najpewniej opisano okoliczności odkrycia. Cyfrowej kopii sprawozdania nie znaleźliśmy. [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up)
 
-Petersen zestawił też miejsca, w których odkryto groby. W powiecie człuchowskim ma na liście Marienhof i sąsiednie Breitenfelde, dzisiejsze Sierpowo. Urna i szczypczyki leżały więc najpewniej w grobie. Ile było tam grobów i na którym polu, lista nie podaje. [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up)
+Petersen zestawił też miejsca, w których odkryto groby. W powiecie człuchowskim ma na liście Marienhof, a także Breitenfelde, dzisiejsze Sierpowo. Urna i szczypczyki leżały więc najpewniej w grobie. Ile było tam grobów i na którym polu, lista nie podaje. [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up)
 
-Marienhof to dawna nazwa Kijna i innej miejscowości o tej nazwie w powiecie człuchowskim nie znaleźliśmy. Najpewniej więc oba przedmioty wydobyto z tutejszej ziemi, za czasów, gdy majątek należał do Gampa. Miejsca wykopu nie znamy, nie wiemy też, czy zabytki przetrwały wojnę. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up) [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up) [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+W powiecie człuchowskim były jednak dwa majątki o nazwie Marienhof. Jeden to dzisiejsze Kijno, drugi to Kujanki pod Człuchowem. Spis telefonów z 1914 roku odróżnia je dopiskami: koło Hammerstein i koło Schlochau. Przy urnie i szczypczykach jest tylko nazwa powiatu. Nie wiemy więc, czy pochodzą z Kijna, czy z Kujanek. Mogłoby to rozstrzygnąć sprawozdanie muzeum. Nie wiemy też, czy zabytki przetrwały wojnę. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up) [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173)
 
 ### Krzew na granicy pól
 
@@ -143,6 +143,8 @@ W spisie telefonów z października 1914 roku Kumm jest już właścicielem ma
 ![Numer 121, Kumm](assets/tel14.webp)
 
 Spis telefonów z października 1914 r., s. 87, wycinek. W środku Kumm, Marienhof. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
+
+Na niemieckich listach strat z lat 1914–1919 jest siedem wpisów „Marienhof, Schlochau”. Dotyczą co najmniej czterech osób. Lekko ranni byli Otto Beier i Emil Beier. Johann Breitzke, ranny 3 maja 1915 roku, w styczniu 1916 roku został podany jako poległy. Karl Breitzke miał w 1915 roku lekki wypadek, a w czerwcu 1918 roku na liście poległych jest człowiek o tym samym imieniu i nazwisku. Przy nazwisku podawano zwykle miejsce urodzenia. Indeks przypisał wszystkie wpisy do Marienhof pod Człuchowem, ale w druku tego nie rozstrzygnięto. Czy ktoś z nich urodził się w Kijnie, nie wiemy. [89](https://des.genealogy.net/eingabe-verlustlisten/search) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173)
 
 ### Siedemdziesiąty czwarty Marienhof
 
@@ -495,7 +497,7 @@ Załącznik nr 3 do zarządzenia burmistrza, część IX. W ostatnim wierszu dr
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**Wczesna epoka żelaza** — Popielnica z nosem, najpewniej z Kijna. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up)
+**Wczesna epoka żelaza** — Popielnica z nosem z jednego z dwóch majątków Marienhof. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up)
 
 **1363** — Przywilej dla sąsiedniego Sokola. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -1010,7 +1012,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Obraz 4, ogłoszenie 3869. Dwie klacze na sprzedaż w Marienhof koło Hammerstein. — Odczyt ze skanu · XII 2026
 
 88. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, październik 1914 r.](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up) · DE  
-   S. 87, sieć Hammerstein. Numer 121, Kumm, właściciel majątku, Marienhof. — Odczyt ze skanu · XII 2026
+   S. 87, sieć Hammerstein. Numer 121, Kumm, właściciel majątku, Marienhof. S. XXI (obraz 25), dwa majątki Marienhof w powiecie człuchowskim. — Odczyt ze skanu · XII 2026
+
+89. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
+   Siedem wpisów „Marienhof, Schlochau”, s. 6717, 8121, 9769, 10954, 11151, 13549 i 24085. Baza na licencji CC0, doi 10.5281/zenodo.18330751. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
