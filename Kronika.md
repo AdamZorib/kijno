@@ -12,6 +12,8 @@ Najstarszy znany nam spis mieszkańców Kijna to jeden wiersz w książce z 1868
 
 Geolodzy znaleźli pod Kijnem piaski ze żwirem i gliny zwałowe. Wśród kamieni przyniesionych przez lądolód wyróżnia się granit o obwodzie ośmiu i pół metra. W wykazie pomników przyrody podano miejscowość Kijno, Górę Mokrzenicę, oddział leśny 105 i rok 1978. [32](https://bazadata.pgi.gov.pl/data/mgsp/txt/mgsp0199.pdf#page=38)
 
+Leśnicy podają też wysokość kamienia, 1,6 metra. Wojewoda słupski ogłosił go pomnikiem przyrody 4 grudnia 1978 roku, a jedenaście dni później wydrukowano to w dzienniku urzędowym. Centralny rejestr podaje inną datę, 20 listopada. Skąd różnica, nie wiemy. [100](https://bip2.lasy.gov.pl/pl/bip/px_dg~rdlp_szczecinek~nadl_czarne_czluchowskie~program_ochrony_przyrody__nadlesnictwa_czarne_czluchowskie.pdf) [101](https://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2203023.7314)
+
 ![Co leży pod polami?](assets/geo16.jpg)
 
 S. 16. Geolodzy piszą o niewielkich wystąpieniach surowców i możliwości ich wykorzystania na miejscu. [32](https://bazadata.pgi.gov.pl/data/mgsp/txt/mgsp0199.pdf#page=38)
@@ -322,6 +324,8 @@ Druga droga prowadzi przez gminę Cierznie. W jej aktach z lat 1946–1954 zac
 
 W 1968 roku magazyniera szukał PGR Sokole I. Obiecywał mieszkanie. Tak samo, Sokole I, nazywano przejściowo Kijno po wojnie. W ogłoszeniu z 1973 roku o naborze do magazynu występują obok siebie nazwa Kijno, adres poczty w Czarnem i nazwa człuchowskiego przedsiębiorstwa rolniczo-przemysłowego. Kandydat miał mieć średnie wykształcenie i dwa lata stażu. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
+Z Kijna wychodziła droga lokalna numer 424. Według spisu z końca 1966 roku biegła przez Mokrzenicę i Lubnicki Młyn do miejscowości Skoki. W spisie z końca 1971 roku już jej nie ma. Jest za to dojazd od szosy do „PGR Kijnowo”, który utrzymywał PGR Sokole. To najpewniej Kijno, choć pod nieco inną nazwą. [98](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [99](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
+
 ![Pola wokół Kijna](assets/str32.jpg)
 
 W projekcie strategii zaliczono obszar między pięcioma miejscowościami do trzech kompleksów o największym potencjale rolniczym w gminie. [33](https://rada.czarne.pl/pliki/czarne/zalaczniki/67/strategia-rozwoju-gminy-czarne-do-roku-2032.pdf#page=42)
@@ -593,6 +597,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1964** — Rok wykonania otworu 110 według tabeli A. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
 
+**31 XII 1966** — Droga lokalna z Kijna przez Mokrzenicę w urzędowym spisie. [98](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
+
 **1968** — PGR Sokole I poszukuje magazyniera. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
 
 **1970** — W opisie areału Sokola i Kijna różnica stu hektarów. [1](https://czarne.pl/solectwo-sokole.html)
@@ -604,6 +610,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 X 1971** — Ogłoszenie o pracy w zmechanizowanej oborze. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6)
 
 **29 IX 1972** — Wymagany staż od trzech do pięciu lat. [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
+
+**31 XII 1971** — „PGR Kijnowo” w spisie dróg zakładowych. [99](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
 **1973** — Ogłoszenie o trzech miejscach pracy w Kijnie. [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
@@ -1079,6 +1087,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [Verzeichnis sämtlicher Ortschaften in der Provinz Westpreussen, 1914](https://archive.org/details/pbc.gda.pl.Verzeichnis_samtlicher_Ortschaften_in_der_Provinz_Westpreussen/page/n93/mode/1up) · DE  
    Spis miejscowości z sądami i pocztami. W powiecie Schlochau dwa majątki Marienhof: poczta Hammerstein i poczta Stolzenfelde. — Odczyt ze skanu · XII 2026
+
+98. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) · PL  
+   Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi lokalne powiatu człuchowskiego, s. 7–8. — Odczyt ze skanu · XII 2026
+
+99. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up) · PL  
+   Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi zakładowe powiatu człuchowskiego, s. 36–37. — Odczyt ze skanu · XII 2026
+
+100. [Program ochrony przyrody Nadleśnictwa Czarne Człuchowskie na lata 2012–2021](https://bip2.lasy.gov.pl/pl/bip/px_dg~rdlp_szczecinek~nadl_czarne_czluchowskie~program_ochrony_przyrody__nadlesnictwa_czarne_czluchowskie.pdf) · PL  
+   S. 29, rezerwat „Dolina Gwdy” w leśnictwach Czarne, Sierpowo i Prądy. S. 43, wykaz pomników przyrody, nr rejestru 194: głaz w obrębie Sokole, oddział 105a. — Odczyt dokumentu · XII 2026
+
+101. [Centralny Rejestr Form Ochrony Przyrody, głaz w obrębie Sokole](https://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2203023.7314) · PL  
+   Kod PL.ZIPOP.1393.PP.2203023.7314. Data ustanowienia: 20 XI 1978 r. — Odczyt danych · XII 2026
 
 ## O opracowaniu
 
