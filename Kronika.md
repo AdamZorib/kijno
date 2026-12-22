@@ -132,6 +132,12 @@ Księga adresowa z 1903 r., s. 144 i 145. Złożono nagłówki tabeli i wiers
 
 Latem 1899 roku majątek znalazł się na skraju ćwiczeń artylerii. 15 lipca 36. pułk artylerii polowej strzelał ostrą amunicją między Trabehn, Hammerstein, Falkenwalde a Marienhof, w stronę poligonu. Od szóstej do dziewiątej rano nie wolno było wchodzić na pola ani na drogi łączące te miejscowości. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
+### Piętnaście kilowatów dla Marienhof
+
+Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do spółdzielni założonej w maju 1902 roku. Na planie sieci, według stanu z 1 lipca 1906 roku, linia idzie z elektrowni na północ, mija Mokrzenicę i dochodzi do Marienhof. Stoi tam znak transformatora o mocy 15 kW. To na pewno Kijno, a nie Kujanki, bo obok leżą Sokole i Sierpowo. [90](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+
+Dnia, w którym włączono tu prąd, nie znamy. Plan nie mówi też, czy docierał do dworu i mieszkań, czy napędzał tylko maszyny. [90](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+
 ### 450 000 marek pod choinkę
 
 Kolejnym znanym właścicielem był Splettstößer. Znamy go z jednej wiadomości, tej, w której się z majątkiem żegnał. 22 grudnia 1912 roku pisano z Czarnego, że sprzedał dobra Marienhof, położone około czterech kilometrów od miasta. Zapłacono 450 000 marek. Kupił je Kumm z Bydgoszczy, człowiek żyjący z kapitału. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
@@ -144,7 +150,7 @@ W spisie telefonów z października 1914 roku Kumm jest już właścicielem ma
 
 Spis telefonów z października 1914 r., s. 87, wycinek. W środku Kumm, Marienhof. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
 
-Na niemieckich listach strat z lat 1914–1919 jest siedem wpisów „Marienhof, Schlochau”. Dotyczą co najmniej czterech osób. Lekko ranni byli Otto Beier i Emil Beier. Johann Breitzke, ranny 3 maja 1915 roku, w styczniu 1916 roku został podany jako poległy. Karl Breitzke miał w 1915 roku lekki wypadek, a w czerwcu 1918 roku na liście poległych jest człowiek o tym samym imieniu i nazwisku. Przy nazwisku podawano zwykle miejsce urodzenia. Indeks przypisał wszystkie wpisy do Marienhof pod Człuchowem, ale w druku tego nie rozstrzygnięto. Czy ktoś z nich urodził się w Kijnie, nie wiemy. [89](https://des.genealogy.net/eingabe-verlustlisten/search) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173)
+Na niemieckich listach strat z lat 1914–1919 jest siedem wpisów „Marienhof, Schlochau”. Dotyczą co najmniej czterech osób. Lekko ranni byli Otto Beier i Emil Beier. Johann Breitzke, ranny 3 maja 1915 roku, w styczniu 1916 roku został podany jako poległy. Karl Breitzke miał w 1915 roku lekki wypadek, a w czerwcu 1918 roku na liście poległych jest człowiek o tym samym imieniu i nazwisku. Przy nazwisku podawano zwykle miejsce urodzenia. Indeks przypisał wszystkie wpisy do Marienhof pod Człuchowem, ale w druku tego nie rozstrzygnięto. Nazwisko Breitzke mają też trzy wpisy przypisane do sąsiedniego Falkenwalde. To poszlaka, nie dowód. Czy ktoś z tych ludzi urodził się w Kijnie, nie wiemy. [89](https://des.genealogy.net/eingabe-verlustlisten/search) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173)
 
 ### Siedemdziesiąty czwarty Marienhof
 
@@ -524,6 +530,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1900** — Dwie klacze z Marienhof na sprzedaż. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_103_260200/page/n4/mode/1up)
 
 **1903** — Traugott Gamp ma w Marienhof 425 hektarów. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+
+**1 VII 1906** — Transformator w Marienhof na planie sieci elektrycznej. [90](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
 **1910** — Nazwa Marienhof na egzemplarzu mapy z datą w dopisku. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Hammerstein_1910_UW.jpg)
 
@@ -1016,6 +1024,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
    Siedem wpisów „Marienhof, Schlochau”, s. 6717, 8121, 9769, 10954, 11151, 13549 i 24085. Baza na licencji CC0, doi 10.5281/zenodo.18330751. — Odczyt ze skanu · XII 2026
+
+90. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
+   Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Marienhof transformator 15 kW. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
