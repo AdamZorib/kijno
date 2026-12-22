@@ -6,7 +6,7 @@ Kronika osady w gminie Czarne, powiat człuchowski. Wydanie z 21 grudnia 2026 r.
 
 Po rozpakowaniu otwórz `index.html`. Liczba pozycji bibliograficznych wynosi 105. Kronika zawiera reprodukcje w czytelni (53), dwie mapy z punktami i niemieckie streszczenie. Wybierz przypis, żeby przejść do opisu źródła. Przy powiększaniu skanu można sprawdzić, co znajduje się w sąsiednich wierszach.
 
-Osobną opowieść „Cztery domy” otwiera plik `opowiesc.html`. Prolog, 28 rozdziałów i epilog liczą łącznie około 6230 słów tekstu głównego. Przy tempie 200 słów na minutę lektura zajmuje około 33 min. To wydanie tekstowe bez nagrania audio.
+Osobną opowieść „Cztery domy” otwiera plik `opowiesc.html`. Prolog, 28 rozdziałów i epilog liczą łącznie około 6230 słów tekstu głównego. Przy tempie 200 słów na minutę lektura zajmuje około 31 min. To wydanie tekstowe bez nagrania audio.
 
 Obie strony, ilustracje i kroje pisma działają lokalnie. Odsyłacze do bibliotek, archiwów i sąsiednich kronik wymagają internetu.
 
