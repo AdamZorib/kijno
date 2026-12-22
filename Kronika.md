@@ -312,7 +312,7 @@ W 1973 roku zakład w Kijnie poszukiwał magazyniera i dwóch traktorzystów.
 
 ### Z której strony przyszło siedmioro dzieci
 
-W sierpniu 1946 roku nauczycielka Klementyna Dominas zapisała do szkoły w sąsiedniej Sokolej Dąbrowie jedenaścioro dzieci ze wsi i siedmioro z majątku. Siedmioro to dość mała grupa, żeby na szkolnym zdjęciu ktoś mógł rozpoznać wszystkich po kolei. Dość duża, by szukać kilku rodzin naraz. [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+W sierpniu 1946 roku nauczycielka Klementyna Dominas zapisała do szkoły w sąsiednim Sokolu, zwanym wtedy Sokolą Dąbrową, jedenaścioro dzieci ze wsi i siedmioro z majątku. Siedmioro to dość mała grupa, żeby na szkolnym zdjęciu ktoś mógł rozpoznać wszystkich po kolei. Dość duża, by szukać kilku rodzin naraz. [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
 Nauczycielka nie podała nazwy majątku. Dawne spisy przy Sokolu wymieniały i Kijno, i Mokrzenicę. Najcenniejsza byłaby więc pierwsza strona dziennika z rubryką na adres albo podpisane zdjęcie z nazwiskami i nazwą osady. Samo otwarcie szkoły Dominas opisała szczegółowo. Można o nim przeczytać w [kronice Sokola](https://adamzorib.github.io/sokole/#zapisy). [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
@@ -355,7 +355,7 @@ Dysponujemy nazwą osady z lat powojennych, nazwą pracodawcy z ogłoszenia i�
 
 ### Do pracy potrzebne dwie rodziny
 
-Najwcześniejsze spośród odnalezionych tu ogłoszeń, w których pracodawca przedstawia się jako Państwowe Gospodarstwo Rolne Kijno, ukazało się 3 lutego 1970 roku. Do obory miały się zgłosić dwie rodziny. Z każdej miały się zgłosić do pracy dwie osoby. Obiecano mieszkanie rodzinne. W kilku ostatnich słowach zmieściło się to, co mogło przesądzić o przeprowadzce z dziećmi. Szkoła, przedszkole, sklep i autobus. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4)
+Najwcześniejsze spośród odnalezionych tu ogłoszeń, w których pracodawca przedstawia się jako Państwowe Gospodarstwo Rolne Kijno, ukazało się 3 lutego 1970 roku. Do obory szukano dwóch rodzin. Z każdej miały pracować dwie osoby. Obiecano mieszkanie rodzinne. W kilku ostatnich słowach zmieściło się to, co mogło przesądzić o przeprowadzce z dziećmi. Szkoła, przedszkole, sklep i autobus. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4)
 
 W październiku 1971 roku czekano już na jedną rodzinę. Po raz pierwszy w tej serii ogłoszeń dowiadujemy się, że obora wydojowa była zmechanizowana. We wrześniu 1972 roku powrócił wymóg dwóch osób z każdej z dwóch rodzin. Tym razem podano staż pracy od trzech do pięciu lat. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
 
@@ -625,9 +625,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 X 1971** — Ogłoszenie o pracy w zmechanizowanej oborze. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6)
 
-**29 IX 1972** — Wymagany staż od trzech do pięciu lat. [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
-
 **31 XII 1971** — „PGR Kijnowo” w spisie dróg zakładowych. [99](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
+
+**29 IX 1972** — Wymagany staż od trzech do pięciu lat. [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
 
 **1973** — Ogłoszenie o trzech miejscach pracy w Kijnie. [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
@@ -764,7 +764,7 @@ Miasto, od którego wziął nazwę arkusz. W 1910 roku dla mieszkańców gminy 
 
 ### Sokole (Falkenwalde)
 
-Tutaj zaczynają się poszukiwania Kijna w księgach statystycznych. Obie miejscowości zapisywano w jednym wierszu. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [10](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+Tutaj zaczynają się poszukiwania Kijna w księgach statystycznych. W spisach z 1885 i 1925 roku obie miejscowości zapisano w jednym wierszu. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [10](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 ### Sierpowo (Breitenfelde)
 
