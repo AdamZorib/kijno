@@ -499,7 +499,7 @@ Na 28 lutego 2022 roku wyznaczono końcowy odbiór kanalizacji w Kijnie, Sokolu 
 
 ### Świetlica do remontu
 
-W 2005 roku gmina zapisała świetlicę w Kijnie do kapitalnego remontu. Z unijnego programu dla wsi na lata 2007–2013 wyremontowano ją i wyposażono za 21 213,05 zł. Na większą przebudowę czekała do 2023 roku. [104](https://bip.czarne.pl/dokumenty/2096) [105](https://bip.czarne.pl/dokumenty/2813)
+W 2005 roku gmina zapisała świetlicę w Kijnie do kapitalnego remontu. Z unijnego programu dla wsi na lata 2007–2013 wyremontowano ją i wyposażono za 21 213,05 zł. Tę samą kwotę strategia podaje przy drugim projekcie w Kijnie, więc jedna z nich może być pomyłką. Na większą przebudowę czekała do 2023 roku. [104](https://bip.czarne.pl/dokumenty/2096) [105](https://bip.czarne.pl/dokumenty/2813)
 
 ### Cztery godziny po południu
 
