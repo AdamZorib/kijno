@@ -268,6 +268,8 @@ Może urzędnik pomylił majątki o tej samej niemieckiej nazwie. Spis z 1914 r
 
 Zagadki dokłada spis obwodów głosowania z 1952 roku. Kijno stoi w nim wśród wybudowań miasta Debrzno, a Kujanki w gminie Gwieździn. Przy gminie Cierznie są Sokole i Mokrzenica, bez Kijna. To nie pierwszy taki zapis. Już wykaz z 1948 roku ma przy Debrznie majątek Bartoszówka, dawniej Marienhof. W 1950 roku ogłoszono, że Bartoszówka będzie się nazywać Kujanki, a Marianów pod Krępskiem Kijno. Dwa lata później jest odwrotnie. Czy nazwy zamieniono miejscami i czy przy Debrznie był osobny, trzeci Marienhof, nie wiemy. Przy Sokolu żaden z tych trzech wykazów Kijna nie wymienia. [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [95](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up) [96](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
+Podobnie jest w spisie telefonów na 1954 rok. PGR Kijno stoi w nim w sieci Debrzno, a nie Czarne. To najpewniej to samo Kijno, które dwa lata wcześniej dopisano do Debrzna. W sieci Czarne są dwa gospodarstwa zespołu Wyczechy: Sokole 1, numer 19, i Sokole 2, numer 17. Nazwę Sokole I łączy się z naszą osadą, więc pod numerem 19 było prawdopodobnie dzisiejsze Kijno. [106](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16)
+
 Nazwę Sokole dla Falkenwalde ogłoszono w 1947 roku. W 1948 roku przy gromadzie nr 7 w gminie Cierznie zestawiono Sokole i Mokrzenicę. Dla Kijna zabrakło odrębnej pozycji. [17](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3) [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
 ![Falkenwalde w powiecie człuchowskim](assets/nazwa3.jpg)
@@ -602,6 +604,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1950** — Marianów w gminie Gwieździn otrzymuje nazwę Kijno. Wykazy z tych lat sobie przeczą. [95](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
 
 **VIII 1952** — Wykaz obwodów wymienia Kijno wśród wybudowań Debrzna. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
+
+**1954** — W spisie telefonów PGR Kijno pod Debrznem, a Sokole 1 pod Czarnem. [106](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up)
 
 **1954–1972** — Kolejne zmiany granic gromad wokół Sokola. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [22](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
@@ -1127,6 +1131,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
    Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 27, remont świetlicy w Kijnie. — Odczyt ze skanu · XII 2026
+
+106. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) · PL  
+   S. 52, sieć Czarne: PGR zespołu Wyczechy, Sokole 1 i Sokole 2. S. 55, sieć Debrzno (obraz n31): PGR Kijno. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
