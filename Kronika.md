@@ -250,7 +250,7 @@ Po wojnie osada miała co najmniej trzy polskie nazwy. Dwie z nich można przeg
 
 ### Co wpisywano przed 1950 rokiem?
 
-Językoznawca Andrzej Chludziński odnotował dla lat 1945–1950 nazwy Marianów i Sokole I. Przy Kijnie podał zapis z 1951 roku. O rok wcześniejszy przykład znajdujemy w „Monitorze Polskim”. Nie wiemy, w jakiej kolejności mieszkańcy używali dwóch przejściowych nazw. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+Językoznawca Andrzej Chludziński odnotował dla lat 1945–1950 nazwy Marianów i Sokole I. Przy Kijnie podał zapis z 1951 roku. O rok wcześniejszy przykład znajdujemy w „Monitorze Polskim”. W wykazie nazw powiatu człuchowskiego, ogłoszonym w Szczecinie 28 kwietnia 1947 roku, jest jeszcze jedna. Przy Marienhof stoi tam **Jarzygniew**, w drugim przypadku „Jarzygniewa”, a wiersz niżej, przy Marienhof Gut, Kujanki. [93](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14/mode/1up) Trzy lata później „Monitor Polski” rozdzielił te same dwie niemieckie nazwy między Kijno i Kujanki. Jarzygniew to więc najpewniej Kijno, choć wykaz nie podaje sąsiedniej wsi. Nie wiemy, czy ktoś tej nazwy używał ani w jakiej kolejności następowały po sobie pozostałe. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
 ![Pod literą M](assets/marian.jpg)
 
@@ -1050,6 +1050,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [„Der Gesellige”, nr 294, 16 XII 1900 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_294_260985/page/n4/mode/1up) · DE  
    Korespondencja z Człuchowa z 13 grudnia. Wybory do sejmiku powiatowego, wśród wybranych właścicieli Gamp-Marienhof. — Odczyt ze skanu · XII 2026
+
+93. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14/mode/1up) · PL  
+   28 IV 1947. Ogłoszenie Urzędu Wojewódzkiego z 6 III o nazwach miejscowości powiatu człuchowskiego. S. 253, przysiółki, l.p. 132 i 133: „Jarzygniew, -wa, jarzygniewski, Marienhof” i „Kujanki, -nek, kujanecki, Marienhof Gut”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
