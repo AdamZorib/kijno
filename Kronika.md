@@ -4,7 +4,7 @@ Kronika osady w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzi
 
 ## 1363–1773 · Zanim na mapie pojawił się Marienhof
 
-Najstarszy pewny ślad mieszkańców Kijna w tej kronice kryje się pod tabelą z 1885 roku. Żeby trafić na właściwą stronę, trzeba najpierw poznać nazwy trzech sąsiadów. Sokole, Mokrzenica i Sierpowo występują razem w opisie granic starszym o prawie pięć stuleci. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Najstarszy znany nam spis mieszkańców Kijna to jeden wiersz w książce z 1868 roku. Następny ślad kryje się pod tabelą z 1885 roku. Żeby trafić na właściwe strony, trzeba najpierw poznać nazwy trzech sąsiadów. Sokole, Mokrzenica i Sierpowo występują razem w opisie granic starszym o prawie pięć stuleci. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 > **W tej kronice**Dwie studnie. Skąd się wzięło Sokole II?Rodziny, których szukał PGR Kijno w 1970 rokuSkąd różnica stu hektarów?Wybory w świetlicy i dwa egzemplarze protokołu
 
@@ -76,7 +76,7 @@ W jednym zdaniu niemieckiego spisu mieszczą się dwie osady. Przy Marienhof st
 
 ### Najpierw szukaj Sokola
 
-W podręczniku statystycznym Jacobsona wydanym w 1868 roku wieś Falkenwalde ma numer 72. Podano 78 budynków, w tym 32 mieszkalne, i 271 osób. W rozkładówce brakuje podziału, z którego można byłoby wydzielić mieszkańców Kijna. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+W podręczniku statystycznym Jacobsona wydanym w 1868 roku wieś Falkenwalde ma numer 72. Podano 78 budynków, w tym 32 mieszkalne, i 271 osób. To liczby samej wsi, bez Kijna. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
 ![Początek wiersza 72](assets/jacob212.jpg)
 
@@ -86,9 +86,19 @@ S. 130. Przy Falkenwalde widnieje określenie Dorf. Urzędy i parafie pomagają
 
 S. 131. Po powierzchni podano wszystkie budynki, budynki mieszkalne i liczbę ludności. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
+### Sto dwadzieścia jeden wierszy dalej
+
+Kijno ma w tej książce własny wiersz. Stoi osiem stron dalej, pod numerem 193: Marienhof, kolonia należąca do gminy Falkenwalde. Policzono 11 budynków, w tym cztery mieszkalne, i 66 osób. Wszyscy byli ewangelikami i należeli do parafii w Czarnem. Dzieci miały chodzić do szkoły w Sokolu, a listy przychodziły przez Czarne. Powierzchni osobno nie podano, tabela odsyła do Falkenwalde. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+
+To dziś najstarszy znany nam spis mieszkańców Kijna. Siedemnaście lat później urzędnicy znów naliczyli tu cztery domy, a osób 69. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![Wiersz 193, czyli Kijno](assets/jacob193.jpg)
+
+S. 138 i 139, nagłówki tabeli i jeden wiersz złożone razem. Liczby od lewej w drugiej części: budynki, domy mieszkalne, mieszkańcy, ewangelicy. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+
 ### Spis, w którym brakuje Marienhof
 
-Dziesięć lat przed Jacobsonem wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Oba należały do dóbr Hammerstein. Pod literą M nie ma Marienhof. Być może majątku jeszcze nie założono, ale redaktor mógł też pominąć małą osadę albo doliczyć ją do sąsiadów. Pewne jest, że w 1885 roku Marienhof już istniał. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+Dziesięć lat przed Jacobsonem wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Oba należały do dóbr Hammerstein. Pod literą M nie ma Marienhof. Być może osady jeszcze nie założono, ale redaktor mógł też pominąć małe miejsce albo doliczyć je do sąsiadów. Pewne jest, że w 1868 roku Marienhof już istniał. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
 ### 1 grudnia 1885 roku
 
@@ -515,7 +525,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1858** — Księga adresowa wymienia Mokrzenicę, ale nie Marienhof. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
-**1868** — Jacobson opisuje wieś Falkenwalde. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+**1868** — Pierwszy znany spis Marienhof: cztery domy i 66 osób. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
 **1 XII 1885** — Cztery domy i 69 osób w Marienhof. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -631,6 +641,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
+| 1868 | 66 | Kolonia Marienhof, cztery domy mieszkalne. Rok wydania książki. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1885 | 69 | Osoby w czterech domach w Marienhof, wyodrębnione w przypisie do spisu. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1912–1913 | 81 | Mieszkańcy majątku według leksykonu. Podajemy lata wydania. [36](https://www.meyersgaz.org/place/10472033) |
 | 2021 | 117 | Narodowy Spis Powszechny, osada Kijno. [51](https://czarne.pl/solectwo-kijno.html) |
@@ -675,6 +686,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 ### Gdzie szukać śladów rodziny?
 
 Szukaj łącznie słów *Marienhof, Falkenwalde, Kreis Schlochau*. Zapis *Gut Marienhof* może prowadzić do Kujanek. Jeśli przy akcie pojawia się Kramsk, porównaj go z hasłem dla tamtej miejscowości. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
 
 Dla początku XX wieku sprawdź *Standesamt Hammerstein* oraz księgi obu parafii w Czarnem. Gdy w dokumencie wpisano Krummensee, zwróć uwagę, czy mowa o okręgu urzędowym. W kolejnych okresach właściwość urzędów mogła się zmieniać. [9](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [15](https://www.territorial.de/pommern/schlocha/gem1945.htm)
 
@@ -742,7 +755,7 @@ Na południu droga z Kijna dochodzi do długiego szeregu zagród. Wieś można 
 
 ## Marienhof bei Falkenwalde
 
-Das heutige Kijno liegt zwischen Sokole und Sierpowo in der Gemeinde Czarne. Der Wohnplatz Marienhof gehörte zur Landgemeinde Falkenwalde im Kreis Schlochau. Bei der Volkszählung vom 1. Dezember 1885 wurden für Marienhof vier Wohnhäuser und 69 Einwohner verzeichnet. Der entscheidende Hinweis steht in der Fußnote zur Gemeinde Nr. 25 auf Seite 159. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+Das heutige Kijno liegt zwischen Sokole und Sierpowo in der Gemeinde Czarne. Der Wohnplatz Marienhof gehörte zur Landgemeinde Falkenwalde im Kreis Schlochau. Jacobsons Handbuch von 1868 verzeichnet die Kolonie Marienhof unter Nr. 193 mit vier Wohnhäusern und 66 evangelischen Einwohnern. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Bei der Volkszählung vom 1. Dezember 1885 wurden für Marienhof vier Wohnhäuser und 69 Einwohner verzeichnet. Der entscheidende Hinweis steht in der Fußnote zur Gemeinde Nr. 25 auf Seite 159. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 In Meyers Ortslexikon führt der Verweis unter Marienhof Nr. 74 zum Eintrag Falkenwalde Nr. 6. Dort sind 81 Einwohner für das Gut vermerkt. Das gleichnamige Gut in der Landgemeinde Kramsk heißt heute Kujanki. Auch der Landkreis allein genügt also nicht zur Unterscheidung. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
@@ -774,7 +787,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Odessa Digital Library. Indeks katastru na podstawie wcześniejszych odpisów, objaśnienia po angielsku. Szukaj Falckenwalde, Hammerstein, Schlochau, 18113045, 6041, 46, 21. Pisownia nazwisk według indeksu. — Indeks niemieckich zapisów · XII 2026
 
 6. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) · DE  
-   Gdańsk 1868, powiat Schlochau, s. 130–131, nr 72. Tabele na dwóch sąsiednich stronach. Rok wydania nie jest datą spisu. — Odczyt obu stron · XII 2026
+   Gdańsk 1868, powiat Schlochau, s. 130–131, nr 72, oraz s. 138–139, nr 193 (Marienhof). Tabele na dwóch sąsiednich stronach. Rok wydania nie jest datą spisu. — Odczyt obu wierszy na skanie · XII 2026
 
 7. [Gemeindelexikon für die Provinz Westpreussen](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) · DE  
    Spis 1 XII 1885, Kreis Schlochau, s. 158–159, nr 25. Pomorska Biblioteka Cyfrowa. — Odczyt obu stron · XII 2026
