@@ -134,6 +134,8 @@ W maju 1900 roku w Marienhof stały też na sprzedaż dwie klacze. Sześciolet
 
 „Der Gesellige”, 4 maja 1900 r. Ogłoszenie z Marienhof koło Hammerstein. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_103_260200/page/n4/mode/1up)
 
+W grudniu 1900 roku gazeta podała wyniki wyborów do sejmiku powiatu człuchowskiego. W grupie wielkich właścicieli ziemskich wybrano między innymi Gampa z Marienhof. Dopisku, o który Marienhof chodzi, w notatce nie ma. Na Kijno wskazuje nazwisko właściciela. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_294_260985/page/n4/mode/1up)
+
 Imię poznajemy z księgi adresowej z 1903 roku. Właścicielem był Traugott Gamp. Majątek miał 425 hektarów, w tym 384 hektary pól, 35 hektarów pastwisk i tylko 5 hektarów lasu. W stajniach i oborach naliczono 28 koni, 80 sztuk bydła, 500 owiec i 40 świń. Sześć lat wcześniej na sprzedaż wystawiono przeszło 430 hektarów, więc prawie cała ziemia nadal była w jednym ręku. Mniej było tylko lasu. Od kiedy Gamp tu gospodarował, nie wiadomo. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 ![Traugott Gamp i jego majątek](assets/adr03.webp)
@@ -538,6 +540,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 VII 1899** — Artyleria strzela między Falkenwalde a Marienhof. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
 **V 1900** — Dwie klacze z Marienhof na sprzedaż. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_103_260200/page/n4/mode/1up)
+
+**XII 1900** — Gamp z Marienhof wybrany do sejmiku powiatowego. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_294_260985/page/n4/mode/1up)
 
 **1903** — Traugott Gamp ma w Marienhof 425 hektarów. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
@@ -1043,6 +1047,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 3](https://archive.org/details/10000947bsb/page/n167/mode/1up) · DE  
    Halle 1822, s. 165–166, poz. 496–508, wszystkie hasła Marienhof. — Odczyt ze skanu · XII 2026
+
+92. [„Der Gesellige”, nr 294, 16 XII 1900 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_294_260985/page/n4/mode/1up) · DE  
+   Korespondencja z Człuchowa z 13 grudnia. Wybory do sejmiku powiatowego, wśród wybranych właścicieli Gamp-Marienhof. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
