@@ -40,7 +40,9 @@ W niemieckim leksykonie prehistorii z lat dwudziestych XX wieku jest zdjęcie 
 
 Tablica 117 leksykonu Maxa Eberta. Na szyjce, tuż pod pokrywką, widać nos. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up)
 
-Takie popielnice z zaznaczoną twarzą należą do kultury pomorskiej z wczesnej epoki żelaza. Z Marienhof pochodziły też żelazne szczypczyki o szerokich końcach. Archeolog Ernst Petersen, który je spisał, odesłał do sprawozdania gdańskiego muzeum za 1902 rok, strona 33. Tam najpewniej opisano okoliczności odkrycia. Do samego sprawozdania jeszcze nie dotarliśmy. [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up)
+Takie popielnice z zaznaczoną twarzą należą do kultury pomorskiej z wczesnej epoki żelaza. Z Marienhof pochodziły też żelazne szczypczyki o szerokich końcach. Archeolog Ernst Petersen, który je spisał, odesłał do sprawozdania gdańskiego muzeum za 1902 rok, strona 33. Tam najpewniej opisano okoliczności odkrycia. Cyfrowej kopii sprawozdania nie znaleźliśmy. [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up)
+
+Petersen zestawił też miejsca, w których odkryto groby. W powiecie człuchowskim ma na liście Marienhof i sąsiednie Breitenfelde, dzisiejsze Sierpowo. Urna i szczypczyki leżały więc najpewniej w grobie. Ile było tam grobów i na którym polu, lista nie podaje. [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up)
 
 Marienhof to dawna nazwa Kijna i innej miejscowości o tej nazwie w powiecie człuchowskim nie znaleźliśmy. Najpewniej więc oba przedmioty wydobyto z tutejszej ziemi, za czasów, gdy majątek należał do Gampa. Miejsca wykopu nie znamy, nie wiemy też, czy zabytki przetrwały wojnę. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up) [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up) [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
@@ -116,6 +118,12 @@ W lipcu 1897 roku majątek wystawiono na sprzedaż. Miał dobre budynki, około
 
 Czy ktoś coś wtedy kupił? Nie wiadomo. Gamp w każdym razie nie wyjechał. Trzy tygodnie po tym terminie znów szukał pracownika. W sierpniu 1899 roku chciał zatrudnić starszego inspektora do pilnowania ludzi, za 250 marek rocznie. W maju 1900 roku potrzebna była starsza dziewczyna albo niania do czworga małych dzieci. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_199_264684/page/n6/mode/1up) [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n10/mode/1up) [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201/page/n11/mode/1up)
 
+W maju 1900 roku w Marienhof stały też na sprzedaż dwie klacze. Sześcioletnia kasztanka miała być pięknym koniem pod siodło. Pięcioletnia siwa nadawała się i do jazdy, i do powozu. Kto je sprzedawał, w ogłoszeniu nie napisano. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_103_260200/page/n4/mode/1up)
+
+![Dwie klacze na sprzedaż](assets/konie00.webp)
+
+„Der Gesellige”, 4 maja 1900 r. Ogłoszenie z Marienhof koło Hammerstein. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_103_260200/page/n4/mode/1up)
+
 Imię poznajemy z księgi adresowej z 1903 roku. Właścicielem był Traugott Gamp. Majątek miał 425 hektarów, w tym 384 hektary pól, 35 hektarów pastwisk i tylko 5 hektarów lasu. W stajniach i oborach naliczono 28 koni, 80 sztuk bydła, 500 owiec i 40 świń. Sześć lat wcześniej na sprzedaż wystawiono przeszło 430 hektarów, więc prawie cała ziemia nadal była w jednym ręku. Mniej było tylko lasu. Od kiedy Gamp tu gospodarował, nie wiadomo. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 ![Traugott Gamp i jego majątek](assets/adr03.webp)
@@ -129,6 +137,12 @@ Latem 1899 roku majątek znalazł się na skraju ćwiczeń artylerii. 15 lipca 3
 Kolejnym znanym właścicielem był Splettstößer. Znamy go z jednej wiadomości, tej, w której się z majątkiem żegnał. 22 grudnia 1912 roku pisano z Czarnego, że sprzedał dobra Marienhof, położone około czterech kilometrów od miasta. Zapłacono 450 000 marek. Kupił je Kumm z Bydgoszczy, człowiek żyjący z kapitału. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
 
 W gazecie stoi, że majątek miał 17 000 mórg. To byłoby ponad cztery tysiące hektarów. Zecer najpewniej dołożył jedno zero. W ogłoszeniu z 1897 roku ziemi było około 1700 mórg, a w 1903 roku 425 hektarów, czyli mniej więcej tyle samo. Nie ustaliliśmy, kiedy majątek trafił do Splettstößera i czy dostał go prosto od Gampa. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up) [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up) [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+
+W spisie telefonów z października 1914 roku Kumm jest już właścicielem majątku. Do Marienhof dzwoniło się pod numer 121 w sieci Czarnego. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
+
+![Numer 121, Kumm](assets/tel14.webp)
+
+Spis telefonów z października 1914 r., s. 87, wycinek. W środku Kumm, Marienhof. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
 
 ### Siedemdziesiąty czwarty Marienhof
 
@@ -505,6 +519,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 VII 1899** — Artyleria strzela między Falkenwalde a Marienhof. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
+**V 1900** — Dwie klacze z Marienhof na sprzedaż. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_103_260200/page/n4/mode/1up)
+
 **1903** — Traugott Gamp ma w Marienhof 425 hektarów. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 **1910** — Nazwa Marienhof na egzemplarzu mapy z datą w dopisku. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Hammerstein_1910_UW.jpg)
@@ -514,6 +530,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1912** — Splettstößer sprzedaje majątek Kummowi za 450 000 marek. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
 
 **1912–1913** — Dwa tomy leksykonu prowadzą do majątku. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033)
+
+**X 1914** — Kumm w Marienhof ma telefon numer 121. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
 
 **1925** — Trzy miejscowości pod numerem 25. [10](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
@@ -980,13 +998,19 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Tablica 117, a. Urna z nosem, Marienhof w powiecie człuchowskim, muzeum w Gdańsku. — Odczyt ze skanu · XII 2026
 
 84. [Ernst Petersen, Die frühgermanische Kultur in Ostdeutschland und Polen, 1929 r.](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up) · DE  
-   S. 145–146, załącznik 22, poz. 21. Żelazne szczypczyki z Marienhof. — Odczyt ze skanu · XII 2026
+   S. 145–146, załącznik 22, poz. 21. Żelazne szczypczyki z Marienhof. S. 176, Marienhof i Breitenfelde w wykazie znalezisk grobowych. — Odczyt ze skanu · XII 2026
 
 85. [Reichstelefonbuch, t. III, 1942, sieć Hammerstein](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1068/mode/1up) · DE  
    S. 1043. Numer 318, Kumm’sche Erben, Marienhof. — Odczyt ze skanu · XII 2026
 
 86. [„Die Presse”, Toruń, nr 302, grudzień 1912 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up) · DE  
    Obraz 5, wiadomość z Hammerstein z 22 grudnia. Splettstößer sprzedaje Marienhof Kummowi. — Odczyt ze skanu · XII 2026
+
+87. [„Der Gesellige”, nr 103, 4 V 1900 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_103_260200/page/n4/mode/1up) · DE  
+   Obraz 4, ogłoszenie 3869. Dwie klacze na sprzedaż w Marienhof koło Hammerstein. — Odczyt ze skanu · XII 2026
+
+88. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, październik 1914 r.](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up) · DE  
+   S. 87, sieć Hammerstein. Numer 121, Kumm, właściciel majątku, Marienhof. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
