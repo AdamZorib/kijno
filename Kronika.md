@@ -513,6 +513,8 @@ Klubowicze robili kwiaty z bibuły, malowali dynie, składali origami i własn
 
 W 2002 roku spisano 52 gospodarstwa domowe. Najwięcej było trzyosobowych, aż trzynaście. Spis w 2021 roku dał wynik 117 mieszkańców. Według zestawienia gminnego od 1998 roku populacja zmalała o 17,6 procent. W projekcie strategii dla roku 2022 przy Kijnie widnieje 119 osób. [51](https://czarne.pl/solectwo-kijno.html) [33](https://rada.czarne.pl/pliki/czarne/zalaczniki/67/strategia-rozwoju-gminy-czarne-do-roku-2032.pdf#page=42)
 
+Spadek o 17,6 procent gmina najpewniej liczyła od spisu z 1988 roku, a nie od stanu z 1998 roku. Bank Danych Lokalnych GUS podaje wynik tamtego spisu, 142 osoby, pod rokiem 1998. Różnica między 142 a 117 osobami to właśnie 17,6 procent. To nasz wniosek, bo strona gminy nie podaje liczby początkowej. W spisie z 2002 roku Kijno miało 158 mieszkańców, więc po 1988 roku osada najpierw urosła. [107](https://bdl.stat.gov.pl/bdl/start)
+
 Spis z marca 2011 roku podaje 148 osób, po 74 kobiety i mężczyzn. Do następnego spisu w 2021 roku ubyło więc 31 mieszkańców. [102](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
 ![Między Sokolem a Biernatką](assets/str10.jpg)
@@ -690,7 +692,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1868 | 66 | Kolonia Marienhof, cztery domy mieszkalne. Rok wydania książki. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1885 | 69 | Osoby w czterech domach w Marienhof, wyodrębnione w przypisie do spisu. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1912–1913 | 81 | Mieszkańcy majątku według leksykonu. Podajemy lata wydania. [36](https://www.meyersgaz.org/place/10472033) |
-| 2021 | 117 | Narodowy Spis Powszechny, osada Kijno. [51](https://czarne.pl/solectwo-kijno.html) |
+| 1988 | 142 | Spis powszechny. W banku danych GUS pod rokiem 1998. [107](https://bdl.stat.gov.pl/bdl/start) |
+| 2002 | 158 | Spis powszechny. [107](https://bdl.stat.gov.pl/bdl/start) |
+| 2011 | 148 | Spis powszechny, stan na 31 marca. [102](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) |
+| 2021 | 117 | Narodowy Spis Powszechny, osada Kijno. [51](https://czarne.pl/solectwo-kijno.html) [107](https://bdl.stat.gov.pl/bdl/start) |
 | 2022 | 119 | Wykres w projekcie strategii gminy. [33](https://rada.czarne.pl/pliki/czarne/zalaczniki/67/strategia-rozwoju-gminy-czarne-do-roku-2032.pdf#page=42) |
 | 1 I 2025 | 115 | Zameldowani na pobyt stały i czasowy. [25](https://bip.czarne.pl/pobierz/13669#page=14) |
 | 31 XII 2025 | 105 | Stan na koniec roku w tym samym raporcie. [25](https://bip.czarne.pl/pobierz/13669#page=14) |
@@ -1134,6 +1139,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) · PL  
    S. 52, sieć Czarne: PGR zespołu Wyczechy, Sokole 1 i Sokole 2. S. 55, sieć Debrzno (obraz n31): PGR Kijno. — Odczyt ze skanu · XII 2026
+
+107. [Główny Urząd Statystyczny, Bank Danych Lokalnych, ludność miejscowości w spisach z 1988, 2002 i 2021 r.](https://bdl.stat.gov.pl/bdl/start) · PL  
+   Kijno, identyfikator 0742517: 142 osoby w 1988 r., 158 w 2002 r. i 117 w 2021 r. Tematy P2883, P2867 i P4182. Bank podaje pierwszą liczbę pod rokiem 1998, ale temat nosi tytuł „Ludność wg faktycznego miejsca zamieszkania i płci (dane NSP - 1988)”. Odczytano przez interfejs programistyczny banku. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
