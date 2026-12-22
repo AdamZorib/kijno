@@ -98,7 +98,9 @@ S. 138 i 139, nagłówki tabeli i jeden wiersz złożone razem. Liczby od lewej 
 
 ### Spis, w którym brakuje Marienhof
 
-Dziesięć lat przed Jacobsonem wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Oba należały do dóbr Hammerstein. Pod literą M nie ma Marienhof. Być może osady jeszcze nie założono, ale redaktor mógł też pominąć małe miejsce albo doliczyć je do sąsiadów. Pewne jest, że w 1868 roku Marienhof już istniał. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Jeszcze starszy słownik Mützella, z 1822 roku, zna trzynaście miejscowości o nazwie Marienhof, ale żadnej w powiecie Schlochau. Taki brak też niczego nie dowodzi. [91](https://archive.org/details/10000947bsb/page/n167/mode/1up)
+Dziesięć lat przed Jacobsonem wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Falkenwalde należało do dóbr Hammerstein. Mokernitz w spisie miejscowości jest „zu Hammerstein”, a w opisie miasta zaliczono go do dawnych folwarków miejskich. Pod literą M nie ma Marienhof. Być może osady jeszcze nie założono, ale redaktor mógł też pominąć małe miejsce albo doliczyć je do sąsiadów. Pewne jest, że w 1868 roku Marienhof już istniał. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Jeszcze starszy słownik Mützella, z 1822 roku, zna trzynaście miejscowości o nazwie Marienhof, ale żadnej w powiecie Schlochau. Taki brak też niczego nie dowodzi. [91](https://archive.org/details/10000947bsb/page/n167/mode/1up)
+
+Nie ma jej też w leksykonie Niemiec Eugena Huhna. W tomie z 1846 roku wymieniono ponad dwadzieścia miejscowości o nazwie Marienhof, ale żadnej w powiecie człuchowskim. [94](https://archive.org/details/11416182bsb/page/n314/mode/1up)
 
 ### 1 grudnia 1885 roku
 
@@ -1013,7 +1015,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Obraz 11. Gamp szuka opiekunki do czworga dzieci. — Odczyt ze skanu · XII 2026
 
 80. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) · DE  
-   S. 199. Folwark Mokernitz, 43 osoby, należy do dóbr Hammerstein. W spisie powiatu brak nazwy Marienhof. — Odczyt ze skanu · XII 2026
+   S. 199. Folwark Mokernitz, 43 osoby, „zu Hammerstein geh.”. Na s. 198 Mockernitz wśród dawnych folwarków miejskich. W spisie powiatu brak nazwy Marienhof. — Odczyt ze skanu · XII 2026
 
 81. [„Der Gesellige”, nr 160, 11 VII 1899 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up) · DE  
    Obraz 4. Ostre strzelanie 36. pułku artylerii polowej i zamknięcie dróg. — Odczyt ze skanu · XII 2026
@@ -1053,6 +1055,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14/mode/1up) · PL  
    28 IV 1947. Ogłoszenie Urzędu Wojewódzkiego z 6 III o nazwach miejscowości powiatu człuchowskiego. S. 253, przysiółki, l.p. 132 i 133: „Jarzygniew, -wa, jarzygniewski, Marienhof” i „Kujanki, -nek, kujanecki, Marienhof Gut”. — Odczyt ze skanu · XII 2026
+
+94. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 4](https://archive.org/details/11416182bsb/page/n314/mode/1up) · DE  
+   Hildburghausen 1846, s. 289–290. Ponad dwadzieścia miejscowości o nazwie Marienhof, żadna w powiecie Schlochau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
