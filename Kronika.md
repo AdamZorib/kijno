@@ -497,6 +497,10 @@ Uzasadnienie planu, obraz 109, punkt 3. W poprzednim punkcie jest mowa o drodz
 
 Na 28 lutego 2022 roku wyznaczono końcowy odbiór kanalizacji w Kijnie, Sokolu i Sierpowie. Trzy miejscowości dostały razem 18,1 kilometra sieci i 88 podłączeń. Całość kosztowała 8 116 555,19 zł. Ile z tego przypadło na Kijno, raport nie podaje. [103](https://bip.czarne.pl/pobierz/9964)
 
+### Świetlica do remontu
+
+W 2005 roku gmina zapisała świetlicę w Kijnie do kapitalnego remontu. Z unijnego programu dla wsi na lata 2007–2013 wyremontowano ją i wyposażono za 21 213,05 zł. Na większą przebudowę czekała do 2023 roku. [104](https://bip.czarne.pl/dokumenty/2096) [105](https://bip.czarne.pl/dokumenty/2813)
+
 ### Cztery godziny po południu
 
 Po rozbudowie świetlicy w 2023 roku na potrzeby m.in. Klubu Senior+ powstały trzy pomieszczenia z dostępem do aneksu kuchennego i dwóch łazienek. Powierzchnia użytkowa wyniosła 136,10 m². W 2024 roku klub oferował zajęcia dziesięciu osobom z gminy od poniedziałku do piątku w godzinach 16–20. [53](https://ops.czarne.pl/klub-senior-w-kijnie-opis-zrealizowanego-zadania-2023-rok.html) [54](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-kijnie-w-2024-r.html)
@@ -644,6 +648,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 XII 2002** — Zapowiedź remontu drogi w Kijnie. [69](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18)
 
 **2004** — Publikacja objaśnień do arkusza Okonek. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
+
+**2005** — Świetlica wymaga kapitalnego remontu. [104](https://bip.czarne.pl/dokumenty/2096)
 
 **21 XI 2007** — Rada uchwala statut sołectwa Kijno. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
 
@@ -1115,6 +1121,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Raport o stanie Gminy Czarne za 2021 rok](https://bip.czarne.pl/pobierz/9964) · PL  
    S. 27, obraz 31. Kanalizacja Kijna, Sokola i Sierpowa. — Odczyt ze skanu · XII 2026
+
+104. [Strategia rozwoju społeczno-gospodarczego miasta i gminy Czarne na lata 2005–2015](https://bip.czarne.pl/dokumenty/2096) · PL  
+   Wrzesień 2005 r. Pkt 9.4, stan świetlic. — Tekst cyfrowy · XII 2026
+
+105. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
+   Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 27, remont świetlicy w Kijnie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
