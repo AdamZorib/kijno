@@ -248,15 +248,23 @@ Kreis Schlochau, s. 49, pozycja 22. Jedynka w kolumnie list. Kolumna planów po
 
 ## 1945–1972 · Marianów, Sokole I, Kijno
 
-Po wojnie osada miała co najmniej trzy polskie nazwy. Dwie z nich można przegapić, jeśli szuka się wyłącznie w dziennikach urzędowych. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+Po wojnie z osadą łączono co najmniej trzy polskie nazwy. Jedna z nich, Marianów, w urzędowym wykazie z 1948 roku oznacza inny majątek. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
 ### Co wpisywano przed 1950 rokiem?
 
-Językoznawca Andrzej Chludziński odnotował dla lat 1945–1950 nazwy Marianów i Sokole I. Przy Kijnie podał zapis z 1951 roku. O rok wcześniejszy przykład znajdujemy w „Monitorze Polskim”. W wykazie nazw powiatu człuchowskiego, ogłoszonym w Szczecinie 28 kwietnia 1947 roku, jest jeszcze jedna. Przy Marienhof stoi tam **Jarzygniew**, w drugim przypadku „Jarzygniewa”, a wiersz niżej, przy Marienhof Gut, Kujanki. [93](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14/mode/1up) Trzy lata później „Monitor Polski” rozdzielił te same dwie niemieckie nazwy między Kijno i Kujanki. Jarzygniew to więc najpewniej Kijno, choć wykaz nie podaje sąsiedniej wsi. Nie wiemy, czy ktoś tej nazwy używał ani w jakiej kolejności następowały po sobie pozostałe. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+Językoznawca Andrzej Chludziński odnotował dla lat 1945–1950 nazwy Marianów i Sokole I. Pierwsza z nich w urzędowym wykazie dotyczy jednak innej osady, o czym niżej. Przy Kijnie podał zapis z 1951 roku. O rok wcześniejszy przykład znajdujemy w „Monitorze Polskim”. W wykazie nazw powiatu człuchowskiego, ogłoszonym w Szczecinie 28 kwietnia 1947 roku, jest jeszcze jedna. Przy Marienhof stoi tam **Jarzygniew**, w drugim przypadku „Jarzygniewa”, a wiersz niżej, przy Marienhof Gut, Kujanki. [93](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14/mode/1up) Trzy lata później „Monitor Polski” rozdzielił te same dwie niemieckie nazwy między Kijno i Kujanki. Jarzygniew to więc prawdopodobnie Kijno. Pewności nie ma, bo żaden z tych dwóch wykazów nie podaje gminy ani sąsiedniej wsi. Nie wiemy, czy ktoś tej nazwy używał ani w jakiej kolejności następowały po sobie pozostałe. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
 ![Pod literą M](assets/marian.jpg)
 
 Acta Cassubiana, t. 19, s. 389. Rzymska jedynka po nazwie Sokole przeszła do drugiego wiersza. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16)
+
+### Marianów leżał pod Krępskiem
+
+Nazwa Marianów budzi wątpliwość. W wykazie z sierpnia 1948 roku Marianów, dawniej Marienhof, to osiedle w gromadzie Krępsk, w gminie Gwieździn. To okolica drugiego majątku, dzisiejszych Kujanek. W czerwcu 1950 roku ogłoszono, że Marianów w gminie Gwieździn będzie się nazywał Kijno. Sokole należało wtedy do gminy Cierznie. [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [95](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
+
+Najpewniej urzędnik pomylił dwa majątki o tej samej niemieckiej nazwie. Spis z 1914 roku zna w powiecie tylko dwa: koło Czarnego i koło Stolzenfelde. Dziś Kijno leży koło Sokola, a pod Krępskiem są Kujanki. Możliwe też, że w 1950 roku nazwę Kijno naprawdę nadano osadzie pod Krępskiem, a na naszą przeszła później. Wykazy tego nie rozstrzygają. [97](https://archive.org/details/pbc.gda.pl.Verzeichnis_samtlicher_Ortschaften_in_der_Provinz_Westpreussen/page/n93/mode/1up) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+
+Zagadki dokłada spis obwodów głosowania z 1952 roku. Kijno stoi w nim wśród wybudowań miasta Debrzno, a Kujanki w gminie Gwieździn. Przy gminie Cierznie są Sokole i Mokrzenica, bez Kijna. Czy pod Debrznem była inna osada o tej nazwie, nie wiemy. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
 Nazwę Sokole dla Falkenwalde ogłoszono w 1947 roku. W 1948 roku przy gromadzie nr 7 w gminie Cierznie zestawiono Sokole i Mokrzenicę. Dla Kijna zabrakło odrębnej pozycji. [17](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3) [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
@@ -270,7 +278,7 @@ Szczeciński Dziennik Wojewódzki, s. 181. W gminie Cierznie w jednym miejscu 
 
 ### Dwa majątki w tym samym powiecie
 
-Na stronie 74 „Monitora Polskiego” z 1950 roku stoją blisko siebie Kijno, Wągrodno i Kujanki. Pierwsze i trzecie leżą w powiecie człuchowskim. Przy pierwszym zapisano Marienhof, przy trzecim Marienhof Gut. Samo słowo *Gut* na starej mapie Kijna mogłoby więc zmylić. [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) [14](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+Na stronie 74 „Monitora Polskiego” z 1950 roku stoją blisko siebie Kijno, Wągrodno i Kujanki. Pierwsze i trzecie leżą w powiecie człuchowskim. Przy pierwszym zapisano Marienhof, przy trzecim Marienhof Gut. Gminy w tym wykazie nie podano. Samo słowo *Gut* na starej mapie Kijna mogłoby więc zmylić. [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) [14](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
 
 ![Kijno, Kijna, kijeński](assets/kij14.jpg)
 
@@ -569,13 +577,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1942** — Majątek w rękach spadkobierców Kumma. [85](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1068/mode/1up)
 
-**1945–1950** — Marianów i Sokole I. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16)
+**1945–1950** — Marianów i Sokole I według językoznawcy. Pierwsza nazwa jest wątpliwa. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16)
 
 **VIII 1946** — Do szkoły w Sokolu przychodzi siedmioro dzieci z majątku o nieustalonej nazwie. [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
-**1948** — W wykazie gminy Cierznie brak osobnego wpisu dla Kijna. [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+**1948** — W wykazie gminy Cierznie brak osobnego wpisu dla Kijna. Marianów zapisano pod Krępskiem. [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
-**1950** — Urzędowy wykaz zawiera nazwę Kijno. [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+**1950** — Nazwa Kijno w „Monitorze Polskim”, bez podania gminy. [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+
+**VI 1950** — Marianów w gminie Gwieździn otrzymuje nazwę Kijno. Najpewniej pomyłka w wykazie. [95](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
+
+**VIII 1952** — Wykaz obwodów wymienia Kijno wśród wybudowań Debrzna. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
 **1954–1972** — Kolejne zmiany granic gromad wokół Sokola. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [22](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
@@ -767,7 +779,7 @@ In Meyers Ortslexikon führt der Verweis unter Marienhof Nr. 74 zum Eintrag Falk
 
 Für die Familienforschung sind das Standesamt und die Kirchengemeinden in Hammerstein sowie die Gemeindeseelenliste für Falkenwalde im Bestand Ost-Dok 3 von Interesse. Ob die Liste die Bewohner von Marienhof gesondert aufführt, bleibt zu klären. [9](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [16](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
-Nach dem Krieg waren auch die Namen Marianów und Sokole I in Gebrauch. Kijno erscheint bereits 1950 im polnischen Amtsblatt. Das Gutshaus wurde abgebrochen. Die Bebauung aus der Zeit des staatlichen Landwirtschaftsbetriebs veränderte die Anlage grundlegend. Heute treffen sich im erweiterten Dorfgemeinschaftshaus auch die Mitglieder des Seniorenklubs. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [53](https://ops.czarne.pl/klub-senior-w-kijnie-opis-zrealizowanego-zadania-2023-rok.html) [54](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-kijnie-w-2024-r.html)
+Für die Zeit nach dem Krieg nennt die Fachliteratur auch die Namen Marianów und Sokole I. Im amtlichen Verzeichnis von 1948 steht Marianów jedoch für das andere Marienhof bei Kramsk. Kijno erscheint bereits 1950 im polnischen Amtsblatt. Ein zweites Verzeichnis von 1950 nennt dafür die Gemeinde Gwieździn, wohl eine Verwechslung der beiden Güter. Das Gutshaus wurde abgebrochen. Die Bebauung aus der Zeit des staatlichen Landwirtschaftsbetriebs veränderte die Anlage grundlegend. Heute treffen sich im erweiterten Dorfgemeinschaftshaus auch die Mitglieder des Seniorenklubs. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [53](https://ops.czarne.pl/klub-senior-w-kijnie-opis-zrealizowanego-zadania-2023-rok.html) [54](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-kijnie-w-2024-r.html)
 
 Im Februar 1970 suchte der staatliche Landwirtschaftsbetrieb Kijno zwei Familien, von denen jeweils zwei Personen im Stall arbeiten sollten. Weitere Anzeigen stammen vom Oktober 1971 und September 1972. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4) [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
 
@@ -829,7 +841,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Rozporządzenie Ministrów Administracji Publicznej i Ziem Odzyskanych z 1 VII 1947, s. 3, prawa kolumna. Kilka miejscowości o tej samej nazwie niemieckiej. — Odczyt ze skanu · XII 2026
 
 18. [Szczeciński Dziennik Wojewódzki, 5 VIII 1948, nr 13, poz. 103](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) · PL  
-   Obwieszczenie wojewody z 1 VII. S. 181, gmina wiejska Cierznie, gromada 7. Sokole i Mokrzenica. — Odczyt ze skanu · XII 2026
+   Obwieszczenie wojewody z 1 VII. S. 181, gmina wiejska Cierznie, gromada 7. Sokole i Mokrzenica. Na tej samej stronie gmina Gwieździn, gromada Krępsk: Marianów, osiedle, Marienhof. — Odczyt ze skanu · XII 2026
 
 19. [Monitor Polski 1950, nr A-8, poz. 76](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) · PL  
    S. 74, lewa kolumna. Kijno i Kujanki w tym samym powiecie. — Odczyt ze skanu · XII 2026
@@ -1058,6 +1070,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 4](https://archive.org/details/11416182bsb/page/n314/mode/1up) · DE  
    Hildburghausen 1846, s. 289–290. Ponad dwadzieścia miejscowości o nazwie Marienhof, żadna w powiecie Schlochau. — Odczyt ze skanu · XII 2026
+
+95. [Szczeciński Dziennik Wojewódzki, 1950, nr 11, poz. 85](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up) · PL  
+   5 VI 1950, s. 65. Ogłoszenie wojewody z 15 V o zmianie nazw miejscowości. Powiat człuchowski, gmina Gwieździn: Marianów, Kijno, Marienhof. — Odczyt ze skanu · XII 2026
+
+96. [Dziennik Urzędowy WRN w Koszalinie, 1952, nr 4](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up) · PL  
+   6 IX 1952, s. 34. Obwody głosowania w powiecie człuchowskim. Kijno wśród wybudowań miasta Debrzno, Kujanki w gminie Gwieździn. W gminie Cierznie Sokole i Mokrzenica, bez Kijna. — Odczyt ze skanu · XII 2026
+
+97. [Verzeichnis sämtlicher Ortschaften in der Provinz Westpreussen, 1914](https://archive.org/details/pbc.gda.pl.Verzeichnis_samtlicher_Ortschaften_in_der_Provinz_Westpreussen/page/n93/mode/1up) · DE  
+   Spis miejscowości z sądami i pocztami. W powiecie Schlochau dwa majątki Marienhof: poczta Hammerstein i poczta Stolzenfelde. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
