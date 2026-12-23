@@ -4,7 +4,7 @@ Kronika osady w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzi
 
 ## 1363–1773 · Zanim na mapie pojawił się Marienhof
 
-Kijno jest młodsze od sąsiadów. Najstarsza znana nam wiadomość o nim pochodzi z 31 grudnia 1861 roku. Urząd w Kwidzynie ogłosił wtedy, że folwark na polach Falkenwalde, czyli Sokola, dostał nazwę Marienhof. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20) Sokole, Mokrzenica i Sierpowo występują razem już w opisie granic starszym o prawie pięć stuleci. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Kijno jest młodsze od sąsiadów. Najstarsza znana nam wiadomość o nim pochodzi z 31 grudnia 1861 roku. Urząd w Kwidzynie ogłosił wtedy, że folwark na polach Falkenwalde, czyli Sokola, dostał nazwę Marienhof. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20) Sokole, Mokrzenica i Sierpowo występują razem już w opisie granic z 1413 roku, starszym o prawie cztery i pół stulecia. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 > **W tej kronice**Dwie studnie. Skąd się wzięło Sokole II?Rodziny, których szukał PGR Kijno w 1970 rokuSkąd różnica stu hektarów?Wybory w świetlicy i dwa egzemplarze protokołu
 
@@ -50,7 +50,7 @@ W powiecie człuchowskim były jednak dwa majątki o nazwie Marienhof. Jeden t
 
 ### Krzew na granicy pól
 
-21 marca 1363 roku Johannes otrzymał przywilej dotyczący 80 włók w Valkenwalde, dzisiejszym Sokolu. Pół wieku później Henryk von Plauen nadał Mokrzenicę mieszkańcom Czarnego. Dokument z 1413 roku prowadzi czytelnika od ujścia strugi do Gwdy w górę jej biegu. Dalej mija ciernisty krzew i doprowadza do miejsca, gdzie stykały się granice Sokola, Mokrzenicy i Sierpowa. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+21 marca 1363 roku Johannes otrzymał przywilej dotyczący 80 włók w Valkenwalde, dzisiejszym Sokolu. Włóka to kilkanaście hektarów. Pół wieku później wielki mistrz krzyżacki Henryk von Plauen nadał Mokrzenicę mieszkańcom Czarnego. Dokument z 1413 roku prowadzi czytelnika od ujścia strugi do Gwdy w górę jej biegu. Dalej mija ciernisty krzew i doprowadza do miejsca, gdzie stykały się granice Sokola, Mokrzenicy i Sierpowa. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Valkenwalde, czyli Sokole](assets/p113.jpg)
 
@@ -276,7 +276,7 @@ Zagadki dokłada spis obwodów głosowania z 1952 roku. Kijno stoi w nim wśr�
 
 Podobnie jest w spisie telefonów na 1954 rok. PGR Kijno stoi w nim w sieci Debrzno, a nie Czarne. [106](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) To najpewniej to samo Kijno, które w 1952 roku dopisano do Debrzna. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up) W sieci Czarne są dwa gospodarstwa z Sokolem w nazwie: Sokole 1, numer 19, i Sokole 2, numer 17. Należały do zespołu Wyczechy. [106](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) Nazwę Sokole I Chludziński łączy z naszą osadą, ale tylko dla lat 1945–1950. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) Z kolei opis studni z 2004 roku zestawia Kijno z nazwą Sokole II. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) Dzisiejsze Kijno mogło więc być jednym z tych dwóch gospodarstw. Którym i czy na pewno, spis nie mówi.
 
-Nazwę Sokole dla Falkenwalde ogłoszono w 1947 roku. W 1948 roku przy gromadzie nr 7 w gminie Cierznie zestawiono Sokole i Mokrzenicę. Dla Kijna zabrakło odrębnej pozycji. [17](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3) [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+Nazwę Sokole dla Falkenwalde ogłoszono w 1947 roku. W 1948 roku przy gromadzie nr 7, czyli jednej z części gminy Cierznie, zestawiono Sokole i Mokrzenicę. Dla Kijna zabrakło odrębnej pozycji. [17](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3) [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
 ![Falkenwalde w powiecie człuchowskim](assets/nazwa3.jpg)
 
@@ -298,7 +298,7 @@ Rozstrzygają sąsiedzi. Kujanki przypisano do gminy Kramsk i urzędu stanu cyw
 
 ### Jak zmieniały się granice
 
-W 1954 roku gromada Sokole weszła w skład nowej gromady Sierpowo. W 1971 połączono obszary gromad Sierpowo i Wyczechy w gromadę Czarne. W grudniu 1972 roku Sokole znalazło się w wykazie sołectw tworzących gminę Czarne. Własne sołectwo Kijno otrzymało dopiero w 1995 roku. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [22](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+W 1954 roku gromada Sokole weszła w skład nowej, większej gromady Sierpowo. Takie gromady zastąpiły wtedy gminy. W 1971 połączono obszary gromad Sierpowo i Wyczechy w gromadę Czarne. W grudniu 1972 roku Sokole znalazło się w wykazie sołectw tworzących gminę Czarne. Własne sołectwo Kijno otrzymało dopiero w 1995 roku. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [22](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 ![Rada w Sierpowie](assets/gr3.jpg)
 
@@ -364,7 +364,7 @@ W Koszalinie warto zacząć od jednostki o numerze 26/136/0/26/1084. W opisie
 
 ### Projekt dla pięciuset krów
 
-W rubryce rolniczej prasa wymieniła Kijno wśród miejsc wytypowanych do budowy fermy według projektu UO-500 warszawskiego Bisprolu. Trzy pawilony miał łączyć z halą udojową korytarz dla krów. Liczba 500 oznaczała projektowaną obsadę. Brakuje protokołu odbioru obiektów w Kijnie i zestawienia rzeczywistej liczebności stada. [42](https://bibliotekacyfrowa.eu/Content/72832/PDF/78896s.pdf#page=6)
+W październiku 1973 roku gazeta wymieniła w rubryce rolniczej Kijno wśród miejsc wytypowanych do budowy fermy według projektu UO-500 warszawskiego Bisprolu. Trzy pawilony miał łączyć z halą udojową korytarz dla krów. Liczba 500 oznaczała projektowaną obsadę. Brakuje protokołu odbioru obiektów w Kijnie i zestawienia rzeczywistej liczebności stada. [42](https://bibliotekacyfrowa.eu/Content/72832/PDF/78896s.pdf#page=6)
 
 Z wcześniejszego ogłoszenia wiemy już, że w Kijnie szukano pracowników do zmechanizowanej obory. Taką informację można teraz zestawić z rysunkiem projektowanej fermy. Mieszkańcy mogą pomóc odróżnić starszy budynek od nowych pawilonów, wskazując na zdjęciu miejsce doju i drogę, którą przepędzano zwierzęta. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) [42](https://bibliotekacyfrowa.eu/Content/72832/PDF/78896s.pdf#page=6)
 
@@ -384,7 +384,7 @@ S. 44. Kijno pomiędzy Domisławiem i Krzemieniewem. Warto porównać obie stro
 
 W latach osiemdziesiątych PGR wyprzedawał sprzęt. W maju 1983 roku można było w Kijnie obejrzeć przed przetargiem dwie przyczepy, a trzy lata później kolejną pozycję z listy. [43](https://bibliotekacyfrowa.eu/Content/4127/Image001.pdf#page=13) [44](https://bibliotekacyfrowa.eu/Content/6064/Image001.pdf#page=11) We wrześniu 1988 roku na przetarg trafiła stąd kosiarka za 27 916 złotych. [65](https://bibliotekacyfrowa.eu/Content/5596/Image001.pdf#page=6)
 
-Zakład miał własny dojazd. Z notatki o planach spółdzielni wiemy również o sklepie w Kijnie. Jego elewację miała odnowić ta sama grupa, która dostała podobne zadanie w Domisławiu i Krzemieniewie. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [47](https://bibliotekacyfrowa.eu/Content/3561/Image001.pdf#page=8)
+Zakład miał własny dojazd. Z notatki z 18 lutego 1986 roku o planach spółdzielni wiemy również o sklepie w Kijnie. Jego elewację miała odnowić ta sama grupa, która dostała podobne zadanie w Domisławiu i Krzemieniewie. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [47](https://bibliotekacyfrowa.eu/Content/3561/Image001.pdf#page=8)
 
 ### Stanisław Stachowiak
 
@@ -753,7 +753,7 @@ Miasto, od którego wziął nazwę arkusz. W 1910 roku dla mieszkańców gminy 
 
 ### Sokole (Falkenwalde)
 
-Tutaj zaczynają się poszukiwania Kijna w księgach statystycznych. W spisach z 1885 i 1925 roku obie miejscowości zapisano w jednym wierszu. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [10](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+Tutaj zaczynają się poszukiwania Kijna w księgach statystycznych. W spisach z 1885 i 1925 roku obie miejscowości mają jeden wspólny numer, a nazwę Marienhof wydrukowano dopiero w przypisie pod tabelą. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [10](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 ### Sierpowo (Breitenfelde)
 
@@ -935,7 +935,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    1973, obraz 8, Bałtycka Biblioteka Cyfrowa. Wymagania dla magazyniera, dwa miejsca dla traktorzystów. — Tekst ogłoszenia · XII 2026
 
 42. [Rolnictwo i wieś, projekt obory UO-500](https://bibliotekacyfrowa.eu/Content/72832/PDF/78896s.pdf#page=6) · PL  
-   Bałtycka Biblioteka Cyfrowa, 78896s, obraz 6. Kijno wśród planowanych lokalizacji. Brak potwierdzenia skali realizacji. — Tekst artykułu · XII 2026
+   „Głos” nr 283 z października 1973 r., obraz 6. Kijno wśród planowanych lokalizacji. Brak potwierdzenia skali realizacji. — Tekst artykułu · XII 2026
 
 43. [Głos Pomorza, nr 113, ogłoszenie K-1830](https://bibliotekacyfrowa.eu/Content/4127/Image001.pdf#page=13) · PL  
    1983, s. 13. Pozycje 8 i 9, oględziny w Kijnie, przetarg w Wyczechach. Numery fabryczne według tekstu cyfrowego. — Tekst ogłoszenia · XII 2026
@@ -950,7 +950,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Obraz 11, pozycja 24, droga 39 06 114 Z. Bałtycka Biblioteka Cyfrowa, plik 465.pdf. — Tekst tabeli · XII 2026
 
 47. [O planach spółdzielni w Czarnem](https://bibliotekacyfrowa.eu/Content/3561/Image001.pdf#page=8) · PL  
-   Bałtycka Biblioteka Cyfrowa, obiekt 3561, obraz 8. Zapowiedź prac w trzech wiejskich sklepach. — Tekst prasowy · XII 2026
+   „Głos Pomorza” z 18 II 1986 r., obraz 8. Zapowiedź prac w trzech wiejskich sklepach. — Tekst prasowy · XII 2026
 
 48. [Dziennik Bałtycki, Dziennik Człuchowski, 26 VII 2002](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8) · PL  
    Obraz 8. Turniej wsi w Domisławiu. Marcin Pietrzak w konkurencji dla sołtysów. — Relacja prasowa · XII 2026
@@ -986,7 +986,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 27–29. O zapisach do szkoły w Sokolej Dąbrowie, dzisiejszym Sokolu. Nauczycielka nie wymienia nazwy majątku. — Odczyt ze skanu · XII 2026
 
 59. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Okonek (0199), PIG, Warszawa 2004](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) · PL  
-   Tabele 1a oraz A, obrazy 33 i 44, pozycje 5 i 110. Daty analiz z tabel C1 i C5, obrazy 47 i 51. Rozbieżności opisano w tekście. Wyszukaj numery 1990036 i 1990017. — Odczyt ze skanu · XII 2026
+   Tabele 1a oraz A, obrazy 33 i 44, pozycje 5 i 110. Daty analiz z tabel C1 i C5, obrazy 47 i 51. Wyszukaj numery 1990036 i 1990017. — Odczyt ze skanu · XII 2026
 
 60. [„Głos Słupski”, nr 34, 3 II 1970 r.](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4) · PL  
    S. 4, K-248. Dwie rodziny do pracy w oborze, z mieszkaniem. — Tekst cyfrowy numeru · XII 2026
