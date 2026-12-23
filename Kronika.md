@@ -542,6 +542,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1858** — Księga adresowa wymienia Mokrzenicę, ale nie Marienhof. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
+**31 XII 1861** — Urząd ogłasza, że folwark na polach Sokola dostał nazwę Marienhof. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20)
+
 **1868** — Pierwszy znany spis Marienhof: cztery domy i 66 osób. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
 **1 XII 1885** — Cztery domy i 69 osób w Marienhof. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
