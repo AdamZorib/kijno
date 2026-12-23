@@ -150,6 +150,8 @@ W grudniu 1900 roku gazeta podała wyniki wyborów do sejmiku powiatu człuchow
 
 Imię poznajemy z księgi adresowej z 1903 roku. Właścicielem był Traugott Gamp. Majątek miał 425 hektarów, w tym 384 hektary pól, 35 hektarów pastwisk i tylko 5 hektarów lasu. W stajniach i oborach naliczono 28 koni, 80 sztuk bydła, 500 owiec i 40 świń. Sześć lat wcześniej na sprzedaż wystawiono przeszło 430 hektarów, więc prawie cała ziemia nadal była w jednym ręku. Mniej było tylko lasu. Od kiedy ten Gamp tu gospodarował, nie wiadomo. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
+Ilu ludzi tu mieszkało? 2 grudnia 1895 roku w Marienhof spisano 77 osób w sześciu domach. [128](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Dziesięć lat wcześniej było ich 69 w czterech domach. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) W sąsiedniej Mokrzenicy mieszkało wtedy 56 osób.
+
 ![Traugott Gamp i jego majątek](assets/adr03.webp)
 
 Księga adresowa z 1903 r., s. 144 i 145. Złożono nagłówki tabeli i wiersz Marienhof z obu stron. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
@@ -596,6 +598,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1894** — Gamp z Marienhof szuka ucznia do gospodarstwa. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_055_246728/page/n10/mode/1up)
 
+**2 XII 1895** — Spis: 77 mieszkańców w sześciu domach. [128](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
 **4 VIII 1897** — Rozmowy z kupcami na podwórzu majątku. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
 
 **15 VII 1899** — Artyleria strzela między Falkenwalde a Marienhof. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
@@ -738,6 +742,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1868 | 66 | Kolonia Marienhof, cztery domy mieszkalne. Rok wydania książki. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1885 | 69 | Osoby w czterech domach w Marienhof, wyodrębnione w przypisie do spisu. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
+| 1895 | 77 | Osoby w sześciu domach w Marienhof, z przypisu do spisu. [128](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1912–1913 | 81 | Mieszkańcy majątku według leksykonu. Podajemy lata wydania. [36](https://www.meyersgaz.org/place/10472033) |
 | 1988 | 142 | Spis powszechny. W banku danych GUS pod rokiem 1998. [107](https://bdl.stat.gov.pl/bdl/start) |
 | 2002 | 158 | Spis powszechny. [107](https://bdl.stat.gov.pl/bdl/start) |
@@ -1249,6 +1254,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [„Konitzer Tageblatt”, Ławnicy sądu w Czarnem na 1890 rok](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) · DE  
    13 XI 1889, nr 266, s. 3. Wyniki losowania ławników, wśród nich Gamp z Marienhof. — Odczyt ze skanu · XII 2026
+
+128. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   Berlin 1898, powiat Schlochau. Gmina Falkenwalde nr 25, s. 156, i przypis: Marienhof 6 domów i 77 osób. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
