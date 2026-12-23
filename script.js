@@ -113,15 +113,29 @@ const index=all('.prose>p,.prose>h2,.prose>h3,.prose>aside,figcaption,.prose>blo
  const text=(el.matches('tr,.cal>div,.people>a')?Array.from(el.children,n=>n.textContent).join(' '):el.textContent).replace(/\[\d+\]/g,'').replace(/\s+/g,' ').trim();
  return {text,el,key:norm(text),title:el.closest('article')?.dataset.label||el.closest('section')?.querySelector('h2')?.textContent||(el.classList.contains('place')?'Mapa okolicy':'Źródła')};
 });
+// Odmiana słów i kilka słów naraz: „szkole 1927” znajdzie też „szkoła … 1927”.
+function searchWords(q){
+ const small=new Set('w we z ze i a o u na do od po za nad pod przy dla'.split(' ')),all=q.split(/[\s,;.?!„”"()]+/).filter(Boolean),main=all.filter(t=>!small.has(t));
+ return (main.length?main:all).map(t=>{
+  if(t.length<5||/[^a-z]/.test(t))return {t};
+  const m=t.match(/^(.{3,}r)ze$|^(.{4,}?)(?:owie|ami|ach|ego|emu|ych|ich|om|ow|em|ie|iu|ej|ym|im|ia|y|i|a|e|u|o)$/);
+  return {t,rule:new RegExp('(^|[^a-z])'+(/^kosci[eo]l/.test(t)?'kosci(?:o|e)l':m?(m[1]||m[2]):t))};
+ });
+}
+function searchAt(key,q,words){
+ let at=key.indexOf(q);if(at>=0)return at;
+ for(const w of words){let j=key.indexOf(w.t);if(j<0&&w.rule){const m=w.rule.exec(key);j=m?m.index+m[1].length:-1}if(j<0)return -1;if(at<0||j<at)at=j}
+ return at;
+}
 function search(){
  show('Szukaj w kronice','<input type="search" aria-label="Wpisz nazwę, datę lub nazwisko" placeholder="Np. Stachowiak, szkoła, Marienhof…" autocomplete="off"><div id="results" aria-live="polite"></div>');
  const input=one('input',inside),out=one('#results');input.focus();
  input.oninput=()=>{
   const q=norm(input.value);out.replaceChildren();
   if(!q){out.textContent='Wpisz miejscowość, nazwisko lub rok. Polskie znaki są opcjonalne.';return}
-  const hits=index.filter(r=>r.key.includes(q));
+  const words=searchWords(q),hits=index.map(r=>({...r,at:searchAt(r.key,q,words)})).filter(r=>r.at>=0).sort((a,b)=>b.key.includes(q)-a.key.includes(q));
   out.textContent=hits.length?'Liczba wyników: '+hits.length:'Brak wyników. Spróbuj krótszej frazy albo innej pisowni.';
-  hits.forEach(r=>{let pos=r.key.indexOf(q),start=Math.max(0,pos-44),a=document.createElement('a'),s=document.createElement('span');a.href='#'+r.el.id;a.textContent=r.title;s.textContent=(start?'…':'')+r.text.slice(start,pos+90)+(r.text.length>pos+90?'…':'');a.append(s);out.append(a)});
+  hits.forEach(r=>{let pos=r.at,start=Math.max(0,pos-44),a=document.createElement('a'),s=document.createElement('span');a.href='#'+r.el.id;a.textContent=r.title;s.textContent=(start?'…':'')+r.text.slice(start,pos+90)+(r.text.length>pos+90?'…':'');a.append(s);out.append(a)});
  };input.oninput();
 }
 one('#search').onclick=search;

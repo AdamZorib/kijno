@@ -4,7 +4,7 @@ Kronika osady w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzi
 
 ## 1363–1773 · Zanim na mapie pojawił się Marienhof
 
-Najstarszy znany nam spis mieszkańców Kijna to jeden wiersz w książce z 1868 roku. Następny ślad kryje się pod tabelą z 1885 roku. Żeby trafić na właściwe strony, trzeba najpierw poznać nazwy trzech sąsiadów. Sokole, Mokrzenica i Sierpowo występują razem w opisie granic starszym o prawie pięć stuleci. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Kijno jest młodsze od sąsiadów. Najstarsza znana nam wiadomość o nim pochodzi z 31 grudnia 1861 roku. Urząd w Kwidzynie ogłosił wtedy, że folwark na polach Falkenwalde, czyli Sokola, dostał nazwę Marienhof. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20) Sokole, Mokrzenica i Sierpowo występują razem już w opisie granic starszym o prawie pięć stuleci. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 > **W tej kronice**Dwie studnie. Skąd się wzięło Sokole II?Rodziny, których szukał PGR Kijno w 1970 rokuSkąd różnica stu hektarów?Wybory w świetlicy i dwa egzemplarze protokołu
 
@@ -102,7 +102,7 @@ S. 138 i 139, nagłówki tabeli i jeden wiersz złożone razem. Liczby od lewej 
 
 31 grudnia 1861 roku urząd w Kwidzynie ogłosił, że folwark zbudowany na polach Falkenwalde, czyli Sokola, dostał nazwę Marienhof. To najstarsza znana nam wiadomość o dzisiejszym Kijnie. Kiedy folwark zbudowano, ogłoszenie nie mówi. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20)
 
-Dziesięć lat przed Jacobsonem wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Falkenwalde należało do dóbr Hammerstein. Mokernitz w spisie miejscowości jest „zu Hammerstein”, a w opisie miasta zaliczono go do dawnych folwarków miejskich. Pod literą M nie ma Marienhof. Być może osady jeszcze nie założono, ale redaktor mógł też pominąć małe miejsce albo doliczyć je do sąsiadów. Pewne jest, że w 1868 roku Marienhof już istniał. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Jeszcze starszy słownik Mützella, z 1822 roku, zna trzynaście miejscowości o nazwie Marienhof, ale żadnej w powiecie Schlochau. Taki brak też niczego nie dowodzi. [91](https://archive.org/details/10000947bsb/page/n167/mode/1up)
+Dziesięć lat przed Jacobsonem wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Falkenwalde należało do dóbr Hammerstein. Mokernitz w spisie miejscowości jest „zu Hammerstein”, a w opisie miasta zaliczono go do dawnych folwarków miejskich. Pod literą M nie ma Marienhof. Być może folwarku jeszcze nie zbudowano albo nie miał nazwy, bo dostał ją dopiero pod koniec 1861 roku. Redaktor mógł też doliczyć go do sąsiadów. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Jeszcze starszy słownik Mützella, z 1822 roku, zna trzynaście miejscowości o nazwie Marienhof, ale żadnej w powiecie Schlochau. Taki brak też niczego nie dowodzi. [91](https://archive.org/details/10000947bsb/page/n167/mode/1up)
 
 Nie ma jej też w leksykonie Niemiec Eugena Huhna. W tomie z 1846 roku wymieniono ponad dwadzieścia miejscowości o nazwie Marienhof, ale żadnej w powiecie człuchowskim. [94](https://archive.org/details/11416182bsb/page/n314/mode/1up)
 
@@ -120,7 +120,7 @@ S. 159. Poniżej wiersza całej gminy pokazujemy osobno przypis nr 25 z danymi 
 
 Z 42 domów cztery przypadały na Kijno i sześć na Mokrzenicę. Po odjęciu obu skupisk zostają 32 domy i 236 osób. W Kijnie na budynek mieszkalny wypadało średnio ponad siedemnaście osób. Liczby rodzin ani izb w tych domach spis tutaj nie podaje. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
-W księdze gości dawnego powiatu Schlochau w 2006 roku pojawiło się pytanie o rodziców Karla Dumkego, urodzonego według autora wpisu w listopadzie 1885 roku w Falkenwalde. Data i dokładne miejsce urodzenia wymagają sprawdzenia w metryce. W opowieści wracamy do tego śladu w rozdziale „Miesiąc przed spisem”. [55](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+W księdze gości dawnego powiatu Schlochau, czyli Człuchów, w 2006 roku pojawiło się pytanie o rodziców Karla Dumkego, urodzonego według autora wpisu w listopadzie 1885 roku w Falkenwalde. Data i dokładne miejsce urodzenia wymagają sprawdzenia w metryce. W opowieści wracamy do tego śladu w rozdziale „Miesiąc przed spisem”. [55](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
 ### Gospodarz nazwiskiem Gamp
 
@@ -174,7 +174,7 @@ Na niemieckich listach strat z lat 1914–1919 jest siedem wpisów „Marienhof
 
 ### Siedemdziesiąty czwarty Marienhof
 
-W drugim tomie leksykonu Meyersa pod numerem 74 czytelnik znajduje krótkie odesłanie do Falkenwalde. W pierwszym tomie trzeba wybrać szóstą miejscowość o tej nazwie. Wtedy pojawia się właściwa para majątków. Przy Marienhof zapisano 81 mieszkańców i 6 km do kolei, przy Mockernitz 49 mieszkańców i 6,5 km. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033)
+Leksykon Meyersa zna co najmniej siedemdziesiąt cztery miejscowości o nazwie Marienhof. Przy naszej odsyła do hasła Falkenwalde. Tam przy Marienhof zapisano 81 mieszkańców i 6 km do kolei, przy Mockernitz 49 mieszkańców i 6,5 km. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033)
 
 ![Odsyłacz w drugim tomie](assets/mh.jpg)
 
@@ -218,7 +218,7 @@ Położenie majątku względem Sierpowa pozwala rozpoznać osadę także na woje
 
 ### Szkoła w Sokolu
 
-W 1887 roku do jednoklasowej szkoły ewangelickiej w Falkenwalde chodziło 64 dzieci. Uczył je Karl Gehrke. Czterdzieści lat później w wykazie pruskich szkół powszechnych przy tej nazwie widnieje 29 chłopców i 40 dziewcząt. Razem 69, tyle samo, ile osób w 1885 roku mieszkało w Kijnie. To dwie różne grupy. Ilu uczniów przychodziło z majątku, można próbować ustalić w aktach szkolnych w Pile. [8](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132) [11](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) [12](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+W 1887 roku do jednoklasowej szkoły ewangelickiej w Falkenwalde chodziło 64 dzieci. Uczył je Karl Gehrke. Czterdzieści lat później w wykazie pruskich szkół powszechnych przy tej nazwie widnieje 29 chłopców i 40 dziewcząt. Razem 69 dzieci. Ilu uczniów przychodziło z majątku, nie wiemy. Mogą to wyjaśnić akta szkolne w Pile. [8](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132) [11](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up) [12](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 ![Karl Gehrke](assets/pom132.jpg)
 
@@ -257,6 +257,8 @@ Kreis Schlochau, s. 49, pozycja 22. Jedynka w kolumnie list. Kolumna planów po
 Po wojnie z osadą łączono co najmniej trzy polskie nazwy. Jedna z nich, Marianów, w urzędowym wykazie z 1948 roku oznacza inny majątek. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
 ### Co wpisywano przed 1950 rokiem?
+
+W powiecie były co najmniej dwa majątki o nazwie Marienhof: nasz, koło Sokola, i drugi, pod Krępskiem. Po wojnie urzędnicy najpewniej je mylili, dlatego w wykazach nazwa Kijno trafia raz tu, raz tam. Dziś Kijno leży koło Sokola, a pod Krępskiem są Kujanki. Poniżej szczegóły dla dociekliwych. [97](https://archive.org/details/pbc.gda.pl.Verzeichnis_samtlicher_Ortschaften_in_der_Provinz_Westpreussen/page/n93/mode/1up) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
 Językoznawca Andrzej Chludziński odnotował dla lat 1945–1950 nazwy Marianów i Sokole I. Pierwsza z nich w urzędowym wykazie dotyczy jednak innej osady, o czym niżej. Przy Kijnie podał zapis z 1951 roku. O rok wcześniejszy przykład znajdujemy w „Monitorze Polskim”. W wykazie nazw powiatu człuchowskiego, ogłoszonym w Szczecinie 28 kwietnia 1947 roku, jest jeszcze jedna. Przy Marienhof stoi tam **Jarzygniew**, w drugim przypadku „Jarzygniewa”, a wiersz niżej, przy Marienhof Gut, Kujanki. [93](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14/mode/1up) Trzy lata później „Monitor Polski” rozdzielił te same dwie niemieckie nazwy między Kijno i Kujanki. Jarzygniew to więc prawdopodobnie Kijno. Pewności nie ma, bo żaden z tych dwóch wykazów nie podaje gminy ani sąsiedniej wsi. Nie wiemy, czy ktoś tej nazwy używał ani w jakiej kolejności następowały po sobie pozostałe. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
@@ -328,7 +330,7 @@ Druga droga prowadzi przez gminę Cierznie. W jej aktach z lat 1946–1954 zac
 
 ### Od Sokola I do zakładu w Kijnie
 
-W 1968 roku magazyniera szukał PGR Sokole I. Obiecywał mieszkanie. Tak samo, Sokole I, nazywano przejściowo Kijno po wojnie. W ogłoszeniu z 1973 roku o naborze do magazynu występują obok siebie nazwa Kijno, adres poczty w Czarnem i nazwa człuchowskiego przedsiębiorstwa rolniczo-przemysłowego. Kandydat miał mieć średnie wykształcenie i dwa lata stażu. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
+W 1968 roku magazyniera szukał PGR Sokole I. Obiecywał mieszkanie. Językoznawca Andrzej Chludziński łączy tę nazwę z powojennym Kijnem. Czy w 1968 roku chodziło o to samo miejsce, nie wiemy. W ogłoszeniu z 1973 roku o naborze do magazynu występują obok siebie nazwa Kijno, adres poczty w Czarnem i nazwa człuchowskiego przedsiębiorstwa rolniczo-przemysłowego. Kandydat miał mieć średnie wykształcenie i dwa lata stażu. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
 Z Kijna wychodziła droga lokalna numer 424. Według spisu z końca 1966 roku biegła przez Mokrzenicę i Lubnicki Młyn do miejscowości Skoki. W spisie z końca 1971 roku już jej nie ma. Jest za to dojazd od szosy do „PGR Kijnowo”, który utrzymywał PGR Sokole. To najpewniej Kijno, choć pod nieco inną nazwą. [98](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [99](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
@@ -338,24 +340,11 @@ W projekcie strategii zaliczono obszar między pięcioma miejscowościami do tr
 
 ### Dwie studnie i druga rzymska cyfra
 
-Przy Kijnie pojawia się też zapis „Sokole II”. Można go znaleźć w miejscu, w którym rzadko szuka się dawnych nazw wsi. Geolodzy opisujący arkusz Okonek zebrali dokumentację studni. Przy dwóch otworach podali wspólne określenie ujęcia, Kijno–Sokole II. Każdy z otworów ma własny numer w bazie HYDRO. Dzięki temu możemy śledzić go od jednej tabeli do drugiej. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
-
-*Ujęcie Kijno–Sokole II w opracowaniu PIG z 2004 r.*
-
-| Nr na mapie i w bazie HYDRO | Rok wykonania | Głębokość | Data analizy |
-|---|---|---|---|
-| 5 · 1990036 | 1971 | 38 m | 31 VIII 1964 [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) |
-| 110 · 1990017 | 1964 | 42 m | 11 II 1971 [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) |
-
-W pierwszym wierszu woda miałaby być zbadana prawie siedem lat przed wykonaniem otworu. Gdyby zamienić daty badań miejscami, wszystko wyglądałoby przekonująco. Wydruk pozostawiamy jednak bez zmian. Dopiero oryginalne karty otworów albo protokoły pobrania prób mogą wyjaśnić, skąd ta kolejność. Lata wykonania przepisano z tabel 1a i A, daty badań z C1 i C5. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
-
-Co pomaga zrozumieć dopisek z rzymską dwójką? W lipcu 1988 roku opublikowano wykaz dróg. Od zakładu w Kijnie biegła droga nr 39 06 114 Z. Zaraz pod nią wymieniono drogę Sokole–Sokole II o numerze 39 06 121 Z. W ówczesnej ewidencji drogowej dało się zatem wskazać dwa różne odcinki. Żeby je dokładnie narysować, potrzeba jeszcze planu. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+W opisie studni z 2004 roku ujęcie wody w Kijnie nazwano Kijno–Sokole II. Studnie wywiercono w 1964 i 1971 roku. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) W wykazie dróg z 1988 roku Kijno i Sokole II to jednak dwa różne miejsca. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) Jak dzielił się tu PGR, mogą wyjaśnić akta zjednoczenia w Koszalinie z lat 1962–1976. [63](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/77682?_Zespol_cur=7&_Zespol_delta=60&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&_Zespol_resetCur=false)
 
 ![Kijno i Sokole II w sąsiednich wierszach](assets/rozjazd88.jpg)
 
 Wykaz dróg, pozycje 24 i 25. Wiersz wyżej kończy się droga z Nadziejewa do Sokola. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
-
-Dysponujemy nazwą osady z lat powojennych, nazwą pracodawcy z ogłoszenia i określeniem ujęcia wody w opracowaniu z 2004 roku. Z daty wiercenia studni nie wynika, że w 1964 roku gospodarstwo nosiło nazwę Sokole II. Odpowiedzi na pytanie o organizację PGR szukamy w aktach zjednoczenia w Koszalinie, zwłaszcza w dwóch kolejnych teczkach, 363 i 364. Ich opisy obejmują okres od 1962 do 1976 roku. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) [63](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/77682?_Zespol_cur=7&_Zespol_delta=60&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&_Zespol_resetCur=false)
 
 ### Do pracy potrzebne dwie rodziny
 
@@ -391,17 +380,11 @@ Program gminny, s. 34, punkt 4. Autorzy odnotowali stan zabudowy i pozostałoś
 
 S. 44. Kijno pomiędzy Domisławiem i Krzemieniewem. Warto porównać obie strony tej samej publikacji. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
 
-### Dwie przyczepy do obejrzenia
+### Dwie przyczepy i kosiarka
 
-Na 31 maja 1983 roku w świetlicy Klubu Młodego Rolnika w Wyczechach zapowiedziano przetarg. Dzień wcześniej od 8 do 15 można było w Kijnie obejrzeć pozycje 8 i 9. Przyczepa D-50 miała cenę wywoławczą 49 500 zł, D-43 W kosztowała na starcie 26 000 zł. Trzy lata później w podobnym ogłoszeniu pozycję pierwszą znów skierowano do oględzin w Kijnie. [43](https://bibliotekacyfrowa.eu/Content/4127/Image001.pdf#page=13) [44](https://bibliotekacyfrowa.eu/Content/6064/Image001.pdf#page=11)
+W latach osiemdziesiątych PGR wyprzedawał sprzęt. W maju 1983 roku można było w Kijnie obejrzeć przed przetargiem dwie przyczepy, a trzy lata później kolejną pozycję z listy. [43](https://bibliotekacyfrowa.eu/Content/4127/Image001.pdf#page=13) [44](https://bibliotekacyfrowa.eu/Content/6064/Image001.pdf#page=11) We wrześniu 1988 roku na przetarg trafiła stąd kosiarka za 27 916 złotych. [65](https://bibliotekacyfrowa.eu/Content/5596/Image001.pdf#page=6)
 
-Zakład miał własny dojazd. W wojewódzkim wykazie drogę od ZR Kijno do drogi 39 483 oznaczono numerem 39 06 114 Z. Z notatki o planach spółdzielni wiemy również o sklepie w Kijnie. Jego elewację miała odnowić ta sama grupa, która dostała podobne zadanie w Domisławiu i Krzemieniewie. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [47](https://bibliotekacyfrowa.eu/Content/3561/Image001.pdf#page=8)
-
-### Kosiarka oznaczona literami Ki
-
-W ogłoszeniu z 15 września 1988 roku PGR Wyczechy wystawił na przetarg ograniczony sprzęt z poszczególnych zakładów. Z Kijna pochodziła zawieszana kosiarka OSA 2, typ Z-034. Cenę wywoławczą ustalono na 27 916 złotych. W sąsiednim wierszu zaczynał się już wykaz maszyn z Bińcza. [65](https://bibliotekacyfrowa.eu/Content/5596/Image001.pdf#page=6)
-
-Najbardziej przydatny bywa drobiazg dopisany między nazwą maszyny i ceną. Przy kosiarce widnieje znak P/9/Ki. Jeśli odnajdzie się zeszyt z rozliczeniami, protokół oględzin albo karta sprzętu z takim samym oznaczeniem, będziemy mogli odróżnić tę jedną osę od wszystkich pozostałych maszyn tego typu pracujących na okolicznych łąkach. [65](https://bibliotekacyfrowa.eu/Content/5596/Image001.pdf#page=6)
+Zakład miał własny dojazd. Z notatki o planach spółdzielni wiemy również o sklepie w Kijnie. Jego elewację miała odnowić ta sama grupa, która dostała podobne zadanie w Domisławiu i Krzemieniewie. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [47](https://bibliotekacyfrowa.eu/Content/3561/Image001.pdf#page=8)
 
 ### Stanisław Stachowiak
 
@@ -423,7 +406,7 @@ Do mieszkań, na boisko i do świetlicy. Tak można streścić uzasadnienie pro
 
 ### Co działo się w oborach
 
-W grudniu 1999 roku prasa wspomniała o opiece weterynaryjnej nad oborami spółki w Bińczu, Krzemieniewie i Kijnie. To krótka wiadomość o dalszym użytkowaniu obór po zmianach własnościowych. O tym, ilu dawnych pracowników znalazło zatrudnienie w spółce i czy wykorzystywano wszystkie zabudowania, artykuł milczy. [68](https://bibliotekacyfrowa.eu/Content/14732/8477-0001.pdf#page=8)
+W grudniu 1999 roku prasa wspomniała o opiece weterynaryjnej nad oborami spółki w Bińczu, Krzemieniewie i Kijnie. Obory należały więc już do spółki. Kiedy dokładnie zlikwidowano gospodarstwo państwowe w Kijnie i ilu dawnych pracowników znalazło w spółce pracę, nie ustaliliśmy. [68](https://bibliotekacyfrowa.eu/Content/14732/8477-0001.pdf#page=8)
 
 ### Ferie, turniej wsi i dożynki
 
@@ -471,7 +454,7 @@ Zarządzenie z 10 czerwca 2024 r. Jeśli zabrakłoby kworum, drugie zebranie mi
 
 ### Kto przechowywał drugi egzemplarz
 
-W każdym z zarządzeń widnieją dwie godziny rozpoczęcia. Na wypadek zbyt małej frekwencji zostawiono pół godziny do drugiego terminu. Żeby ustalić, o której rzeczywiście otwarto obrady, ilu mieszkańców przyszło i kogo wybrali, potrzebujemy innej kartki. Protokołu. [71](https://bip.czarne.pl/pobierz/572) [72](https://bip.czarne.pl/pobierz/6520) [73](https://bip.czarne.pl/pobierz/11743)
+Jeśli przyszło zbyt mało osób, drugie zebranie zaczynało się pół godziny później. Kogo wybrano, zapisano w protokołach, których jeszcze nie widzieliśmy. [71](https://bip.czarne.pl/pobierz/572) [72](https://bip.czarne.pl/pobierz/6520) [73](https://bip.czarne.pl/pobierz/11743)
 
 Paragraf dwunasty statutu z 2007 roku wskazuje, że sporządzano dwa egzemplarze. Jeden zostawał u sołtysa, drugi miał w ciągu siedmiu dni dotrzeć do burmistrza. Gdyby pierwszy zaginął przy przekazywaniu obowiązków, jest więc jeszcze jeden adres do sprawdzenia. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
 
@@ -515,11 +498,11 @@ Klubowicze robili kwiaty z bibuły, malowali dynie, składali origami i własn
 
 ### Kto mieszka w Kijnie?
 
-W 2002 roku spisano 52 gospodarstwa domowe. Najwięcej było trzyosobowych, aż trzynaście. Spis w 2021 roku dał wynik 117 mieszkańców. Według zestawienia gminnego od 1998 roku populacja zmalała o 17,6 procent. W projekcie strategii dla roku 2022 przy Kijnie widnieje 119 osób. [51](https://czarne.pl/solectwo-kijno.html) [33](https://rada.czarne.pl/pliki/czarne/zalaczniki/67/strategia-rozwoju-gminy-czarne-do-roku-2032.pdf#page=42)
+W 1988 roku Kijno miało 142 mieszkańców, w 2002 roku 158, w 2011 roku 148, a w 2021 roku 117. [107](https://bdl.stat.gov.pl/bdl/start) [102](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) [51](https://czarne.pl/solectwo-kijno.html) W 2002 roku spisano 52 gospodarstwa domowe. Najwięcej było trzyosobowych, aż trzynaście. W projekcie strategii dla roku 2022 przy Kijnie widnieje 119 osób. [51](https://czarne.pl/solectwo-kijno.html) [33](https://rada.czarne.pl/pliki/czarne/zalaczniki/67/strategia-rozwoju-gminy-czarne-do-roku-2032.pdf#page=42)
 
-Spadek o 17,6 procent gmina najpewniej liczyła od spisu z 1988 roku, a nie od stanu z 1998 roku. Bank Danych Lokalnych GUS podaje wynik tamtego spisu, 142 osoby, pod rokiem 1998. Różnica między 142 a 117 osobami to właśnie 17,6 procent. To nasz wniosek, bo strona gminy nie podaje liczby początkowej. W spisie z 2002 roku Kijno miało 158 mieszkańców, więc po 1988 roku osada najpierw urosła. [107](https://bdl.stat.gov.pl/bdl/start)
+Gmina pisze o spadku o 17,6 procent od 1998 roku. Najpewniej liczyła od spisu z 1988 roku, bo dokładnie tyle wychodzi między 142 a 117 osobami. To nasz wniosek. [107](https://bdl.stat.gov.pl/bdl/start)
 
-Spis z marca 2011 roku podaje 148 osób, po 74 kobiety i mężczyzn. Do następnego spisu w 2021 roku ubyło więc 31 mieszkańców. [102](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+W 2011 roku mieszkały tu 74 kobiety i 74 mężczyzn. [102](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
 ![Między Sokolem a Biernatką](assets/str10.jpg)
 
