@@ -128,6 +128,8 @@ Spisy liczą mieszkańców, ale nie mówią, do kogo należał majątek. Nazwisk
 
 Ktoś z tej rodziny był tu już około 1870 roku. Na liście udziałowców przyszłej kolei jest F. Gamp, właściciel dóbr Marienhof, z kwotą 600 talarów. Czy zapłacił, nie wiemy. Wielu podpisanych po cichu zwolniono z wpłaty. Lista nie podaje powiatu, ale nazwisko pasuje do Kijna. Czy był krewnym Gampa z ogłoszeń, nie wiemy. [109](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
 
+Gamp jest w Marienhof także w listopadzie 1889 roku. Sąd w Czarnem wylosował go wtedy na ławnika. W 1890 roku miał sądzić cztery razy: 22 lutego, 10 maja, 20 września i 6 grudnia. Gazeta nazywa go zarządcą dóbr, nie właścicielem. [127](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) Może prowadził jeszcze gospodarstwo dla kogoś z rodziny, ale to tylko przypuszczenie.
+
 W lipcu 1897 roku majątek wystawiono na sprzedaż. Miał dobre budynki, około 1600 mórg ziemi ornej i pastwisk oraz mniej więcej 100 mórg lasu. W przeliczeniu na dzisiejsze miary to przeszło 430 hektarów. Całość albo pojedyncze działki można było kupić bez licytacji, a część ceny spłacać przez kilka lat. Na rozmowy zaproszono chętnych w środę 4 sierpnia od dziewiątej rano, prosto na podwórze Marienhof. Sprzedażą zajmował się H. Reichmann z Landsberga nad Wartą, dzisiejszego Gorzowa Wielkopolskiego. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
 
 ![Marienhof na sprzedaż](assets/gamp97.webp)
@@ -348,11 +350,23 @@ Wykaz dróg, pozycje 24 i 25. Wiersz wyżej kończy się droga z Nadziejewa do
 
 ### Do pracy potrzebne dwie rodziny
 
-Najwcześniejsze spośród odnalezionych tu ogłoszeń, w których pracodawca przedstawia się jako Państwowe Gospodarstwo Rolne Kijno, ukazało się 3 lutego 1970 roku. Do obory szukano dwóch rodzin. Z każdej miały pracować dwie osoby. Obiecano mieszkanie rodzinne. W kilku ostatnich słowach zmieściło się to, co mogło przesądzić o przeprowadzce z dziećmi. Szkoła, przedszkole, sklep i autobus. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4)
+W maju 1969 roku Państwowe Gospodarstwo Rolne Kijno szukało rodziny do obory. To najwcześniejsze ogłoszenie, jakie znaleźliśmy. Obora była zmechanizowana, a krowy dojono maszynowo. Do pracy potrzebne były dwie osoby. Oprócz mieszkania rodzina dostawała działkę pod ziemniaki. [110](https://bibliotekacyfrowa.eu/Content/69863/PDF/74774.pdf#page=6)
 
-W październiku 1971 roku czekano już na jedną rodzinę. Po raz pierwszy w tej serii ogłoszeń dowiadujemy się, że obora wydojowa była zmechanizowana. We wrześniu 1972 roku powrócił wymóg dwóch osób z każdej z dwóch rodzin. Tym razem podano staż pracy od trzech do pięciu lat. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
+Następne ogłoszenie ukazało się 3 lutego 1970 roku. Do obory szukano już dwóch rodzin. Z każdej miały pracować dwie osoby. Obiecano mieszkanie rodzinne. W kilku ostatnich słowach zmieściło się to, co mogło przesądzić o przeprowadzce z dziećmi. Szkoła, przedszkole, sklep i autobus. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4)
+
+W październiku 1971 roku czekano już na jedną rodzinę. To ogłoszenie też zapewnia, że obora wydojowa jest zmechanizowana. We wrześniu 1972 roku powrócił wymóg dwóch osób z każdej z dwóch rodzin. Tym razem podano staż pracy od trzech do pięciu lat. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
 
 Dokąd rano wychodziły dzieci? Pracodawca zapewniał, że potrzebne rodzinie usługi są na miejscu. W ogłoszeniu nie podano numeru szkoły ani adresu budynku. Takie zdanie nabiera znaczenia, jeżeli ktoś z dawnych mieszkańców ma jeszcze świadectwo szkolne i pamięta drogę spod domu do klasy. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4) [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
+
+### Najlepsi za kierownicą kombajnu
+
+Kijno miało dobrych kombajnistów. W czerwcu 1970 roku Ryszard Leśniak z tutejszego PGR odebrał w Sopocie dyplom i nagrodę. Znalazł się wśród trzydziestu najlepszych kombajnistów w kraju. [123](https://bibliotekacyfrowa.eu/Content/70511/PDF/75187-0001.pdf#page=3)
+
+W kwietniu tego samego roku wyróżniono w województwie innego kombajnistę z Kijna, Leona Wnuka. W konkursie brało udział ponad 900 osób z samych pegeerów. [124](https://bibliotekacyfrowa.eu/Content/70458/PDF/75110.pdf#page=5)
+
+Za wykopki z 1971 roku drugie miejsce w województwie zajęli Andrzej Pawlik i Wiktor Kutz. Obsługiwali w Kijnie kombajny do ziemniaków. Dostali dyplomy, proporczyki i nagrody pieniężne. [125](https://bibliotekacyfrowa.eu/Content/71661/PDF/77574.pdf#page=4)
+
+Gazeta wydrukowała ich zdjęcie i krótkie życiorysy. Pawlik pracował w Kijnie od sześciu lat. Jesienią 1971 roku zebrał ziemniaki z około 50 hektarów, razem 550 ton. Kutz był tu od 1961 roku i chodził na kurs mistrzowski. [126](https://bibliotekacyfrowa.eu/Content/71673/PDF/77586.pdf#page=5)
 
 ### Sto hektarów na trzy sposoby
 
@@ -408,9 +422,21 @@ Do mieszkań, na boisko i do świetlicy. Tak można streścić uzasadnienie pro
 
 W grudniu 1999 roku prasa wspomniała o opiece weterynaryjnej nad oborami spółki w Bińczu, Krzemieniewie i Kijnie. Obory należały więc już do spółki. Kiedy dokładnie zlikwidowano gospodarstwo państwowe w Kijnie i ilu dawnych pracowników znalazło w spółce pracę, nie ustaliliśmy. [68](https://bibliotekacyfrowa.eu/Content/14732/8477-0001.pdf#page=8)
 
+### Spółdzielnia „Nowość” i żółta woda
+
+W Kijnie działała spółdzielnia mieszkaniowa „Nowość”. W 2007 roku zarządzała też wodociągiem w Krzemieniewie. Ludzie narzekali tam na żółtą wodę, a burmistrz radził oddać wodociąg gminie. [112](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3)
+
+Spółdzielnia odpowiedziała dwa tygodnie później. Rury płukała co tydzień, w poniedziałki. Badania wykazały, że żelaza w wodzie było tylko trochę ponad normę. [113](https://bibliotekacyfrowa.eu/Content/82258/89382.pdf#page=3)
+
+### Kuchnia pod ziemią
+
+W lasach koło Sierpowa stała do końca wojny wieś Lędyczek III. W 2001 roku mieszkaniec Kijna opowiadał reporterom, co tam wykopał. Trafił na całą kuchnię z piecem chlebowym i wędzarnią oraz na butelki z przedwojennych browarów. Mówił, że wieś spalili Rosjanie w odwecie za Podgaje. Sołtys Sierpowa nie wiedział, czy zrobili to Niemcy, czy Rosjanie. [111](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
+
 ### Ferie, turniej wsi i dożynki
 
 W zimowym programie zajęć z 2001 roku wymieniono już osobno świetlice w Kijnie i Sokolu. Latem następnego roku na turnieju wsi w Domisławiu sołtysa Kijna zastępował Marcin Pietrzak. Najszybciej ze wszystkich zawodników wypił sok z niemowlęcej butelki. Puchar za cały turniej zdobyli gospodarze. [24](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [48](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8)
+
+Na swoją wygraną Kijno poczekało do września 2010 roku. W Wyczechach obchodzono wtedy dożynki i 650 lat wsi. W turnieju wystartowało dziewięć drużyn. Kijno było pierwsze, przed Domisławiem, Sokolem i Nadziejewem. [114](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
 
 Z 2016 roku pochodzi jeszcze inny ślad wiejskiego święta. Na stronie sołectwa gmina udostępnia film [„Dożynki w Gminie Czarne – Kijno 2016” ↗](https://www.youtube.com/watch?v=NyH4qPQSUog). [51](https://czarne.pl/solectwo-kijno.html) [52](https://www.youtube.com/watch?v=NyH4qPQSUog)
 
@@ -466,9 +492,19 @@ Historyczny statut Kijna, § 12. W protokole zapisywano m.in. datę i miejsce 
 
 Już w grudniu 2002 roku wśród planów drogowych dla gminy wymieniono Kijno, Bińcze i Łożę. O tych trzech wsiach pisano w czasie przyszłym. Jeszcze w tym samym roku asfalt miał pokryć bruk w Krzemieniewie. Dla odcinka w Kijnie gazeta nie podała tak bliskiego terminu. [69](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18)
 
+Droga przez osadę długo nie należała do gminy. W marcu 2007 roku gmina zapowiadała, że jeśli ją przejmie, postawi w Kijnie trzy albo cztery nowe lampy. [115](https://bibliotekacyfrowa.eu/Content/82043/89358.pdf#page=13)
+
+W lutym 2010 roku gmina pisała, że w Kijnie jest już wyremontowana droga, a przy niej nowe chodniki i latarnie. Zapłacił za to fundusz Agencji Nieruchomości Rolnych. Stanął też nowy przystanek. [116](https://bibliotekacyfrowa.eu/Content/82609/89610.pdf#page=18)
+
 ### Cztery kilometry i 578 metrów
 
 Odcinek drogi powiatowej 2539G z Czarnego do Kijna miał według dokumentacji z 2010 roku pięć metrów szerokości. Powiat planował poszerzenie o pół metra i budowę zatoki autobusowej przy osadzie. Piętnaście lat później gmina wskazała w planie dojazd od drogi powiatowej do kompleksu sportowego, świetlicy i domów wielorodzinnych. Oba dokumenty opisują zamiary inwestorów. [49](https://bip.powiatczluchowski.org.pl/pliki/powiatczluchowski/zalaczniki/5684/04_Ogloszenie_Czarne_-_Kijno_13.05.pdf#page=1) [50](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=109)
+
+Pieniądze na tę drogę przyszły z opóźnieniem. Jesienią 2009 roku powiat starał się o dotację z rządowego programu, a do sukcesu zabrakło jednego punktu. Projekt czekał więc na liście rezerwowej. [117](https://bibliotekacyfrowa.eu/Content/82463/89593.pdf#page=14)
+
+W maju 2010 roku dotacja się znalazła, bo na innych przetargach zostały oszczędności. Przebudowę 4,6 kilometra wyceniono na 5,3 miliona złotych. W planie była nowa, szersza jezdnia, zatoka autobusowa w Kijnie, a w Czarnem pół kilometra chodnika i parking. Prace miały się skończyć do 30 września. [118](https://bibliotekacyfrowa.eu/Content/82628/89623.pdf#page=6)
+
+W listopadzie 2010 roku, przy podsumowaniu kadencji, podano, że droga kosztowała 4,5 miliona złotych. Dotacja nie pokryła wszystkiego i powiat musiał zaciągnąć pożyczkę. [119](https://bibliotekacyfrowa.eu/Content/82661/89824.pdf#page=12)
 
 ![Od ulicy Leśnej w Czarnem](assets/drog.jpg)
 
@@ -484,7 +520,13 @@ Uzasadnienie planu, obraz 109, punkt 3. W poprzednim punkcie jest mowa o drodz
 
 ### Kanalizacja za osiem milionów
 
+We wrześniu 2001 roku ścieki z Kijna spływały do zbiornika bez odpływu. Całą kanalizację miały wtedy w gminie tylko Nadziejewo i Wyczechy. [120](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3)
+
+W kwietniu 2008 roku burmistrz Jan Zieniuk mówił, że kanalizacja w Kijnie, Sierpowie i Sokolu jest w planach po 2011 roku. [121](https://bibliotekacyfrowa.eu/Content/82504/89854.pdf#page=3)
+
 Na 28 lutego 2022 roku wyznaczono końcowy odbiór kanalizacji w Kijnie, Sokolu i Sierpowie. Trzy miejscowości dostały razem 18,1 kilometra sieci i 88 podłączeń. Całość kosztowała 8 116 555,19 zł. Ile z tego przypadło na Kijno, raport nie podaje. [103](https://bip.czarne.pl/pobierz/9964)
+
+W grudniu 2008 roku pisano o wiatrakach. W okolicach Kijna, Sierpowa, Domisławia, Biernatki i Raciniewa miało ich stanąć nawet pięćdziesiąt. [122](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=4)
 
 ### Świetlica do remontu
 
@@ -550,6 +592,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — W szkole w Sokolu 64 dzieci. [8](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
 
+**9 XI 1889** — Gamp, zarządca Marienhof, wylosowany na ławnika sądu w Czarnem. [127](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3)
+
 **1894** — Gamp z Marienhof szuka ucznia do gospodarstwa. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_055_246728/page/n10/mode/1up)
 
 **4 VIII 1897** — Rozmowy z kupcami na podwórzu majątku. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
@@ -606,9 +650,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1968** — PGR Sokole I poszukuje magazyniera. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
 
+**20 V 1969** — PGR Kijno szuka rodziny do zmechanizowanej obory. Daje mieszkanie i działkę pod ziemniaki. [110](https://bibliotekacyfrowa.eu/Content/69863/PDF/74774.pdf#page=6)
+
 **1970** — W opisie areału Sokola i Kijna różnica stu hektarów. [1](https://czarne.pl/solectwo-sokole.html)
 
 **3 II 1970** — PGR Kijno proponuje pracę dwóm rodzinom. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4)
+
+**VI 1970** — Kombajnista Ryszard Leśniak z PGR Kijno wśród trzydziestu najlepszych w kraju. [123](https://bibliotekacyfrowa.eu/Content/70511/PDF/75187-0001.pdf#page=3)
 
 **1971** — Rok wykonania otworu 5 według tabeli 1a. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
 
@@ -617,6 +665,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **31 XII 1971** — „PGR Kijnowo” w spisie dróg zakładowych. [99](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
 **29 IX 1972** — Wymagany staż od trzech do pięciu lat. [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
+
+**IV 1972** — Gazeta drukuje zdjęcie Andrzeja Pawlika i Wiktora Kutza, najlepszych w kopaniu ziemniaków kombajnem. [126](https://bibliotekacyfrowa.eu/Content/71673/PDF/77586.pdf#page=5)
 
 **1973** — Ogłoszenie o trzech miejscach pracy w Kijnie. [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
@@ -640,6 +690,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2001–2002** — Ferie w świetlicy i turniej wsi. [24](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [48](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8)
 
+**2 III 2001** — Mieszkaniec Kijna opowiada gazecie o wykopaliskach w spalonej wsi Lędyczek III. [111](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
+
 **6 XII 2002** — Zapowiedź remontu drogi w Kijnie. [69](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18)
 
 **2004** — Publikacja objaśnień do arkusza Okonek. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
@@ -649,6 +701,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 XI 2007** — Rada uchwala statut sołectwa Kijno. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
 
 **2010** — Przetarg na przebudowę drogi z Czarnego. [49](https://bip.powiatczluchowski.org.pl/pliki/powiatczluchowski/zalaczniki/5684/04_Ogloszenie_Czarne_-_Kijno_13.05.pdf#page=1)
+
+**IX 2010** — Kijno wygrywa turniej wsi gminy Czarne w Wyczechach. [114](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
+
+**do II 2010** — Osada ma wyremontowaną drogę, chodniki, oświetlenie i nowy przystanek. [116](https://bibliotekacyfrowa.eu/Content/82609/89610.pdf#page=18)
+
+**V 2010** — Powiat dostaje dotację na przebudowę drogi z Czarnego do Kijna. [118](https://bibliotekacyfrowa.eu/Content/82628/89623.pdf#page=6)
 
 **31 III 2011** — Spis powszechny: 148 mieszkańców. [102](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
@@ -1137,6 +1195,60 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60) · DE  
    S. 37–57. Poz. 374: „F. Gamp, Gutsbesitzer, Marienhof”, 600 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+110. [„Głos Słupski”, ogłoszenie PGR Kijno](https://bibliotekacyfrowa.eu/Content/69863/PDF/74774.pdf#page=6) · PL  
+   20 V 1969, nr 126, s. 6. Praca w zmechanizowanej oborze. — Odczyt ze skanu · XII 2026
+
+111. [„Dziennik Człuchowski”, Miejscowość z przeszłością](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4) · PL  
+   2 III 2001, nr 9, s. 4. Reportaż Piotra Furtaka i Doroty Fudali o spalonej wsi Lędyczek III. — Odczyt ze skanu · XII 2026
+
+112. [„Dziennik Człuchowski”, Nowość trochę wiekowa…](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3) · PL  
+   10 VIII 2007, nr 32, s. 3. Żółta woda z wodociągu, którym zarządza spółdzielnia w Kijnie. — Odczyt ze skanu · XII 2026
+
+113. [„Dziennik Człuchowski”, Czyszczenie wodociągu – to nie nowość](https://bibliotekacyfrowa.eu/Content/82258/89382.pdf#page=3) · PL  
+   24 VIII 2007, nr 34, s. 3. Odpowiedź Spółdzielni Mieszkaniowej „Nowość” w Kijnie. — Odczyt ze skanu · XII 2026
+
+114. [„Dziennik Człuchowski”, Chleb już podzielony](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8) · PL  
+   17 IX 2010, nr 37, s. 8. Dożynki w Wyczechach i dwunasty turniej wsi gminy Czarne. — Odczyt ze skanu · XII 2026
+
+115. [„Dziennik Człuchowski”, Na drogi, chodniki i nie tylko](https://bibliotekacyfrowa.eu/Content/82043/89358.pdf#page=13) · PL  
+   9 III 2007, nr 10, s. 13. Płatny tekst gminy Czarne o budżecie na 2007 rok. — Odczyt ze skanu · XII 2026
+
+116. [„Dziennik Człuchowski”, Miasto i Gmina Czarne. Dla lepszych warunków życia i rozwoju](https://bibliotekacyfrowa.eu/Content/82609/89610.pdf#page=18) · PL  
+   26 II 2010, nr 8, dodatek, s. II. Płatny tekst gminy o inwestycjach. — Odczyt ze skanu · XII 2026
+
+117. [„Dziennik Człuchowski”, Będzie obwodnica](https://bibliotekacyfrowa.eu/Content/82463/89593.pdf#page=14) · PL  
+   6 XI 2009, nr 45, s. 14. Powiatowi zabrakło jednego punktu. — Odczyt ze skanu · XII 2026
+
+118. [„Dziennik Człuchowski”, Schetynówki spod kreski](https://bibliotekacyfrowa.eu/Content/82628/89623.pdf#page=6) · PL  
+   28 V 2010, nr 21, s. 6. Dotacja na drogę z Czarnego do Kijna. — Odczyt ze skanu · XII 2026
+
+119. [„Dziennik Człuchowski”, Cenzurka dla powiatu](https://bibliotekacyfrowa.eu/Content/82661/89824.pdf#page=12) · PL  
+   19 XI 2010, nr 46, s. 12. Radni o drogach i kredytach powiatu. — Odczyt ze skanu · XII 2026
+
+120. [„Dziennik Człuchowski”, o inwestycjach w gminie Czarne](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3) · PL  
+   14 IX 2001, nr 37, s. 3. Między innymi stan kanalizacji we wsiach. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+121. [„Dziennik Człuchowski”, Marzy mi się Zakopane](https://bibliotekacyfrowa.eu/Content/82504/89854.pdf#page=3) · PL  
+   25 IV 2008, nr 17, s. 3. Rozmowa z burmistrzem Janem Zieniukiem, także o kanalizacji. — Odczyt ze skanu · XII 2026
+
+122. [„Dziennik Człuchowski”, Przyjdzie z wiatrem](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=4) · PL  
+   24 XII 2008, nr 52, s. 4. Wojciech Piepiorka i Beata Gliwka pytają gminy o wiatraki. — Odczyt ze skanu · XII 2026
+
+123. [„Głos Słupski”, Kombajniści w czołówce krajowej](https://bibliotekacyfrowa.eu/Content/70511/PDF/75187-0001.pdf#page=3) · PL  
+   30 VI 1970, nr 180, s. 3. Wyniki krajowego konkursu za żniwa z 1969 roku. — Odczyt ze skanu · XII 2026
+
+124. [„Głos Słupski”, Najlepsi w sprzęcie kombajnami](https://bibliotekacyfrowa.eu/Content/70458/PDF/75110.pdf#page=5) · PL  
+   16 IV 1970, nr 105, s. 5. Wyniki wojewódzkiego konkursu kombajnistów. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+125. [„Głos Słupski”, Najlepsi wśród kombajnistów](https://bibliotekacyfrowa.eu/Content/71661/PDF/77574.pdf#page=4) · PL  
+   30 III 1972, nr 90, s. 4. Drugie miejsce dwóch pracowników z Kijna. — Odczyt ze skanu · XII 2026
+
+126. [„Głos Słupski”, Z kombajnami… za pan brat](https://bibliotekacyfrowa.eu/Content/71673/PDF/77586.pdf#page=5) · PL  
+   12 IV 1972, nr 103, s. 5. Sylwetki sześciu najlepszych kombajnistów i ich wspólne zdjęcie. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+127. [„Konitzer Tageblatt”, Ławnicy sądu w Czarnem na 1890 rok](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) · DE  
+   13 XI 1889, nr 266, s. 3. Wyniki losowania ławników, wśród nich Gamp z Marienhof. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
