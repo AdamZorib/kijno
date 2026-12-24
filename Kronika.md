@@ -66,6 +66,8 @@ Nr 168, s. 175. W tekście występują Küddow, Mockernitz, Breitenfelde i Fal
 
 W rejestrze poborowym z 1570 roku przy Falckenwalde widnieje ponownie 80 łanów. Wśród nich 23 zapisano razem jako ziemię folwarczną i pustki. Nie znamy ich rozkładu na gruncie. Utożsamianie wszystkich tych pól z późniejszym majątkiem Marienhof wymagałoby planu dóbr. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
+Jeszcze około 1800 roku nikt tu nie mieszkał. Mapa zmierzona w latach 1796–1802 pokazuje między Sokolem, Sierpowem i Mokrzenicą puste pola i kępy drzew. Mokrzenica leżała wtedy na skraju wielkich mokradeł, które ciągnęły się aż pod Czarne. [133](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Mapę można nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#kijno).
+
 ![Cztery nazwy obok siebie](assets/pobor.jpg)
 
 Rejestr poboru, s. 230. Pod Falckenwalde widać też dawne nazwy Nadziejewa, Domisławia i Raciniewa. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
@@ -1279,6 +1281,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
    Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
+
+133. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
