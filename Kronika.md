@@ -108,6 +108,10 @@ S. 138 i 139, nagłówki tabeli i jeden wiersz złożone razem. Liczby od lewej 
 
 Dziesięć lat przed Jacobsonem wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Falkenwalde należało do dóbr Hammerstein. Mokernitz w spisie miejscowości jest „zu Hammerstein”, a w opisie miasta zaliczono go do dawnych folwarków miejskich. Pod literą M nie ma Marienhof. Być może folwarku jeszcze nie zbudowano albo nie miał nazwy, bo dostał ją dopiero pod koniec 1861 roku. Redaktor mógł też doliczyć go do sąsiadów. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Jeszcze starszy słownik Mützella, z 1822 roku, zna trzynaście miejscowości o nazwie Marienhof, ale żadnej w powiecie Schlochau. Taki brak też niczego nie dowodzi. [91](https://archive.org/details/10000947bsb/page/n167/mode/1up)
 
+Pierwszą mapą z nazwą Marienhof jest arkusz sztabowy, do którego teren mierzono w 1874 roku. Osada to na nim jedno zwarte podwórze przy krótkiej drodze od szosy. [135](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz to miejsce na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#kijno).
+
+Więcej szczegółów ma arkusz w skali czterokrotnie większej, który pokazuje stan między 1878 rokiem a połową lat osiemdziesiątych. Drogę do podwórza obsadzono drzewami po obu stronach. Do dworskich zabudowań przylega od północy ogród, a za nim stoją w rzędzie trzy małe domy. Z dworem dałoby to cztery domy, czyli tyle, ile zapisano w 1868 i 1885 roku. To nasze wyliczenie, mapa nie mówi, kto gdzie mieszkał. [136](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Sect._Hammerstein_BWNG_UL.jpg)
+
 Nie ma jej też w leksykonie Niemiec Eugena Huhna. W tomie z 1846 roku wymieniono ponad dwadzieścia miejscowości o nazwie Marienhof, ale żadnej w powiecie człuchowskim. [94](https://archive.org/details/11416182bsb/page/n314/mode/1up)
 
 ### 1 grudnia 1885 roku
@@ -211,6 +215,8 @@ Na dawnych mapach droga z Sierpowa na północ omijała środek majątku. Do za
 ### Jak odczytać trzy mapy
 
 Na najstarszej kopii nazwę umieszczono niemal poziomo nad budynkami. Przy dolnym brzegu całego arkusza ktoś wpisał w Chojnicach datę 14 lipca 1910 roku. Na późniejszym arkuszu widać dokładniej zabudowę z kilku stron dziedzińca, zaciemniony prostokąt od zachodu i pochyły podpis *Gut*, czyli majątek. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Hammerstein_1910_UW.jpg) [14](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+
+Data z dopisku nie jest datą mapy. Ten sam rysunek znamy z egzemplarza bez żadnych dopisków. Nie ma na nim obozu wojskowego pod Czarnem, który zaczęto budować w latach osiemdziesiątych XIX wieku. Pokazuje więc osadę o około ćwierć wieku starszą, niż sugeruje rok 1910. [136](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Sect._Hammerstein_BWNG_UL.jpg)
 
 ![Marienhof nad zabudowaniami](assets/dawna.webp)
 
@@ -597,6 +603,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **31 XII 1861** — Urząd ogłasza, że folwark na polach Sokola dostał nazwę Marienhof. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20)
 
 **1868** — Pierwszy znany spis Marienhof: cztery domy i 66 osób. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+
+**1874** — Pierwsza mapa z nazwą Marienhof. Jedno podwórze przy krótkiej drodze. [135](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 **1 XII 1885** — Cztery domy i 69 osób w Marienhof. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -1289,6 +1297,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Czarne Południowe](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
    Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
+
+135. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
+   Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
+
+136. [Sect. Hammerstein, arkusz 975 (2367), 1∶25 000, egzemplarz bez dopisków](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Sect._Hammerstein_BWNG_UL.jpg) · DE  
+   Bez daty druku. Ma tory kolei otwartej w 1878 roku, nie ma obozu poligonu zakładanego od 1884 roku. Egzemplarz Uniwersytetu Łódzkiego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
