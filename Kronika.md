@@ -96,7 +96,7 @@ S. 131. Po powierzchni podano wszystkie budynki, budynki mieszkalne i liczbę l
 
 Kijno ma w tej książce własny wiersz. Stoi osiem stron dalej, pod numerem 193: Marienhof, kolonia należąca do gminy Falkenwalde. Policzono 11 budynków, w tym cztery mieszkalne, i 66 osób. Wszyscy byli ewangelikami i należeli do parafii w Czarnem. Dzieci miały chodzić do szkoły w Sokolu, a listy przychodziły przez Czarne. Powierzchni osobno nie podano, tabela odsyła do Falkenwalde. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
-To dziś najstarszy znany nam spis mieszkańców Kijna. Siedemnaście lat później urzędnicy znów naliczyli tu cztery domy, a osób 69. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+To dziś najstarszy znany nam spis mieszkańców Kijna. W grudniu 1871 roku spis podał tu 62 osoby, [137](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) a w 1885 roku 69. Domy za każdym razem były cztery. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 ![Wiersz 193, czyli Kijno](assets/jacob193.jpg)
 
@@ -112,7 +112,7 @@ Nie ma jej też w leksykonie Niemiec Eugena Huhna. W tomie z 1846 roku wymienion
 
 Pierwszą mapą z nazwą Marienhof jest arkusz sztabowy, do którego teren mierzono w 1874 roku. Osada to na nim jedno zwarte podwórze przy krótkiej drodze od szosy. [135](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz to miejsce na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#kijno).
 
-Więcej szczegółów ma arkusz w skali czterokrotnie większej, który pokazuje stan między 1878 rokiem a połową lat osiemdziesiątych. Drogę do podwórza obsadzono drzewami po obu stronach. Do dworskich zabudowań przylega od północy ogród, a za nim stoją w rzędzie trzy małe domy. Z dworem dałoby to cztery domy, czyli tyle, ile zapisano w 1868 i 1885 roku. To nasze wyliczenie, mapa nie mówi, kto gdzie mieszkał. [136](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Sect._Hammerstein_BWNG_UL.jpg)
+Więcej szczegółów ma arkusz w skali czterokrotnie większej, który pokazuje stan między 1878 rokiem a połową lat osiemdziesiątych. Drogę do podwórza obsadzono drzewami po obu stronach. Do dworskich zabudowań przylega od północy ogród, a za nim stoją w rzędzie trzy małe domy. Z dworem dałoby to cztery domy, czyli tyle, ile podają książka z 1868 roku oraz spisy z 1871 i 1885 roku. To nasze wyliczenie, mapa nie mówi, kto gdzie mieszkał. [136](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Sect._Hammerstein_BWNG_UL.jpg)
 
 ### 1 grudnia 1885 roku
 
@@ -758,7 +758,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1868 | 66 | Kolonia Marienhof, cztery domy mieszkalne. Rok wydania książki. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| przed 1867 | 66 | Kolonia Marienhof, cztery domy mieszkalne. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| 1871 | 62 | Folwark Marienhof, cztery domy. Liczba z przypisu do spisu. [137](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 69 | Osoby w czterech domach w Marienhof, wyodrębnione w przypisie do spisu. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1895 | 77 | Osoby w sześciu domach w Marienhof, z przypisu do spisu. [128](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1912–1913 | 81 | Mieszkańcy majątku według leksykonu. Podajemy lata wydania. [36](https://www.meyersgaz.org/place/10472033) |
@@ -880,7 +881,7 @@ Na południu droga z Kijna dochodzi do długiego szeregu zagród. Wieś można 
 
 ## Marienhof bei Falkenwalde
 
-Das heutige Kijno liegt zwischen Sokole und Sierpowo in der Gemeinde Czarne. Der Wohnplatz Marienhof gehörte zur Landgemeinde Falkenwalde im Kreis Schlochau. Jacobsons Handbuch von 1868 verzeichnet die Kolonie Marienhof unter Nr. 193 mit vier Wohnhäusern und 66 evangelischen Einwohnern. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Bei der Volkszählung vom 1. Dezember 1885 wurden für Marienhof vier Wohnhäuser und 69 Einwohner verzeichnet. Der entscheidende Hinweis steht in der Fußnote zur Gemeinde Nr. 25 auf Seite 159. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+Das heutige Kijno liegt zwischen Sokole und Sierpowo in der Gemeinde Czarne. Der Wohnplatz Marienhof gehörte zur Landgemeinde Falkenwalde im Kreis Schlochau. Jacobsons Handbuch von 1868 verzeichnet die Kolonie Marienhof unter Nr. 193 mit vier Wohnhäusern und 66 evangelischen Einwohnern. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Die Volkszählung vom 1. Dezember 1871 nennt für Marienhof vier Wohnhäuser und 62 Einwohner. [137](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Am 1. Dezember 1885 waren es vier Wohnhäuser und 69 Einwohner. Der entscheidende Hinweis steht in der Fußnote zur Gemeinde Nr. 25 auf Seite 159. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 In Meyers Ortslexikon führt der Verweis unter Marienhof Nr. 74 zum Eintrag Falkenwalde Nr. 6. Dort sind 81 Einwohner für das Gut vermerkt. Das gleichnamige Gut in der Landgemeinde Kramsk heißt heute Kujanki. Auch der Landkreis allein genügt also nicht zur Unterscheidung. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
@@ -1303,6 +1304,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 136. [Sect. Hammerstein, arkusz 975 (2367), 1∶25 000, egzemplarz bez dopisków](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Sect._Hammerstein_BWNG_UL.jpg) · DE  
    Bez daty druku. Ma tory kolei otwartej w 1878 roku, nie ma obozu poligonu zakładanego od 1884 roku. Egzemplarz Uniwersytetu Łódzkiego. — Odczyt ze skanu · XII 2026
+
+137. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 27 „Falkenwalde”, przypis: „Vorwerk Marienhof”, 4 domy, 62 osoby. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
