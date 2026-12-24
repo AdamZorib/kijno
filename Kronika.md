@@ -853,7 +853,7 @@ Punkt nad rzeką po zachodniej stronie arkusza. To do niej prowadzi opis granicy
 
 Idąc w górę rzeki od ujścia do Gwdy, dotrzesz do Czarnego. Sprawdź, po której stronie miasta leżały pola Marienhof. [14](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
 
-**Kroniki okolicy** [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Sokole](https://adamzorib.github.io/sokole/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Łoża](https://adamzorib.github.io/loza/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Sokole](https://adamzorib.github.io/sokole/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Skowarnki](https://adamzorib.github.io/skowarnki/) · [Łoża](https://adamzorib.github.io/loza/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Z szosy na podwórze
 
