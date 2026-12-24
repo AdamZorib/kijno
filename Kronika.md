@@ -352,6 +352,8 @@ W projekcie strategii zaliczono obszar między pięcioma miejscowościami do tr
 
 W opisie studni z 2004 roku ujęcie wody w Kijnie nazwano Kijno–Sokole II. Studnie wywiercono w 1964 i 1971 roku. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) W wykazie dróg z 1988 roku Kijno i Sokole II to jednak dwa różne miejsca. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) Jak dzielił się tu PGR, mogą wyjaśnić akta zjednoczenia w Koszalinie z lat 1962–1976. [63](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/77682?_Zespol_cur=7&_Zespol_delta=60&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&_Zespol_resetCur=false)
 
+Jak osada wyglądała w czasach PGR, pokazuje mapa ze stanem na 1986 rok. Całe południe zajmuje podwórze z oborami i silosami, a północ domy z ogródkami. Liczba 0,17 pod nazwą oznacza około 170 mieszkańców. Dwa lata później spis naliczył ich 142. [134](https://www.geoportal.gov.pl/pl/dane/mapy/) [Układ osady jest dziś taki sam](https://adamzorib.github.io/czarne/rok-1986.html#kijno).
+
 ![Kijno i Sokole II w sąsiednich wierszach](assets/rozjazd88.jpg)
 
 Wykaz dróg, pozycje 24 i 25. Wiersz wyżej kończy się droga z Nadziejewa do Sokola. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
@@ -1284,6 +1286,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 133. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+
+134. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Czarne Południowe](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
+   Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
