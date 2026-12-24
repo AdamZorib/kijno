@@ -810,6 +810,8 @@ Pomóc mogą zdjęcia od strony szosy, magazynu, sklepu i przystanku. Przy foto
 
 ## Mapa okolicy
 
+[Mapa i dzisiejsze zdjęcie lotnicze w jednym kadrze, z suwakiem →](https://adamzorib.github.io/czarne/wtedy-i-dzis.html#kijno)
+
 Dotknij punktu na mapie, aby poznać jego związek z historią Kijna. Możesz przełączać polskie i niemieckie podpisy.
 
 ### Kijno (Marienhof)
