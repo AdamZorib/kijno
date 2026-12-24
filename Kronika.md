@@ -374,7 +374,7 @@ Gazeta wydrukowała ich zdjęcie i krótkie życiorysy. Pawlik pracował w Kijni
 
 W gminnym opisie gruntów ornych Sokola i Kijna w 1970 roku podano 1239 hektarów. Dwie składowe, 1171 hektarów w PGR i 168 u rolników indywidualnych, dają 1339. Różnica wynosi równe sto hektarów. [1](https://czarne.pl/solectwo-sokole.html)
 
-Jeśli poprawne są podany łączny areał i powierzchnia gospodarstw rodzinnych, na gospodarstwo państwowe przypadałoby 1071 hektarów. Jeśli przyjmiemy 1239 hektarów ogółem i 1171 państwowych, na prywatne pozostanie 68 hektarów. Możliwe też, że błędna jest suma, a obie składowe są poprawne. Każda z tych trzech możliwości zmienia obraz podziału gruntów pomiędzy gospodarzy i PGR. [1](https://czarne.pl/solectwo-sokole.html)
+Rozstrzyga to rocznik statystyczny powiatu człuchowskiego z 1971 roku. Kijno i Sokole miały razem 1239 hektarów ziemi ornej, w tym 168 w gospodarstwach indywidualnych. Rocznik dzieli tę ziemię na klasy i ich powierzchnie dodają się dokładnie do 1239. Poprawna jest więc suma. Na gospodarstwa państwowe wypadało najwyżej 1071 hektarów. Liczba 1171 w gminnym opisie to najpewniej pomyłka w jednej cyfrze. [129](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 W Koszalinie warto zacząć od jednostki o numerze 26/136/0/26/1084. W opisie figuruje Człuchów, a ostatni z ujętych lat gospodarczych to 1969/70. Trzeba będzie sprawdzić, czy dane schodzą do poziomu zakładu i czy wykazano osobno grunty orne. Zestawienie wszystkich użytków rolnych z samą ziemią orną wprowadziłoby kolejną różnicę. [64](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10819472)
 
@@ -656,11 +656,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 V 1969** — PGR Kijno szuka rodziny do zmechanizowanej obory. Daje mieszkanie i działkę pod ziemniaki. [110](https://bibliotekacyfrowa.eu/Content/69863/PDF/74774.pdf#page=6)
 
-**1970** — W opisie areału Sokola i Kijna różnica stu hektarów. [1](https://czarne.pl/solectwo-sokole.html)
-
 **3 II 1970** — PGR Kijno proponuje pracę dwóm rodzinom. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4)
 
 **VI 1970** — Kombajnista Ryszard Leśniak z PGR Kijno wśród trzydziestu najlepszych w kraju. [123](https://bibliotekacyfrowa.eu/Content/70511/PDF/75187-0001.pdf#page=3)
+
+**1970** — Kijno i Sokole mają razem 1239 hektarów ziemi ornej, z tego 168 u rolników indywidualnych. [129](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 **1971** — Rok wykonania otworu 5 według tabeli 1a. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
 
@@ -1257,6 +1257,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
    Berlin 1898, powiat Schlochau. Gmina Falkenwalde nr 25, s. 156, i przypis: Marienhof 6 domów i 77 osób. — Odczyt ze skanu · XII 2026
+
+129. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. Kijno i Sokole podano razem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
