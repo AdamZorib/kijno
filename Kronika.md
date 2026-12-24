@@ -794,6 +794,8 @@ Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po 
 
 Dla początku XX wieku sprawdź *Standesamt Hammerstein* oraz księgi obu parafii w Czarnem. Gdy w dokumencie wpisano Krummensee, zwróć uwagę, czy mowa o okręgu urzędowym. W kolejnych okresach właściwość urzędów mogła się zmieniać. [9](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [15](https://www.territorial.de/pommern/schlocha/gem1945.htm)
 
+Wykaz urzędów stanu cywilnego z 1 października 1874 roku osobno Marienhof nie wymienia. Jest w nim Falkenwalde, czyli Sokole, do którego majątek należał. Tę gminę przydzielono do Czarnego, a akta spisywał burmistrz. [130](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) Dla lat 1874–1910 też więc trzeba zaczynać od Hammerstein.
+
 ### Szkoła i spis mieszkańców
 
 W inwentarzu pilskiego oddziału Archiwum Państwowego w Poznaniu odszukaj zespół 55/907/0, serię 2.1.2.5 i pozycje 5485–5488. Przy poszukiwaniach w niemieckim Ost-Dok 3 przydadzą się nazwa Falkenwalde i powiat Schlochau. Sprawdzone zostały opisy jednostek. [12](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [16](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
@@ -1260,6 +1262,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. Kijno i Sokole podano razem. — Odczyt ze skanu · XII 2026
+
+130. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) · DE  
+   Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 5, nr 35, Hammerstein. Marienhof nie jest wymienione osobno. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
