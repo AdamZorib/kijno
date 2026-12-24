@@ -52,6 +52,8 @@ W powiecie człuchowskim były jednak dwa majątki o nazwie Marienhof. Jeden t
 
 21 marca 1363 roku Johannes otrzymał przywilej dotyczący 80 włók w Valkenwalde, dzisiejszym Sokolu. Włóka to kilkanaście hektarów. Pół wieku później wielki mistrz krzyżacki Henryk von Plauen nadał Mokrzenicę mieszkańcom Czarnego. Dokument z 1413 roku prowadzi czytelnika od ujścia strugi do Gwdy w górę jej biegu. Dalej mija ciernisty krzew i doprowadza do miejsca, gdzie stykały się granice Sokola, Mokrzenicy i Sierpowa. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+Jeszcze wcześniej, w XIII wieku, tutejsze lasy podlegały najpewniej kasztelanowi ze Szczytna. Zarządzał on okręgiem w imieniu pomorskiego księcia. Zakon odkupił ten okręg w 1312 roku. [132](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Więcej na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+
 ![Valkenwalde, czyli Sokole](assets/p113.jpg)
 
 Paul Panske, nr 82, s. 95. Szukaj imienia Johannes i rzymskiej liczby LXXX. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -1274,6 +1276,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [„Głos Słupski”, o przedsiębiorstwie instalacyjnym PRIM ze Słupska](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72148) · PL  
    21 XI 1972, nr 326, s. 2. Kijno wśród oddanych już budów w państwowych gospodarstwach. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+132. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
