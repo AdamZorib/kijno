@@ -628,7 +628,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 VII 1906** — Transformator w Marienhof na planie sieci elektrycznej. [90](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
-**1910** — Nazwa Marienhof na egzemplarzu mapy z datą w dopisku. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Hammerstein_1910_UW.jpg)
+**14 VII 1910** — Ktoś wpisuje w Chojnicach tę datę na egzemplarzu mapy z nazwą Marienhof. Sam rysunek jest o wiele starszy. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Hammerstein_1910_UW.jpg)
 
 **1910** — Urząd stanu cywilnego w Czarnem. [9](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
