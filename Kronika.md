@@ -108,11 +108,11 @@ S. 138 i 139, nagłówki tabeli i jeden wiersz złożone razem. Liczby od lewej 
 
 Dziesięć lat przed Jacobsonem wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Falkenwalde należało do dóbr Hammerstein. Mokernitz w spisie miejscowości jest „zu Hammerstein”, a w opisie miasta zaliczono go do dawnych folwarków miejskich. Pod literą M nie ma Marienhof. Być może folwarku jeszcze nie zbudowano albo nie miał nazwy, bo dostał ją dopiero pod koniec 1861 roku. Redaktor mógł też doliczyć go do sąsiadów. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Jeszcze starszy słownik Mützella, z 1822 roku, zna trzynaście miejscowości o nazwie Marienhof, ale żadnej w powiecie Schlochau. Taki brak też niczego nie dowodzi. [91](https://archive.org/details/10000947bsb/page/n167/mode/1up)
 
+Nie ma jej też w leksykonie Niemiec Eugena Huhna. W tomie z 1846 roku wymieniono ponad dwadzieścia miejscowości o nazwie Marienhof, ale żadnej w powiecie człuchowskim. [94](https://archive.org/details/11416182bsb/page/n314/mode/1up)
+
 Pierwszą mapą z nazwą Marienhof jest arkusz sztabowy, do którego teren mierzono w 1874 roku. Osada to na nim jedno zwarte podwórze przy krótkiej drodze od szosy. [135](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz to miejsce na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#kijno).
 
 Więcej szczegółów ma arkusz w skali czterokrotnie większej, który pokazuje stan między 1878 rokiem a połową lat osiemdziesiątych. Drogę do podwórza obsadzono drzewami po obu stronach. Do dworskich zabudowań przylega od północy ogród, a za nim stoją w rzędzie trzy małe domy. Z dworem dałoby to cztery domy, czyli tyle, ile zapisano w 1868 i 1885 roku. To nasze wyliczenie, mapa nie mówi, kto gdzie mieszkał. [136](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Sect._Hammerstein_BWNG_UL.jpg)
-
-Nie ma jej też w leksykonie Niemiec Eugena Huhna. W tomie z 1846 roku wymieniono ponad dwadzieścia miejscowości o nazwie Marienhof, ale żadnej w powiecie człuchowskim. [94](https://archive.org/details/11416182bsb/page/n314/mode/1up)
 
 ### 1 grudnia 1885 roku
 
