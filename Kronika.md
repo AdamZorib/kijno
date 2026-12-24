@@ -4,7 +4,7 @@ Kronika osady w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzi
 
 ## 1363–1773 · Zanim na mapie pojawił się Marienhof
 
-Kijno jest młodsze od sąsiadów. Najstarsza znana nam wiadomość o nim pochodzi z 31 grudnia 1861 roku. Urząd w Kwidzynie ogłosił wtedy, że folwark na polach Falkenwalde, czyli Sokola, dostał nazwę Marienhof. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20) Sokole, Mokrzenica i Sierpowo występują razem już w opisie granic z 1413 roku, starszym o prawie cztery i pół stulecia. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Kijno jest młodsze od sąsiadów. Najstarsza znana nam wiadomość o nim pochodzi z 31 grudnia 1861 roku. Urząd w Kwidzynie ogłosił wtedy, że folwark na polach Falkenwalde, czyli Sokola, dostał nazwę Marienhof. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20) Sokole, Mokrzenica i [Sierpowo](https://adamzorib.github.io/sierpowo/) występują razem już w opisie granic z 1413 roku, starszym o prawie cztery i pół stulecia. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 > **W tej kronice**Dwie studnie. Skąd się wzięło Sokole II?Rodziny, których szukał PGR Kijno w 1970 rokuSkąd różnica stu hektarów?Wybory w świetlicy i dwa egzemplarze protokołu
 
@@ -330,7 +330,7 @@ Uchwała z 9 grudnia. Pomiędzy Sierpowem a Wyczechami jest Sokole. [23](https
 
 W 1973 roku zakład w Kijnie poszukiwał magazyniera i dwóch traktorzystów. Do pracy mogli zgłosić się także członkowie ich rodzin. Kto chciał zapytać o warunki, musiał przyjechać osobiście i na własny koszt. [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
-W Kijnie wtedy budowano. W listopadzie 1972 roku słupskie przedsiębiorstwo instalacyjne PRIM wymieniło PGR Kijno wśród prac już oddanych, obok Wyczech i Boboszewa. Przyszło tu ze Słupska, bo firma z Koszalina nie nadążała z zamówieniami. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72148) Jaki budynek dostał instalacje, gazeta nie napisała.
+W Kijnie wtedy budowano. W listopadzie 1972 roku słupskie przedsiębiorstwo instalacyjne PRIM wymieniło PGR Kijno wśród prac już oddanych, obok [Wyczech](https://adamzorib.github.io/wyczechy/) i Boboszewa. Przyszło tu ze Słupska, bo firma z Koszalina nie nadążała z zamówieniami. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72148) Jaki budynek dostał instalacje, gazeta nie napisała.
 
 ### Z której strony przyszło siedmioro dzieci
 
@@ -342,7 +342,7 @@ Nauczycielka nie podała nazwy majątku. Dawne spisy przy Sokolu wymieniały i 
 
 Gdyby w dzienniku zapisano po prostu „Sokole”, warto byłoby sprawdzić, czy te same rodziny występują w wykazach ludności starostwa człuchowskiego. W Słupsku są to sygnatury 27/794/0 od 39 do 43. Materiały o ruchu ludności znajdują się dalej, w grupie od 44 do 52. Przy poszukiwaniu dawnego adresu przydadzą się też teczki dotyczące nazw miejscowych. [57](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76960)
 
-Druga droga prowadzi przez gminę Cierznie. W jej aktach z lat 1946–1954 zachowały się protokoły i zestawienia gospodarcze. Zanim potraktujemy liczbę gospodarstw w rubryce „Sokole” jako wynik dla samej wsi, sprawdźmy nagłówek. W spisie z 1948 roku pod jednym numerem gromady mieściły się także inne zabudowania. [56](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76966) [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+Druga droga prowadzi przez gminę [Cierznie](https://adamzorib.github.io/cierznie/). W jej aktach z lat 1946–1954 zachowały się protokoły i zestawienia gospodarcze. Zanim potraktujemy liczbę gospodarstw w rubryce „Sokole” jako wynik dla samej wsi, sprawdźmy nagłówek. W spisie z 1948 roku pod jednym numerem gromady mieściły się także inne zabudowania. [56](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76966) [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
 ### Od Sokola I do zakładu w Kijnie
 
@@ -436,7 +436,7 @@ Do mieszkań, na boisko i do świetlicy. Tak można streścić uzasadnienie pro
 
 ### Co działo się w oborach
 
-W grudniu 1999 roku prasa wspomniała o opiece weterynaryjnej nad oborami spółki w Bińczu, Krzemieniewie i Kijnie. Obory należały więc już do spółki. Kiedy dokładnie zlikwidowano gospodarstwo państwowe w Kijnie i ilu dawnych pracowników znalazło w spółce pracę, nie ustaliliśmy. [68](https://bibliotekacyfrowa.eu/Content/14732/8477-0001.pdf#page=8)
+W grudniu 1999 roku prasa wspomniała o opiece weterynaryjnej nad oborami spółki w [Bińczu](https://adamzorib.github.io/bincze/), [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/) i Kijnie. Obory należały więc już do spółki. Kiedy dokładnie zlikwidowano gospodarstwo państwowe w Kijnie i ilu dawnych pracowników znalazło w spółce pracę, nie ustaliliśmy. [68](https://bibliotekacyfrowa.eu/Content/14732/8477-0001.pdf#page=8)
 
 ### Spółdzielnia „Nowość” i żółta woda
 
@@ -450,9 +450,9 @@ W lasach koło Sierpowa stała do końca wojny wieś Lędyczek III. W 2001 roku 
 
 ### Ferie, turniej wsi i dożynki
 
-W zimowym programie zajęć z 2001 roku wymieniono już osobno świetlice w Kijnie i Sokolu. Latem następnego roku na turnieju wsi w Domisławiu sołtysa Kijna zastępował Marcin Pietrzak. Najszybciej ze wszystkich zawodników wypił sok z niemowlęcej butelki. Puchar za cały turniej zdobyli gospodarze. [24](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [48](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8)
+W zimowym programie zajęć z 2001 roku wymieniono już osobno świetlice w Kijnie i Sokolu. Latem następnego roku na turnieju wsi w [Domisławiu](https://adamzorib.github.io/domislaw/) sołtysa Kijna zastępował Marcin Pietrzak. Najszybciej ze wszystkich zawodników wypił sok z niemowlęcej butelki. Puchar za cały turniej zdobyli gospodarze. [24](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [48](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8)
 
-Na swoją wygraną Kijno poczekało do września 2010 roku. W Wyczechach obchodzono wtedy dożynki i 650 lat wsi. W turnieju wystartowało dziewięć drużyn. Kijno było pierwsze, przed Domisławiem, Sokolem i Nadziejewem. [114](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
+Na swoją wygraną Kijno poczekało do września 2010 roku. W Wyczechach obchodzono wtedy dożynki i 650 lat wsi. W turnieju wystartowało dziewięć drużyn. Kijno było pierwsze, przed Domisławiem, Sokolem i [Nadziejewem](https://adamzorib.github.io/nadziejewo/). [114](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
 
 Z 2016 roku pochodzi jeszcze inny ślad wiejskiego święta. Na stronie sołectwa gmina udostępnia film [„Dożynki w Gminie Czarne – Kijno 2016” ↗](https://www.youtube.com/watch?v=NyH4qPQSUog). [51](https://czarne.pl/solectwo-kijno.html) [52](https://www.youtube.com/watch?v=NyH4qPQSUog)
 
@@ -506,7 +506,7 @@ Historyczny statut Kijna, § 12. W protokole zapisywano m.in. datę i miejsce 
 
 ### Zanim powiat zaplanował zatokę
 
-Już w grudniu 2002 roku wśród planów drogowych dla gminy wymieniono Kijno, Bińcze i Łożę. O tych trzech wsiach pisano w czasie przyszłym. Jeszcze w tym samym roku asfalt miał pokryć bruk w Krzemieniewie. Dla odcinka w Kijnie gazeta nie podała tak bliskiego terminu. [69](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18)
+Już w grudniu 2002 roku wśród planów drogowych dla gminy wymieniono Kijno, Bińcze i [Łożę](https://adamzorib.github.io/loza/). O tych trzech wsiach pisano w czasie przyszłym. Jeszcze w tym samym roku asfalt miał pokryć bruk w Krzemieniewie. Dla odcinka w Kijnie gazeta nie podała tak bliskiego terminu. [69](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18)
 
 Droga przez osadę długo nie należała do gminy. W marcu 2007 roku gmina zapowiadała, że jeśli ją przejmie, postawi w Kijnie trzy albo cztery nowe lampy. [115](https://bibliotekacyfrowa.eu/Content/82043/89358.pdf#page=13)
 
@@ -852,7 +852,7 @@ Punkt nad rzeką po zachodniej stronie arkusza. To do niej prowadzi opis granicy
 
 Idąc w górę rzeki od ujścia do Gwdy, dotrzesz do Czarnego. Sprawdź, po której stronie miasta leżały pola Marienhof. [14](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Sokole](https://adamzorib.github.io/sokole/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Łoża](https://adamzorib.github.io/loza/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Z szosy na podwórze
 
