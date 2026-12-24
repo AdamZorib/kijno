@@ -320,6 +320,8 @@ Uchwała z 9 grudnia. Pomiędzy Sierpowem a Wyczechami jest Sokole. [23](https
 
 W 1973 roku zakład w Kijnie poszukiwał magazyniera i dwóch traktorzystów. Do pracy mogli zgłosić się także członkowie ich rodzin. Kto chciał zapytać o warunki, musiał przyjechać osobiście i na własny koszt. [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
+W Kijnie wtedy budowano. W listopadzie 1972 roku słupskie przedsiębiorstwo instalacyjne PRIM wymieniło PGR Kijno wśród prac już oddanych, obok Wyczech i Boboszewa. Przyszło tu ze Słupska, bo firma z Koszalina nie nadążała z zamówieniami. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72148) Jaki budynek dostał instalacje, gazeta nie napisała.
+
 ### Z której strony przyszło siedmioro dzieci
 
 W sierpniu 1946 roku nauczycielka Klementyna Dominas zapisała do szkoły w sąsiednim Sokolu, zwanym wtedy Sokolą Dąbrową, jedenaścioro dzieci ze wsi i siedmioro z majątku. Siedmioro to dość mała grupa, żeby na szkolnym zdjęciu ktoś mógł rozpoznać wszystkich po kolei. Dość duża, by szukać kilku rodzin naraz. [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
@@ -671,6 +673,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 IX 1972** — Wymagany staż od trzech do pięciu lat. [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
 
 **IV 1972** — Gazeta drukuje zdjęcie Andrzeja Pawlika i Wiktora Kutza, najlepszych w kopaniu ziemniaków kombajnem. [126](https://bibliotekacyfrowa.eu/Content/71673/PDF/77586.pdf#page=5)
+
+**21 XI 1972** — Przedsiębiorstwo PRIM ze Słupska wymienia Kijno wśród ukończonych budów w PGR. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72148)
 
 **1973** — Ogłoszenie o trzech miejscach pracy w Kijnie. [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
@@ -1265,6 +1269,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) · DE  
    Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 5, nr 35, Hammerstein. Marienhof nie jest wymienione osobno. — Odczyt ze skanu · XII 2026
+
+131. [„Głos Słupski”, o przedsiębiorstwie instalacyjnym PRIM ze Słupska](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72148) · PL  
+   21 XI 1972, nr 326, s. 2. Kijno wśród oddanych już budów w państwowych gospodarstwach. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
