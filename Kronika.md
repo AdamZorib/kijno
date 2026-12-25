@@ -684,9 +684,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **31 XII 1971** — „PGR Kijnowo” w spisie dróg zakładowych. [99](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
-**29 IX 1972** — Wymagany staż od trzech do pięciu lat. [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
-
 **IV 1972** — Gazeta drukuje zdjęcie Andrzeja Pawlika i Wiktora Kutza, najlepszych w kopaniu ziemniaków kombajnem. [126](https://bibliotekacyfrowa.eu/Content/71673/PDF/77586.pdf#page=5)
+
+**29 IX 1972** — Wymagany staż od trzech do pięciu lat. [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
 
 **21 XI 1972** — Przedsiębiorstwo PRIM ze Słupska wymienia Kijno wśród ukończonych budów w PGR. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72148)
 
@@ -724,11 +724,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2010** — Przetarg na przebudowę drogi z Czarnego. [49](https://bip.powiatczluchowski.org.pl/pliki/powiatczluchowski/zalaczniki/5684/04_Ogloszenie_Czarne_-_Kijno_13.05.pdf#page=1)
 
-**IX 2010** — Kijno wygrywa turniej wsi gminy Czarne w Wyczechach. [114](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
-
 **do II 2010** — Osada ma wyremontowaną drogę, chodniki, oświetlenie i nowy przystanek. [116](https://bibliotekacyfrowa.eu/Content/82609/89610.pdf#page=18)
 
 **V 2010** — Powiat dostaje dotację na przebudowę drogi z Czarnego do Kijna. [118](https://bibliotekacyfrowa.eu/Content/82628/89623.pdf#page=6)
+
+**IX 2010** — Kijno wygrywa turniej wsi gminy Czarne w Wyczechach. [114](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
 
 **31 III 2011** — Spis powszechny: 148 mieszkańców. [102](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
