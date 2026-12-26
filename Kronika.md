@@ -52,7 +52,7 @@ W powiecie człuchowskim były jednak dwa majątki o nazwie Marienhof. Jeden t
 
 21 marca 1363 roku Johannes otrzymał przywilej dotyczący 80 włók w Valkenwalde, dzisiejszym Sokolu. Włóka to kilkanaście hektarów. Pół wieku później wielki mistrz krzyżacki Henryk von Plauen nadał Mokrzenicę mieszkańcom Czarnego. Dokument z 1413 roku prowadzi czytelnika od ujścia strugi do Gwdy w górę jej biegu. Dalej mija ciernisty krzew i doprowadza do miejsca, gdzie stykały się granice Sokola, Mokrzenicy i Sierpowa. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Jeszcze wcześniej, w XIII wieku, tutejsze lasy podlegały najpewniej kasztelanowi ze Szczytna. Zarządzał on okręgiem w imieniu pomorskiego księcia. Zakon odkupił ten okręg w 1312 roku. [132](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Więcej na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+Jeszcze wcześniej, w XIII wieku, tutejsze lasy podlegały najpewniej kasztelanowi ze Szczytna. Zarządzał on okręgiem w imieniu pomorskiego księcia. W 1312 roku zakon odkupił od hrabiego z Ponieca Człuchów z innymi dobrami i prawa do okręgu dawnego kasztelana. [132](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Więcej na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
 
 ![Valkenwalde, czyli Sokole](assets/p113.jpg)
 
