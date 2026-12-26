@@ -66,7 +66,7 @@ Nr 168, s. 175. W tekście występują Küddow, Mockernitz, Breitenfelde i Fal
 
 W rejestrze poborowym z 1570 roku przy Falckenwalde widnieje ponownie 80 łanów. Wśród nich 23 zapisano razem jako ziemię folwarczną i pustki. Nie znamy ich rozkładu na gruncie. Utożsamianie wszystkich tych pól z późniejszym majątkiem Marienhof wymagałoby planu dóbr. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
-Jeszcze około 1800 roku nikt tu nie mieszkał. Mapa zmierzona w latach 1796–1802 pokazuje między Sokolem, Sierpowem i Mokrzenicą puste pola i kępy drzew. Mokrzenica leżała wtedy na skraju wielkich mokradeł, które ciągnęły się aż pod Czarne. [133](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Mapę można nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#kijno).
+Jeszcze około 1800 roku najpewniej nikt tu nie mieszkał. Mapa zmierzona w latach 1796–1802 pokazuje między Sokolem, Sierpowem i Mokrzenicą puste pola i kępy drzew. Mokrzenica leżała wtedy na skraju wielkich mokradeł, które ciągnęły się aż pod Czarne. [133](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Mapę można nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#kijno).
 
 ![Cztery nazwy obok siebie](assets/pobor.jpg)
 
@@ -94,7 +94,7 @@ S. 131. Po powierzchni podano wszystkie budynki, budynki mieszkalne i liczbę l
 
 ### Sto dwadzieścia jeden wierszy dalej
 
-Kijno ma w tej książce własny wiersz. Stoi osiem stron dalej, pod numerem 193: Marienhof, kolonia należąca do gminy Falkenwalde. Policzono 11 budynków, w tym cztery mieszkalne, i 66 osób. Wszyscy byli ewangelikami i należeli do parafii w Czarnem. Dzieci miały chodzić do szkoły w Sokolu, a listy przychodziły przez Czarne. Powierzchni osobno nie podano, tabela odsyła do Falkenwalde. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+Kijno ma w tej książce własny wiersz. Stoi osiem stron dalej, pod numerem 193: Marienhof, kolonia należąca do gminy Falkenwalde. Policzono 11 budynków, w tym cztery mieszkalne, i 66 osób. Liczby pochodzą ze spisu z 3 grudnia 1864 roku. Wszyscy byli ewangelikami i należeli do parafii w Czarnem. Dzieci miały chodzić do szkoły w Sokolu, a listy przychodziły przez Czarne. Powierzchni osobno nie podano, tabela odsyła do Falkenwalde. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
 To dziś najstarszy znany nam spis mieszkańców Kijna. W grudniu 1871 roku spis podał tu 62 osoby, [137](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) a w 1885 roku 69. Domy za każdym razem były cztery. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -366,7 +366,7 @@ Druga droga prowadzi przez gminę [Cierznie](https://adamzorib.github.io/cierzni
 
 ### Od Sokola I do zakładu w Kijnie
 
-W 1968 roku magazyniera szukał PGR Sokole I. Obiecywał mieszkanie. Językoznawca Andrzej Chludziński łączy tę nazwę z powojennym Kijnem. Czy w 1968 roku chodziło o to samo miejsce, nie wiemy. W ogłoszeniu z 1973 roku o naborze do magazynu występują obok siebie nazwa Kijno, adres poczty w Czarnem i nazwa człuchowskiego przedsiębiorstwa rolniczo-przemysłowego. Kandydat miał mieć średnie wykształcenie i dwa lata stażu. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
+W 1968 roku magazyniera szukał PGR Sokole I. Obiecywał mieszkanie. Językoznawca Andrzej Chludziński łączy tę nazwę z powojennym Kijnem. W 1968 roku chodziło jednak najpewniej o inne gospodarstwo. W spisie telefonów na 1954 rok PGR Kijno i Sokole 1 to dwa osobne wpisy. [106](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) W 1969 roku gazeta też używała obu nazw. [110](https://bibliotekacyfrowa.eu/Content/69863/PDF/74774.pdf#page=6) [156](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4) W ogłoszeniu z 1973 roku o naborze do magazynu występują obok siebie nazwa Kijno, adres poczty w Czarnem i nazwa człuchowskiego przedsiębiorstwa rolniczo-przemysłowego. Kandydat miał mieć średnie wykształcenie i dwa lata stażu. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
 Z Kijna wychodziła droga lokalna numer 424. Według spisu z końca 1966 roku biegła przez Mokrzenicę i Lubnicki Młyn do miejscowości Skoki. W spisie z końca 1971 roku już jej nie ma. Jest za to dojazd od szosy do „PGR Kijnowo”, który utrzymywał PGR Sokole. To najpewniej Kijno, choć pod nieco inną nazwą. [98](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [99](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
@@ -634,7 +634,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **31 XII 1861** — Urząd ogłasza, że folwark na polach Sokola dostał nazwę Marienhof. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20)
 
-**1868** — Pierwszy znany spis Marienhof: cztery domy i 66 osób. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+**3 XII 1864** — Pierwszy znany spis Marienhof: cztery domy i 66 osób. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
 **VII 1869** — Zaręczyny Elise Gamp z Marienhof. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6OWTKAFIYEIY2Q2OOIY6G5FJJHEOJMHR?issuepage=7)
 
@@ -821,7 +821,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Wdowa Bartelsche** — Wpis w katastrze dla Falckenwalde
 
-**Traugott Gamp** — Właściciel Marienhof · 1894–1903
+**Traugott Gamp** — Właściciel Marienhof w 1903 roku
 
 **Splettstößer** — Właściciel Marienhof · 1908–1912
 
@@ -1405,6 +1405,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 155. [„Dziennik Człuchowski”, Bez zmian u sterów w gminach](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82664) · PL  
    10 XII 2010, nr 49, s. 7. Plany burmistrza na nową kadencję. — Tekst rozpoznany maszynowo · XII 2026
+
+156. [„Głos Słupski”, ogłoszenie Zakładu Energetycznego](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4) · PL  
+   6 X 1969, nr 265, s. 4. Przerwa w prądzie, na liście osobno „Sokole PGR I” i „Sokole Wieś”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
