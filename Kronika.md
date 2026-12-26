@@ -148,7 +148,7 @@ W lipcu 1897 roku majątek wystawiono na sprzedaż. Miał dobre budynki, około
 
 Czy ktoś coś wtedy kupił? Nie wiadomo. Gamp w każdym razie nie wyjechał. Trzy tygodnie po tym terminie znów szukał pracownika. W sierpniu 1899 roku chciał zatrudnić starszego inspektora do pilnowania ludzi, za 250 marek rocznie. W maju 1900 roku potrzebna była starsza dziewczyna albo niania do czworga małych dzieci. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_199_264684/page/n6/mode/1up) [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n10/mode/1up) [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201/page/n11/mode/1up)
 
-Latem 1899 roku majątek znalazł się na skraju ćwiczeń artylerii. 15 lipca 36. pułk artylerii polowej strzelał ostrą amunicją między Trabehn, Hammerstein, Falkenwalde a Marienhof, w stronę poligonu. Od szóstej do dziewiątej rano nie wolno było wchodzić na pola ani na drogi łączące te miejscowości. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
+Latem 1899 roku majątek znalazł się na skraju ćwiczeń artylerii. 15 lipca 36. pułk artylerii polowej miał strzelać ostrą amunicją między Trabehn, Hammerstein, Falkenwalde a Marienhof, w stronę poligonu. Zapowiedziała to gazeta cztery dni wcześniej. Od szóstej do dziewiątej rano nie wolno było wchodzić na pola ani na drogi łączące te miejscowości. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
 W maju 1900 roku w Marienhof stały też na sprzedaż dwie klacze. Sześcioletnia kasztanka miała być pięknym koniem pod siodło. Pięcioletnia siwa nadawała się i do jazdy, i do powozu. Kto je sprzedawał, w ogłoszeniu nie napisano. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_103_260200/page/n4/mode/1up)
 
@@ -650,9 +650,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1895** — Spis: 77 mieszkańców w sześciu domach. [128](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
-**4 VIII 1897** — Rozmowy z kupcami na podwórzu majątku. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
+**4 VIII 1897** — Termin rozmów z kupcami na podwórzu majątku, zapowiedziany w ogłoszeniu. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
 
-**15 VII 1899** — Artyleria strzela między Falkenwalde a Marienhof. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
+**15 VII 1899** — Zapowiedziane ostre strzelanie między Falkenwalde a Marienhof. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
 **V 1900** — Dwie klacze z Marienhof na sprzedaż. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_103_260200/page/n4/mode/1up)
 
