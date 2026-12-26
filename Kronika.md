@@ -524,6 +524,14 @@ Paragraf dwunasty statutu z 2007 roku wskazuje, że sporządzano dwa egzemplarz
 
 Historyczny statut Kijna, § 12. W protokole zapisywano m.in. datę i miejsce zebrania oraz podjęte decyzje. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
 
+### „Ludzie nie wierzą w obietnice”
+
+Jesienią 2002 roku Telewizja Czarne zaprosiła na debatę czterech kandydatów na burmistrza: Jana Zieniuka, Ireneusza Witkowskiego, Romana Grapiniaka i Tadeusza Ogrodnika. Gazeta wydrukowała fragmenty. Jedno z pytań brzmiało: jak ożywić wieś, skoro „w takich miejscowościach jak Krzemieniewo czy Kijno ludzie nie wierzą w obietnice składane przed wyborami”? [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+
+Zieniuk odpowiedział, że trzeba znaleźć ludzi, którzy pociągną za sobą innych, i miejsce do spotkań. Ogrodnik mówił, że wieś jest bardzo uboga i powinna sama myśleć o sobie. Szansę widział w agroturystyce. Witkowski zgadzał się z nim, ale uważał, że w każdej wsi potrzeba trzech albo czterech takich gospodarstw. Chciał też, żeby mieszkańcy wiedzieli więcej o sprawach gminy. Grapiniak proponował więcej uprawnień dla sołtysów. Mieszkańcy mieliby też „odhaczać się” u siebie na miejscu. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Tak nazywano comiesięczne zgłaszanie się bezrobotnych w urzędzie pracy. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933)
+
+Burmistrzem został Zieniuk, który rządził gminą już wcześniej. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
+
 ### Zanim powiat zaplanował zatokę
 
 Już w grudniu 2002 roku wśród planów drogowych dla gminy wymieniono Kijno, Bińcze i [Łożę](https://adamzorib.github.io/loza/). O tych trzech wsiach pisano w czasie przyszłym. Jeszcze w tym samym roku asfalt miał pokryć bruk w Krzemieniewie. Dla odcinka w Kijnie gazeta nie podała tak bliskiego terminu. [69](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18)
@@ -560,9 +568,13 @@ We wrześniu 2001 roku ścieki z Kijna spływały do zbiornika bez odpływu. Ca�
 
 W kwietniu 2008 roku burmistrz Jan Zieniuk mówił, że kanalizacja w Kijnie, Sierpowie i Sokolu jest w planach po 2011 roku. [121](https://bibliotekacyfrowa.eu/Content/82504/89854.pdf#page=3)
 
+Dwa lata później kanalizację budowano już w innych wsiach gminy. Zostały Sierpowo, Kijno i Sokole. Jeśli znajdą się pieniądze z zewnątrz, mówił Zieniuk, budowę można by zacząć w 2012 albo 2013 roku. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622) W grudniu 2010 roku, po wygranych wyborach, mówił, że gmina „być może” zacznie ją budować, jeśli zdobędzie pieniądze. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82664)
+
 Na 28 lutego 2022 roku wyznaczono końcowy odbiór kanalizacji w Kijnie, Sokolu i Sierpowie. Trzy miejscowości dostały razem 18,1 kilometra sieci i 88 podłączeń. Całość kosztowała 8 116 555,19 zł. Ile z tego przypadło na Kijno, raport nie podaje. [103](https://bip.czarne.pl/pobierz/9964)
 
 W grudniu 2008 roku pisano o wiatrakach. W okolicach Kijna, Sierpowa, Domisławia, Biernatki i Raciniewa miało ich stanąć nawet pięćdziesiąt. [122](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=4)
+
+Rok później gazeta napisała, że w ostatnich miesiącach temat ucichł. Wiatraki chciała stawiać spółka polsko-niemiecka. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) Śladu, że stanęły, nie znaleźliśmy.
 
 ### Świetlica do remontu
 
@@ -743,6 +755,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2001–2002** — Ferie w świetlicy i turniej wsi. [24](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [48](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8)
 
 **2 III 2001** — Mieszkaniec Kijna opowiada gazecie o wykopaliskach w spalonej wsi Lędyczek III. [111](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
+
+**X 2002** — Kandydaci na burmistrza odpowiadają na pytanie, jak ożywić wieś. Padają nazwy Krzemieniewa i Kijna. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
 **6 XII 2002** — Zapowiedź remontu drogi w Kijnie. [69](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18)
 
@@ -1373,6 +1387,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 149. [Deutsche Tageszeitung, 16 VII 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=12) · DE  
    S. 12, dwa woły pociągowe z Marienhof na sprzedaż. — Odczyt ze skanu · XII 2026
+
+150. [„Dziennik Człuchowski”, reportaż o bezrobociu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933) · PL  
+   6 X 2000, nr 40 (101), s. 6. Wzmianka o comiesięcznym „odhaczeniu się” w urzędzie pracy. — Tekst rozpoznany maszynowo · XII 2026
+
+151. [„Dziennik Człuchowski”, Żeby Czarne było białe](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) · PL  
+   25 X 2002, nr 43, s. 11. Debata kandydatów na burmistrza Czarnego. — Tekst rozpoznany maszynowo · XII 2026
+
+152. [„Dziennik Człuchowski”, podsumowanie połowy kadencji Jana Zieniuka](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589) · PL  
+   12 XII 2008, s. 3. Burmistrz Czarnego od prawie siedemnastu lat. — Tekst rozpoznany maszynowo · XII 2026
+
+153. [„Dziennik Człuchowski”, Wiatraki zakręcą się u nas](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
+   31 XII 2009, nr 53, s. 6. Gdzie firmy chcą stawiać elektrownie wiatrowe. — Tekst rozpoznany maszynowo · XII 2026
+
+154. [„Dziennik Człuchowski”, Przyłączą do sieci kanalizacyjnej 700 rodzin](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622) · PL  
+   16 IV 2010, nr 15, s. 14. Wsie gminy Czarne, które nie mają jeszcze kanalizacji. — Tekst rozpoznany maszynowo · XII 2026
+
+155. [„Dziennik Człuchowski”, Bez zmian u sterów w gminach](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82664) · PL  
+   10 XII 2010, nr 49, s. 7. Plany burmistrza na nową kadencję. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
