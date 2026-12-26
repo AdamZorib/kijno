@@ -134,9 +134,11 @@ W księdze gości dawnego powiatu Schlochau, czyli Człuchów, w 2006 roku poj
 
 Spisy liczą mieszkańców, ale nie mówią, do kogo należał majątek. Nazwisko właściciela przyniosły drobne ogłoszenia w grudziądzkiej gazecie „Der Gesellige”. W marcu 1894 roku Gamp z Marienhof koło Hammerstein szukał młodego człowieka, który chciał nauczyć się gospodarowania. Dawał bezpłatne utrzymanie i miejsce przy rodzinie, ale bez prania. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_055_246728/page/n10/mode/1up)
 
-Ktoś z tej rodziny był tu już około 1870 roku. Na liście udziałowców przyszłej kolei jest F. Gamp, właściciel dóbr Marienhof, z kwotą 600 talarów. Czy zapłacił, nie wiemy. Według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. Lista nie podaje powiatu, ale nazwisko pasuje do Kijna. Czy był krewnym Gampa z ogłoszeń, nie wiemy. [109](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
+Ktoś z tej rodziny był tu już około 1870 roku. Na liście udziałowców przyszłej kolei jest F. Gamp, właściciel dóbr Marienhof, z kwotą 600 talarów. Czy zapłacił, nie wiemy. Według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. Lista nie podaje powiatu, ale nazwisko pasuje do Kijna. Najpewniej należał do rodziny późniejszych właścicieli. W 1908 roku Gamp pisał, że majątek jest w niej od 46 lat. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12) [109](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
 
-Gamp jest w Marienhof także w listopadzie 1889 roku. Sąd w Czarnem wylosował go wtedy na ławnika. W 1890 roku miał sądzić cztery razy: 22 lutego, 10 maja, 20 września i 6 grudnia. Gazeta nazywa go zarządcą dóbr, nie właścicielem. [127](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) Może prowadził jeszcze gospodarstwo dla kogoś z rodziny, ale to tylko przypuszczenie.
+Gampów z Marienhof znamy też z rubryk rodzinnych berlińskich gazet. W lipcu 1869 roku ogłoszono zaręczyny Elise Gamp z Paulem Voigtem. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6OWTKAFIYEIY2Q2OOIY6G5FJJHEOJMHR?issuepage=7) W styczniu 1885 roku Bertha Gamp zaręczyła się z Erichem Neidelem z Hammersteinu. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIVQI5ECCTZW3V6LQU46F63TCSPQCLPB?issuepage=4) Neidel był potem powiatowym inspektorem szkolnym, a zapowiedź jego pogrzebu prowadziła do [Sokola](https://adamzorib.github.io/sokole/#neidel97). We wrześniu 1885 roku wśród zmarłych wydrukowano Ferdinanda Gampa, *Adl. Marienhof*. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M7RH4AZMC32PEQ3QVVGENUYE3VBK66OO?issuepage=8) Może to on zapisał się jako F. Gamp na udziały w kolei. Przy Elise i Ferdinandzie gazety nie podały powiatu.
+
+Gamp jest w Marienhof także w listopadzie 1889 roku. Sąd w Czarnem wylosował go wtedy na ławnika. W 1890 roku miał sądzić cztery razy: 22 lutego, 10 maja, 20 września i 6 grudnia. Gazeta nazywa go zarządcą dóbr, nie właścicielem. [127](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) Może prowadził jeszcze gospodarstwo dla kogoś z rodziny, ale to tylko przypuszczenie.
 
 W lipcu 1897 roku majątek wystawiono na sprzedaż. Miał dobre budynki, około 1600 mórg ziemi ornej i pastwisk oraz mniej więcej 100 mórg lasu. W przeliczeniu na dzisiejsze miary to przeszło 430 hektarów. Całość albo pojedyncze działki można było kupić bez licytacji, a część ceny spłacać przez kilka lat. Na rozmowy zaproszono chętnych w środę 4 sierpnia od dziewiątej rano, prosto na podwórze Marienhof. Sprzedażą zajmował się H. Reichmann z Landsberga nad Wartą, dzisiejszego Gorzowa Wielkopolskiego. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
 
@@ -156,13 +158,21 @@ W maju 1900 roku w Marienhof stały też na sprzedaż dwie klacze. Sześciolet
 
 W grudniu 1900 roku gazeta podała wyniki wyborów do sejmiku powiatu człuchowskiego. W grupie wielkich właścicieli ziemskich wybrano między innymi Gampa z Marienhof. Dopisku, o który Marienhof chodzi, w notatce nie ma. Na Kijno wskazuje nazwisko właściciela. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_294_260985/page/n4/mode/1up)
 
-Imię poznajemy z księgi adresowej z 1903 roku. Właścicielem był Traugott Gamp. Majątek miał 425 hektarów, w tym 384 hektary pól, 35 hektarów pastwisk i tylko 5 hektarów lasu. W stajniach i oborach naliczono 28 koni, 80 sztuk bydła, 500 owiec i 40 świń. Sześć lat wcześniej na sprzedaż wystawiono przeszło 430 hektarów, więc prawie cała ziemia nadal była w jednym ręku. Mniej było tylko lasu. Od kiedy ten Gamp tu gospodarował, nie wiadomo. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+Imię poznajemy z księgi adresowej z 1903 roku. Właścicielem był Traugott Gamp. Majątek miał 425 hektarów, w tym 384 hektary pól, 35 hektarów pastwisk i tylko 5 hektarów lasu. W stajniach i oborach naliczono 28 koni, 80 sztuk bydła, 500 owiec i 40 świń. Sześć lat wcześniej na sprzedaż wystawiono przeszło 430 hektarów, więc prawie cała ziemia nadal była w jednym ręku. Mniej było tylko lasu. Od kiedy gospodarował tu sam Traugott, nie wiadomo. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 Ilu ludzi tu mieszkało? 2 grudnia 1895 roku w Marienhof spisano 77 osób w sześciu domach. [128](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Dziesięć lat wcześniej było ich 69 w czterech domach. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) W sąsiedniej Mokrzenicy mieszkało wtedy 56 osób.
 
 ![Traugott Gamp i jego majątek](assets/adr03.webp)
 
 Księga adresowa z 1903 r., s. 144 i 145. Złożono nagłówki tabeli i wiersz Marienhof z obu stron. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+
+W maju 1908 roku Gamp dał do berlińskiej gazety rolniczej ogłoszenie. Sprzedawał Marienhof, bo chorował na astmę. Majątek był w rodzinie od 46 lat, czyli mniej więcej od 1862 roku. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12) Nazwę Marienhof folwark dostał w ostatnim dniu 1861 roku. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20) Gampowie gospodarowali tu więc prawie od czasu, kiedy dostał tę nazwę.
+
+![Marienhof na sprzedaż](assets/marienhof1908.webp)
+
+Ogłoszenie Gampa z 22 maja 1908 roku. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12)
+
+Gamp oddawał 1700 mórg ziemi, w tym 80 mórg łąk i 120 mórg młodego lasu. Do tego 24 konie, 80 sztuk bydła i 500 owiec. O domu napisał krótko: stary, osiem pokojów. Prąd był już i do maszyn, i do światła. Na początek trzeba było wpłacić 100 000 marek. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12)
 
 ### Piętnaście kilowatów dla Marienhof
 
@@ -172,9 +182,15 @@ Dnia, w którym włączono tu prąd, nie znamy. Plan nie mówi też, czy docier
 
 ### 450 000 marek pod choinkę
 
-Kolejnym znanym właścicielem był Splettstößer. Znamy go z jednej wiadomości, tej, w której się z majątkiem żegnał. 22 grudnia 1912 roku pisano z Czarnego, że sprzedał dobra Marienhof, położone około czterech kilometrów od miasta. Zapłacono 450 000 marek. Kupił je Kumm z Bydgoszczy, człowiek żyjący z kapitału. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
+Nowy właściciel znalazł się szybko. We wrześniu 1908 roku ta sama gazeta podała, że Splettstößer, dawny właściciel dóbr z Bärwalde, kupił Marienhof za 350 000 marek. Zgadza się wielkość, 1700 mórg. Nie zgadza się powiat, bo w druku stoi Demmin na Pomorzu. To najpewniej pomyłka. W styczniu 1910 roku Splettstößer szukał już pracowników do Marienhof koło Hammersteinu. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGKMXPFH4LE7UMPKVO2XBC5C7KW5X5GA?issuepage=10) [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BXFRC52DLXVRHAEFOGFBBANKV4WVX53A?issuepage=4)
 
-W gazecie stoi, że majątek miał 17 000 mórg. To byłoby ponad cztery tysiące hektarów. Zecer najpewniej dołożył jedno zero. W ogłoszeniu z 1897 roku ziemi było około 1700 mórg, a w 1903 roku 425 hektarów, czyli mniej więcej tyle samo. Nie ustaliliśmy, kiedy majątek trafił do Splettstößera i czy dostał go prosto od Gampa. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up) [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up) [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+Splettstößer uprawiał dużo buraków cukrowych, także na nasiona. W 1911 i 1912 roku szukał urzędników, którzy pomogą mu prowadzić majątek. Wolał takich, którzy mówią po polsku. Najpewniej w polu pracowali polscy robotnicy, choć ogłoszenia o nich nie wspominają. Pierwszy urzędnik miał na początek dostawać 800 marek. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGA2KS7ZMIYNTKSVTPGPI6WPO74CN54N?issuepage=4) [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2J2Z6SWAULVB4BMUGM4SPOYGDSEFOHA6?issuepage=4)
+
+Został tu około czterech lat. 22 grudnia 1912 roku pisano z Czarnego, że sprzedał dobra Marienhof, położone około czterech kilometrów od miasta. Zapłacono 450 000 marek. Kupił je Kumm z Bydgoszczy, człowiek żyjący z kapitału. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
+
+W gazecie stoi, że majątek miał 17 000 mórg. To byłoby ponad cztery tysiące hektarów. Zecer najpewniej dołożył jedno zero. W ogłoszeniu z 1897 roku ziemi było około 1700 mórg, a w 1903 roku 425 hektarów, czyli mniej więcej tyle samo. Jeśli wiadomość z 1908 roku dotyczy tego majątku, przez cztery lata cena wzrosła o 100 000 marek. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGKMXPFH4LE7UMPKVO2XBC5C7KW5X5GA?issuepage=10) [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up) [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up) [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+
+W sierpniu 1913 roku z Marienhof sprzedawano pięć suczek krótkowłosego wyżła niemieckiego. Miały po dziewięć tygodni i kosztowały od 20 do 25 marek. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FZL6ZODQTHUQL7YWMJGPGZLO2DWCNSMC?issuepage=7) W styczniu 1914 roku majątek miał do sprzedania około 500 cetnarów pszenicy na siew, po dziesięć i pół marki. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LTAVBO67ORL6WE3LWCXKKA7ITFKATQNX?issuepage=19)
 
 W spisie telefonów z października 1914 roku Kumm jest już właścicielem majątku. Do Marienhof dzwoniło się pod numer 121 w sieci Czarnego. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
 
@@ -183,6 +199,10 @@ W spisie telefonów z października 1914 roku Kumm jest już właścicielem ma
 Spis telefonów z października 1914 r., s. 87, wycinek. W środku Kumm, Marienhof. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
 
 Na niemieckich listach strat z lat 1914–1919 jest siedem wpisów „Marienhof, Schlochau”. Dotyczą co najmniej czterech osób. Lekko ranni byli Otto Beier i Emil Beier. Johann Breitzke, ranny 3 maja 1915 roku, w styczniu 1916 roku został podany jako poległy. Karl Breitzke miał w 1915 roku lekki wypadek, a w czerwcu 1918 roku na liście poległych jest człowiek o tym samym imieniu i nazwisku. Przy nazwisku podawano zwykle miejsce urodzenia. Indeks przypisał wszystkie wpisy do Marienhof pod Człuchowem, ale w druku tego nie rozstrzygnięto. Nazwisko Breitzke mają też trzy wpisy przypisane do sąsiedniego Falkenwalde. To poszlaka, nie dowód. Czy ktoś z tych ludzi urodził się w Kijnie, nie wiemy. [89](https://des.genealogy.net/eingabe-verlustlisten/search) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173)
+
+18 czerwca 1915 roku w szturmie zginął Kurt Kumm, strzelec 2. batalionu, trafiony w głowę. Miał 25 lat. Zawiadomienie podpisał O. Kumm z Marienhof, który nazwał go synem. Miejsca bitwy nie podano, w druku są tylko kropki. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTHH5JTC2WQHFYNIBKB3EXJ7QUM4NTVA?issuepage=4)
+
+W lipcu 1919 roku majątek sprzedawał dwa sześcioletnie woły pociągowe. Ważyły po około dwanaście i pół cetnara. Za oba chciano 5000 marek. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=12)
 
 ### Siedemdziesiąty czwarty Marienhof
 
@@ -604,6 +624,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1868** — Pierwszy znany spis Marienhof: cztery domy i 66 osób. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
+**VII 1869** — Zaręczyny Elise Gamp z Marienhof. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6OWTKAFIYEIY2Q2OOIY6G5FJJHEOJMHR?issuepage=7)
+
 **1874** — Pierwsza mapa z nazwą Marienhof. Jedno podwórze przy krótkiej drodze. [135](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 **1 XII 1885** — Cztery domy i 69 osób w Marienhof. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -628,15 +650,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 VII 1906** — Transformator w Marienhof na planie sieci elektrycznej. [90](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
+**V 1908** — Gamp wystawia Marienhof na sprzedaż, bo choruje na astmę. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12)
+
+**IX 1908** — Splettstößer kupuje Marienhof, najpewniej tutejszy, za 350 000 marek. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGKMXPFH4LE7UMPKVO2XBC5C7KW5X5GA?issuepage=10)
+
 **14 VII 1910** — Ktoś wpisuje w Chojnicach tę datę na egzemplarzu mapy z nazwą Marienhof. Sam rysunek jest o wiele starszy. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Hammerstein_1910_UW.jpg)
 
 **1910** — Urząd stanu cywilnego w Czarnem. [9](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**1911–1912** — Buraki cukrowe i urzędnicy, którzy mówią po polsku. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGA2KS7ZMIYNTKSVTPGPI6WPO74CN54N?issuepage=4) [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2J2Z6SWAULVB4BMUGM4SPOYGDSEFOHA6?issuepage=4)
 
 **XII 1912** — Splettstößer sprzedaje majątek Kummowi za 450 000 marek. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
 
 **1912–1913** — Dwa tomy leksykonu prowadzą do majątku. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033)
 
 **X 1914** — Kumm w Marienhof ma telefon numer 121. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
+
+**18 VI 1915** — Na wojnie ginie Kurt Kumm, syn właściciela. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTHH5JTC2WQHFYNIBKB3EXJ7QUM4NTVA?issuepage=4)
 
 **1925** — Trzy miejscowości pod numerem 25. [10](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
@@ -779,7 +809,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Traugott Gamp** — Właściciel Marienhof · 1894–1903
 
-**Splettstößer** — Właściciel Marienhof · do 1912
+**Splettstößer** — Właściciel Marienhof · 1908–1912
 
 **Kumm z Bydgoszczy** — Właściciel Marienhof · od 1912
 
@@ -1307,6 +1337,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 27 „Falkenwalde”, przypis: „Vorwerk Marienhof”, 4 domy, 62 osoby. — Odczyt ze skanu · XII 2026
+
+138. [Berlinische Nachrichten, 10 VII 1869](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6OWTKAFIYEIY2Q2OOIY6G5FJJHEOJMHR?issuepage=7) · DE  
+   S. 7, zaręczyny Elise Gamp i Paula Voigta, podpis „Marienhof”. — Odczyt ze skanu · XII 2026
+
+139. [National-Zeitung, 16 I 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIVQI5ECCTZW3V6LQU46F63TCSPQCLPB?issuepage=4) · DE  
+   S. 4, zaręczyny: „Frl. Bertha Gamp mit Hrn. Erich Neidel (Marienhof–Hammerstein)”. — Odczyt ze skanu · XII 2026
+
+140. [National-Zeitung, 8 IX 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M7RH4AZMC32PEQ3QVVGENUYE3VBK66OO?issuepage=8) · DE  
+   S. 8, zmarli: „Hr. Ferdinand Gamp (Adl. Marienhof)”. — Odczyt ze skanu · XII 2026
+
+141. [Deutsche Tageszeitung, 22 V 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12) · DE  
+   S. 12, ogłoszenie: „Wegen Asthmaleiden verkaufe mein Gut Marienhof”, 46 lat w rodzinie, 1700 mórg. Podpis: Gamp. — Odczyt ze skanu · XII 2026
+
+142. [Deutsche Tageszeitung, 24 IX 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGKMXPFH4LE7UMPKVO2XBC5C7KW5X5GA?issuepage=10) · DE  
+   S. 10: Splettstößer z Bärwalde kupuje Marienhof, 1700 mórg, za 350 000 marek. W druku „im Demminer Kreise”. — Odczyt ze skanu · XII 2026
+
+143. [Deutsche Tageszeitung, 19 I 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BXFRC52DLXVRHAEFOGFBBANKV4WVX53A?issuepage=4) · DE  
+   S. 4, Splettstößer z Marienhof koło Hammersteinu szuka urzędnika i praktykanta. — Odczyt ze skanu · XII 2026
+
+144. [Deutsche Tageszeitung, 3 II 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGA2KS7ZMIYNTKSVTPGPI6WPO74CN54N?issuepage=4) · DE  
+   S. 4, Splettstößer z Marienhof koło Hammersteinu szuka drugiego urzędnika. 1700 mórg, buraki cukrowe. — Odczyt ze skanu · XII 2026
+
+145. [Deutsche Tageszeitung, 16 IV 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2J2Z6SWAULVB4BMUGM4SPOYGDSEFOHA6?issuepage=4) · DE  
+   S. 4, Splettstößer szuka pierwszego urzędnika, który zna uprawę buraków i nasion. — Odczyt ze skanu · XII 2026
+
+146. [Deutsche Tageszeitung, 29 VIII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FZL6ZODQTHUQL7YWMJGPGZLO2DWCNSMC?issuepage=7) · DE  
+   S. 7, szczenięta rasy Deutsch-Kurzhaar z Marienhof po 20–25 marek. — Odczyt ze skanu · XII 2026
+
+147. [Deutsche Tageszeitung, 28 I 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LTAVBO67ORL6WE3LWCXKKA7ITFKATQNX?issuepage=19) · DE  
+   S. 19, około 500 cetnarów pszenicy na siew z Marienhof po 10,50 marki. — Odczyt ze skanu · XII 2026
+
+148. [Deutsche Tageszeitung, 7 VII 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTHH5JTC2WQHFYNIBKB3EXJ7QUM4NTVA?issuepage=4) · DE  
+   S. 4, zawiadomienie o śmierci Kurta Kumma, podpis O. Kumm, Marienhof koło Hammersteinu. — Odczyt ze skanu · XII 2026
+
+149. [Deutsche Tageszeitung, 16 VII 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=12) · DE  
+   S. 12, dwa woły pociągowe z Marienhof na sprzedaż. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
