@@ -134,7 +134,7 @@ W księdze gości dawnego powiatu Schlochau, czyli Człuchów, w 2006 roku poj
 
 Spisy liczą mieszkańców, ale nie mówią, do kogo należał majątek. Nazwisko właściciela przyniosły drobne ogłoszenia w grudziądzkiej gazecie „Der Gesellige”. W marcu 1894 roku Gamp z Marienhof koło Hammerstein szukał młodego człowieka, który chciał nauczyć się gospodarowania. Dawał bezpłatne utrzymanie i miejsce przy rodzinie, ale bez prania. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_055_246728/page/n10/mode/1up)
 
-Ktoś z tej rodziny był tu już około 1870 roku. Na liście udziałowców przyszłej kolei jest F. Gamp, właściciel dóbr Marienhof, z kwotą 600 talarów. Czy zapłacił, nie wiemy. Wielu podpisanych po cichu zwolniono z wpłaty. Lista nie podaje powiatu, ale nazwisko pasuje do Kijna. Czy był krewnym Gampa z ogłoszeń, nie wiemy. [109](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
+Ktoś z tej rodziny był tu już około 1870 roku. Na liście udziałowców przyszłej kolei jest F. Gamp, właściciel dóbr Marienhof, z kwotą 600 talarów. Czy zapłacił, nie wiemy. Według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. Lista nie podaje powiatu, ale nazwisko pasuje do Kijna. Czy był krewnym Gampa z ogłoszeń, nie wiemy. [109](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
 
 Gamp jest w Marienhof także w listopadzie 1889 roku. Sąd w Czarnem wylosował go wtedy na ławnika. W 1890 roku miał sądzić cztery razy: 22 lutego, 10 maja, 20 września i 6 grudnia. Gazeta nazywa go zarządcą dóbr, nie właścicielem. [127](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) Może prowadził jeszcze gospodarstwo dla kogoś z rodziny, ale to tylko przypuszczenie.
 
@@ -1222,7 +1222,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Ogłoszenie z 31 grudnia 1861 r.: folwark zbudowany na polach Falkenwalde w powiecie człuchowskim dostaje nazwę Marienhof. — Odczyt ze skanu · XII 2026
 
 109. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60) · DE  
-   S. 37–57. Poz. 374: „F. Gamp, Gutsbesitzer, Marienhof”, 600 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+   S. 37–57. Poz. 374: „F. Gamp, Gutsbesitzer, Marienhof”, 600 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 110. [„Głos Słupski”, ogłoszenie PGR Kijno](https://bibliotekacyfrowa.eu/Content/69863/PDF/74774.pdf#page=6) · PL  
    20 V 1969, nr 126, s. 6. Praca w zmechanizowanej oborze. — Odczyt ze skanu · XII 2026
