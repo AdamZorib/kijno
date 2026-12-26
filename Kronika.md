@@ -4,7 +4,7 @@ Kronika osady w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzi
 
 ## 1363–1773 · Zanim na mapie pojawił się Marienhof
 
-Kijno jest młodsze od sąsiadów. Najstarsza znana nam wiadomość o nim pochodzi z 31 grudnia 1861 roku. Urząd w Kwidzynie ogłosił wtedy, że folwark na polach Falkenwalde, czyli Sokola, dostał nazwę Marienhof. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20) Sokole, Mokrzenica i [Sierpowo](https://adamzorib.github.io/sierpowo/) występują razem już w opisie granic z 1413 roku, starszym o prawie cztery i pół stulecia. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Kijno jest młodsze od sąsiadów. Najstarsza znana nam wiadomość o nim pochodzi z 31 grudnia 1861 roku. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20) Sokole, Mokrzenica i [Sierpowo](https://adamzorib.github.io/sierpowo/) występują razem już w opisie granic z 1413 roku, starszym o prawie cztery i pół stulecia. [2](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 > **W tej kronice**Dwie studnie. Skąd się wzięło Sokole II?Rodziny, których szukał PGR Kijno w 1970 rokuSkąd różnica stu hektarów?Wybory w świetlicy i dwa egzemplarze protokołu
 
@@ -46,7 +46,7 @@ Takie popielnice z zaznaczoną twarzą należą do kultury pomorskiej z wczesn
 
 Petersen zestawił też miejsca, w których odkryto groby. W powiecie człuchowskim ma na liście Marienhof, a także Breitenfelde, dzisiejsze Sierpowo. Urna i szczypczyki leżały więc najpewniej w grobie. Ile było tam grobów i na którym polu, lista nie podaje. [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up)
 
-W powiecie człuchowskim były jednak dwa majątki o nazwie Marienhof. Jeden to dzisiejsze Kijno, drugi to Kujanki pod Człuchowem. Spis telefonów z 1914 roku odróżnia je dopiskami: koło Hammerstein i koło Schlochau. Przy urnie i szczypczykach jest tylko nazwa powiatu. Nie wiemy więc, czy pochodzą z Kijna, czy z Kujanek. Mogłoby to rozstrzygnąć sprawozdanie muzeum. Nie wiemy też, czy zabytki przetrwały wojnę. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up) [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173)
+W powiecie człuchowskim były jednak dwa majątki o nazwie Marienhof. Jeden to dzisiejsze Kijno, drugi to Kujanki koło Krępska. Spis telefonów z 1914 roku odróżnia je dopiskami: koło Hammerstein i koło Schlochau. Przy urnie i szczypczykach jest tylko nazwa powiatu. Nie wiemy więc, czy pochodzą z Kijna, czy z Kujanek. Mogłoby to rozstrzygnąć sprawozdanie muzeum. Nie wiemy też, czy zabytki przetrwały wojnę. [83](https://archive.org/details/reallexikondervo0041maxe/page/n447/mode/1up) [84](https://archive.org/details/kpbc.umk.pl.Magazyn_351_07_257944/page/n157/mode/1up) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173)
 
 ### Krzew na granicy pól
 
@@ -76,9 +76,17 @@ Rejestr poboru, s. 230. Pod Falckenwalde widać też dawne nazwy Nadziejewa, Dom
 
 Gminna historia Sokola wspomina naukę w krytej strzechą chacie już w 1750 roku. Pokolenie później w pruskim katastrze dla Falckenwalde zapisano m.in. Christ. Adama i wdowę określoną jako Bartelsche, a dalej Johana Ketzella, Martina Koniga i Ludwiga Krausego. W indeksie zapisów z lat 1772–1773 trzeba wybrać okręg Hammerstein. Przypisanie tym osobom adresu w Kijnie byłoby przedwczesne. [1](https://czarne.pl/solectwo-sokole.html) [5](https://www.odessa3.org/collections/land/wprussia/) [28](https://www.odessa3.org/collections/land/wprussia/link/kk-a.txt) [29](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [30](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [31](https://www.odessa3.org/collections/land/wprussia/link/kk-k2.txt)
 
-## 1868–1913 · Mała osada pod dużą tabelą
+## 1861–1913 · Mała osada pod dużą tabelą
 
 W jednym zdaniu niemieckiego spisu mieszczą się dwie osady. Przy Marienhof stoją liczby 4 i 69, przy Mockernitz 6 i 59. Jak ustalić, co policzyli urzędnicy? [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+### Spis, w którym brakuje Marienhof
+
+31 grudnia 1861 roku urząd w Kwidzynie ogłosił, że folwark zbudowany na polach Falkenwalde, czyli Sokola, dostał nazwę Marienhof. To najstarsza znana nam wiadomość o dzisiejszym Kijnie. Kiedy folwark zbudowano, ogłoszenie nie mówi. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20)
+
+W 1858 roku wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Falkenwalde należało do dóbr Hammerstein. Mokernitz w spisie miejscowości jest „zu Hammerstein”, a w opisie miasta zaliczono go do dawnych folwarków miejskich. Pod literą M nie ma Marienhof. Być może folwarku jeszcze nie zbudowano albo nie miał nazwy. Redaktor mógł też doliczyć go do sąsiadów. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Jeszcze starszy słownik Mützella, z 1822 roku, zna trzynaście miejscowości o nazwie Marienhof, ale żadnej w powiecie Schlochau. Taki brak też niczego nie dowodzi. [91](https://archive.org/details/10000947bsb/page/n167/mode/1up)
+
+Nazwy Marienhof koło Sokola nie zna też leksykon Niemiec Eugena Huhna. W tomie z 1846 roku wymieniono ponad dwadzieścia miejscowości o nazwie Marienhof, ale żadnej w powiecie człuchowskim. [94](https://archive.org/details/11416182bsb/page/n314/mode/1up)
 
 ### Najpierw szukaj Sokola
 
@@ -92,7 +100,7 @@ S. 130. Przy Falkenwalde widnieje określenie Dorf. Urzędy i parafie pomagają
 
 S. 131. Po powierzchni podano wszystkie budynki, budynki mieszkalne i liczbę ludności. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
-### Sto dwadzieścia jeden wierszy dalej
+### Marienhof w spisie z 1864 roku
 
 Kijno ma w tej książce własny wiersz. Stoi osiem stron dalej, pod numerem 193: Marienhof, kolonia należąca do gminy Falkenwalde. Policzono 11 budynków, w tym cztery mieszkalne, i 66 osób. Liczby pochodzą ze spisu z 3 grudnia 1864 roku. Wszyscy byli ewangelikami i należeli do parafii w Czarnem. Dzieci miały chodzić do szkoły w Sokolu, a listy przychodziły przez Czarne. Powierzchni osobno nie podano, tabela odsyła do Falkenwalde. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
@@ -102,21 +110,13 @@ To dziś najstarszy znany nam spis mieszkańców Kijna. W grudniu 1871 roku spis
 
 S. 138 i 139, nagłówki tabeli i jeden wiersz złożone razem. Liczby od lewej w drugiej części: budynki, domy mieszkalne, mieszkańcy, ewangelicy. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
-### Spis, w którym brakuje Marienhof
-
-31 grudnia 1861 roku urząd w Kwidzynie ogłosił, że folwark zbudowany na polach Falkenwalde, czyli Sokola, dostał nazwę Marienhof. To najstarsza znana nam wiadomość o dzisiejszym Kijnie. Kiedy folwark zbudowano, ogłoszenie nie mówi. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20)
-
-Dziesięć lat przed Jacobsonem wydano księgę adresową Prus Zachodnich. Wymienia w powiecie Falkenwalde z 322 mieszkańcami i folwark Mokernitz z 43. Falkenwalde należało do dóbr Hammerstein. Mokernitz w spisie miejscowości jest „zu Hammerstein”, a w opisie miasta zaliczono go do dawnych folwarków miejskich. Pod literą M nie ma Marienhof. Być może folwarku jeszcze nie zbudowano albo nie miał nazwy, bo dostał ją dopiero pod koniec 1861 roku. Redaktor mógł też doliczyć go do sąsiadów. [80](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) Jeszcze starszy słownik Mützella, z 1822 roku, zna trzynaście miejscowości o nazwie Marienhof, ale żadnej w powiecie Schlochau. Taki brak też niczego nie dowodzi. [91](https://archive.org/details/10000947bsb/page/n167/mode/1up)
-
-Nie ma jej też w leksykonie Niemiec Eugena Huhna. W tomie z 1846 roku wymieniono ponad dwadzieścia miejscowości o nazwie Marienhof, ale żadnej w powiecie człuchowskim. [94](https://archive.org/details/11416182bsb/page/n314/mode/1up)
-
 Pierwszą mapą z nazwą Marienhof jest arkusz sztabowy, do którego teren mierzono w 1874 roku. Osada to na nim jedno zwarte podwórze przy krótkiej drodze od szosy. [135](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz to miejsce na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#kijno).
 
 Więcej szczegółów ma arkusz w skali czterokrotnie większej, który pokazuje stan między 1878 rokiem a połową lat osiemdziesiątych. Drogę do podwórza obsadzono drzewami po obu stronach. Do dworskich zabudowań przylega od północy ogród, a za nim stoją w rzędzie trzy małe domy. Z dworem dałoby to cztery domy, czyli tyle, ile podają książka z 1868 roku oraz spisy z 1871 i 1885 roku. To nasze wyliczenie, mapa nie mówi, kto gdzie mieszkał. [136](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Sect._Hammerstein_BWNG_UL.jpg)
 
-### 1 grudnia 1885 roku
+### Kijno w spisie z 1885 roku
 
-W spisie z tego dnia gmina wiejska Falkenwalde ma numer 25. Jej 1934 hektary zamieszkiwało 364 ludzi, po równo kobiet i mężczyzn. Urzędnicy naliczyli 42 domy i 66 gospodarstw domowych. Numer 25 powtórzyli u dołu prawej strony. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+W spisie z 1 grudnia 1885 roku gmina wiejska Falkenwalde ma numer 25. Jej 1934 hektary zamieszkiwało 364 ludzi, po równo kobiet i mężczyzn. Urzędnicy naliczyli 42 domy i 66 gospodarstw domowych. Numer 25 powtórzyli u dołu prawej strony. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 ![Okręg Krummensee](assets/s167.jpg)
 
@@ -134,11 +134,13 @@ W księdze gości dawnego powiatu Schlochau, czyli Człuchów, w 2006 roku poj
 
 Spisy liczą mieszkańców, ale nie mówią, do kogo należał majątek. Nazwisko właściciela przyniosły drobne ogłoszenia w grudziądzkiej gazecie „Der Gesellige”. W marcu 1894 roku Gamp z Marienhof koło Hammerstein szukał młodego człowieka, który chciał nauczyć się gospodarowania. Dawał bezpłatne utrzymanie i miejsce przy rodzinie, ale bez prania. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_055_246728/page/n10/mode/1up)
 
-Ktoś z tej rodziny był tu już około 1870 roku. Na liście udziałowców przyszłej kolei jest F. Gamp, właściciel dóbr Marienhof, z kwotą 600 talarów. Czy zapłacił, nie wiemy. Według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. Lista nie podaje powiatu, ale nazwisko pasuje do Kijna. Najpewniej należał do rodziny późniejszych właścicieli. W 1908 roku Gamp pisał, że majątek jest w niej od 46 lat. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12) [109](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
+Ktoś z tej rodziny był tu już około 1870 roku. Na liście udziałowców przyszłej kolei jest F. Gamp, właściciel dóbr Marienhof, z kwotą 600 talarów. Czy zapłacił, nie wiemy. Według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. Lista nie podaje powiatu, ale nazwisko pasuje do Kijna. Najpewniej należał do rodziny późniejszych właścicieli. [109](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
 
 Gampów z Marienhof znamy też z rubryk rodzinnych berlińskich gazet. W lipcu 1869 roku ogłoszono zaręczyny Elise Gamp z Paulem Voigtem. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6OWTKAFIYEIY2Q2OOIY6G5FJJHEOJMHR?issuepage=7) W styczniu 1885 roku Bertha Gamp zaręczyła się z Erichem Neidelem z Hammersteinu. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIVQI5ECCTZW3V6LQU46F63TCSPQCLPB?issuepage=4) Neidel był potem powiatowym inspektorem szkolnym, a zapowiedź jego pogrzebu prowadziła do [Sokola](https://adamzorib.github.io/sokole/#neidel97). We wrześniu 1885 roku wśród zmarłych wydrukowano Ferdinanda Gampa, *Adl. Marienhof*. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M7RH4AZMC32PEQ3QVVGENUYE3VBK66OO?issuepage=8) Może to on zapisał się jako F. Gamp na udziały w kolei. Przy Elise i Ferdinandzie gazety nie podały powiatu.
 
 Gamp jest w Marienhof także w listopadzie 1889 roku. Sąd w Czarnem wylosował go wtedy na ławnika. W 1890 roku miał sądzić cztery razy: 22 lutego, 10 maja, 20 września i 6 grudnia. Gazeta nazywa go zarządcą dóbr, nie właścicielem. [127](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) Może prowadził jeszcze gospodarstwo dla kogoś z rodziny, ale to tylko przypuszczenie.
+
+Ilu ludzi tu mieszkało? 2 grudnia 1895 roku w Marienhof spisano 77 osób w sześciu domach. [128](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Dziesięć lat wcześniej było ich 69 w czterech domach. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) W 1895 roku w sąsiedniej Mokrzenicy mieszkało 56 osób.
 
 W lipcu 1897 roku majątek wystawiono na sprzedaż. Miał dobre budynki, około 1600 mórg ziemi ornej i pastwisk oraz mniej więcej 100 mórg lasu. W przeliczeniu na dzisiejsze miary to przeszło 430 hektarów. Całość albo pojedyncze działki można było kupić bez licytacji, a część ceny spłacać przez kilka lat. Na rozmowy zaproszono chętnych w środę 4 sierpnia od dziewiątej rano, prosto na podwórze Marienhof. Sprzedażą zajmował się H. Reichmann z Landsberga nad Wartą, dzisiejszego Gorzowa Wielkopolskiego. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
 
@@ -160,49 +162,15 @@ W grudniu 1900 roku gazeta podała wyniki wyborów do sejmiku powiatu człuchow
 
 Imię poznajemy z księgi adresowej z 1903 roku. Właścicielem był Traugott Gamp. Majątek miał 425 hektarów, w tym 384 hektary pól, 35 hektarów pastwisk i tylko 5 hektarów lasu. W stajniach i oborach naliczono 28 koni, 80 sztuk bydła, 500 owiec i 40 świń. Sześć lat wcześniej na sprzedaż wystawiono przeszło 430 hektarów, więc prawie cała ziemia nadal była w jednym ręku. Mniej było tylko lasu. Od kiedy gospodarował tu sam Traugott, nie wiadomo. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
-Ilu ludzi tu mieszkało? 2 grudnia 1895 roku w Marienhof spisano 77 osób w sześciu domach. [128](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Dziesięć lat wcześniej było ich 69 w czterech domach. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) W sąsiedniej Mokrzenicy mieszkało wtedy 56 osób.
-
 ![Traugott Gamp i jego majątek](assets/adr03.webp)
 
 Księga adresowa z 1903 r., s. 144 i 145. Złożono nagłówki tabeli i wiersz Marienhof z obu stron. [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
-
-W maju 1908 roku Gamp dał do berlińskiej gazety rolniczej ogłoszenie. Sprzedawał Marienhof, bo chorował na astmę. Majątek był w rodzinie od 46 lat, czyli mniej więcej od 1862 roku. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12) Nazwę Marienhof folwark dostał w ostatnim dniu 1861 roku. [108](https://www.digitale-sammlungen.de/de/view/bsb10014934?page=20) Gampowie gospodarowali tu więc prawie od czasu, kiedy dostał tę nazwę.
-
-![Marienhof na sprzedaż](assets/marienhof1908.webp)
-
-Ogłoszenie Gampa z 22 maja 1908 roku. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12)
-
-Gamp oddawał 1700 mórg ziemi, w tym 80 mórg łąk i 120 mórg młodego lasu. Do tego 24 konie, 80 sztuk bydła i 500 owiec. O domu napisał krótko: stary, osiem pokojów. Prąd był już i do maszyn, i do światła. Na początek trzeba było wpłacić 100 000 marek. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12)
 
 ### Piętnaście kilowatów dla Marienhof
 
 Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do spółdzielni założonej w maju 1902 roku. Na planie sieci, według stanu z 1 lipca 1906 roku, linia idzie z elektrowni na północ, mija Mokrzenicę i dochodzi do Marienhof. Stoi tam znak transformatora o mocy 15 kW. To na pewno Kijno, a nie Kujanki, bo obok leżą Sokole i Sierpowo. [90](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
-Dnia, w którym włączono tu prąd, nie znamy. Plan nie mówi też, czy docierał do dworu i mieszkań, czy napędzał tylko maszyny. [90](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
-
-### 450 000 marek pod choinkę
-
-Nowy właściciel znalazł się szybko. We wrześniu 1908 roku ta sama gazeta podała, że Splettstößer, dawny właściciel dóbr z Bärwalde, kupił Marienhof za 350 000 marek. Zgadza się wielkość, 1700 mórg. Nie zgadza się powiat, bo w druku stoi Demmin na Pomorzu. To najpewniej pomyłka. W styczniu 1910 roku Splettstößer szukał już pracowników do Marienhof koło Hammersteinu. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGKMXPFH4LE7UMPKVO2XBC5C7KW5X5GA?issuepage=10) [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BXFRC52DLXVRHAEFOGFBBANKV4WVX53A?issuepage=4)
-
-Splettstößer uprawiał dużo buraków cukrowych, także na nasiona. W 1911 i 1912 roku szukał urzędników, którzy pomogą mu prowadzić majątek. Wolał takich, którzy mówią po polsku. Najpewniej w polu pracowali polscy robotnicy, choć ogłoszenia o nich nie wspominają. Pierwszy urzędnik miał na początek dostawać 800 marek. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGA2KS7ZMIYNTKSVTPGPI6WPO74CN54N?issuepage=4) [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2J2Z6SWAULVB4BMUGM4SPOYGDSEFOHA6?issuepage=4)
-
-Został tu około czterech lat. 22 grudnia 1912 roku pisano z Czarnego, że sprzedał dobra Marienhof, położone około czterech kilometrów od miasta. Zapłacono 450 000 marek. Kupił je Kumm z Bydgoszczy, człowiek żyjący z kapitału. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
-
-W gazecie stoi, że majątek miał 17 000 mórg. To byłoby ponad cztery tysiące hektarów. Zecer najpewniej dołożył jedno zero. W ogłoszeniu z 1897 roku ziemi było około 1700 mórg, a w 1903 roku 425 hektarów, czyli mniej więcej tyle samo. Jeśli wiadomość z 1908 roku dotyczy tego majątku, przez cztery lata cena wzrosła o 100 000 marek. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGKMXPFH4LE7UMPKVO2XBC5C7KW5X5GA?issuepage=10) [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up) [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up) [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
-
-W sierpniu 1913 roku z Marienhof sprzedawano pięć suczek krótkowłosego wyżła niemieckiego. Miały po dziewięć tygodni i kosztowały od 20 do 25 marek. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FZL6ZODQTHUQL7YWMJGPGZLO2DWCNSMC?issuepage=7) W styczniu 1914 roku majątek miał do sprzedania około 500 cetnarów pszenicy na siew, po dziesięć i pół marki. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LTAVBO67ORL6WE3LWCXKKA7ITFKATQNX?issuepage=19)
-
-W spisie telefonów z października 1914 roku Kumm jest już właścicielem majątku. Do Marienhof dzwoniło się pod numer 121 w sieci Czarnego. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
-
-![Numer 121, Kumm](assets/tel14.webp)
-
-Spis telefonów z października 1914 r., s. 87, wycinek. W środku Kumm, Marienhof. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
-
-Na niemieckich listach strat z lat 1914–1919 jest siedem wpisów „Marienhof, Schlochau”. Dotyczą co najmniej czterech osób. Lekko ranni byli Otto Beier i Emil Beier. Johann Breitzke, ranny 3 maja 1915 roku, w styczniu 1916 roku został podany jako poległy. Karl Breitzke miał w 1915 roku lekki wypadek, a w czerwcu 1918 roku na liście poległych jest człowiek o tym samym imieniu i nazwisku. Przy nazwisku podawano zwykle miejsce urodzenia. Indeks przypisał wszystkie wpisy do Marienhof pod Człuchowem, ale w druku tego nie rozstrzygnięto. Nazwisko Breitzke mają też trzy wpisy przypisane do sąsiedniego Falkenwalde. To poszlaka, nie dowód. Czy ktoś z tych ludzi urodził się w Kijnie, nie wiemy. [89](https://des.genealogy.net/eingabe-verlustlisten/search) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173)
-
-18 czerwca 1915 roku w szturmie zginął Kurt Kumm, strzelec 2. batalionu, trafiony w głowę. Miał 25 lat. Zawiadomienie podpisał O. Kumm z Marienhof, który nazwał go synem. Miejsca bitwy nie podano, w druku są tylko kropki. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTHH5JTC2WQHFYNIBKB3EXJ7QUM4NTVA?issuepage=4)
-
-W lipcu 1919 roku majątek sprzedawał dwa sześcioletnie woły pociągowe. Ważyły po około dwanaście i pół cetnara. Za oba chciano 5000 marek. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=12)
+Dnia, w którym włączono tu prąd, nie znamy. [90](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) W maju 1908 roku, jak pisał właściciel w ogłoszeniu o sprzedaży, był już i do maszyn, i do światła. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12)
 
 ### Siedemdziesiąty czwarty Marienhof
 
@@ -228,7 +196,7 @@ S. 52. Przy gminie nr 25 czytamy nazwy języków w nagłówku i wartości w w
 
 S. 53. Druga połowa tabeli podaje parafie i urząd stanu cywilnego. [9](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-## 1910–1945 · Od głównej drogi do podwórza
+## 1908–1945 · Od głównej drogi do podwórza
 
 Na dawnych mapach droga z Sierpowa na północ omijała środek majątku. Do zabudowań Marienhof odbijała od niej krótka boczna droga. Na trzech kolejnych arkuszach szukamy miejsca, w którym dochodziła do podwórza. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Hammerstein_1910_UW.jpg) [14](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1941_uniberk_C056992030.jpg)
 
@@ -249,6 +217,38 @@ W prawym dolnym rogu Breitenfelde, czyli Sierpowo. Wróć do tego miejsca na ma
 ![Ta sama droga w kolejnym wydaniu](assets/woj.webp)
 
 Położenie majątku względem Sierpowa pozwala rozpoznać osadę także na wojennym wydaniu. Rok na arkuszu nie datuje budowy domów. [39](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1941_uniberk_C056992030.jpg)
+
+### Splettstößer, Kumm i 450 000 marek
+
+W maju 1908 roku Gamp dał do berlińskiej gazety rolniczej ogłoszenie. Sprzedawał Marienhof, bo chorował na astmę. Majątek był w rodzinie od 46 lat, czyli mniej więcej od 1862 roku. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12) Gampowie gospodarowali tu więc prawie od czasu, kiedy folwark dostał nazwę.
+
+![Marienhof na sprzedaż](assets/marienhof1908.webp)
+
+Ogłoszenie Gampa z 22 maja 1908 roku. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12)
+
+Gamp oddawał 1700 mórg ziemi, w tym 80 mórg łąk i 120 mórg młodego lasu. Do tego 24 konie, 80 sztuk bydła i 500 owiec. O domu napisał krótko: stary, osiem pokojów. Prąd był już i do maszyn, i do światła. Na początek trzeba było wpłacić 100 000 marek. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12)
+
+Nowy właściciel znalazł się szybko. We wrześniu 1908 roku ta sama gazeta podała, że Splettstößer, dawny właściciel dóbr z Bärwalde, kupił Marienhof za 350 000 marek. Zgadza się wielkość, 1700 mórg. Nie zgadza się powiat, bo w druku stoi Demmin na Pomorzu. To najpewniej pomyłka. W styczniu 1910 roku Splettstößer szukał już pracowników do Marienhof koło Hammersteinu. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGKMXPFH4LE7UMPKVO2XBC5C7KW5X5GA?issuepage=10) [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BXFRC52DLXVRHAEFOGFBBANKV4WVX53A?issuepage=4)
+
+Splettstößer uprawiał dużo buraków cukrowych, także na nasiona. W 1911 i 1912 roku szukał urzędników, którzy pomogą mu prowadzić majątek. Wolał takich, którzy mówią po polsku. Najpewniej w polu pracowali polscy robotnicy, choć ogłoszenia o nich nie wspominają. Pierwszy urzędnik miał na początek dostawać 800 marek. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGA2KS7ZMIYNTKSVTPGPI6WPO74CN54N?issuepage=4) [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2J2Z6SWAULVB4BMUGM4SPOYGDSEFOHA6?issuepage=4)
+
+Został tu około czterech lat. 22 grudnia 1912 roku pisano z Czarnego, że sprzedał dobra Marienhof, położone około czterech kilometrów od miasta. Zapłacono 450 000 marek. Kupił je Kumm z Bydgoszczy, człowiek żyjący z kapitału. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
+
+W gazecie stoi, że majątek miał 17 000 mórg. To byłoby ponad cztery tysiące hektarów. Zecer najpewniej dołożył jedno zero. W ogłoszeniu z 1897 roku ziemi było około 1700 mórg, a w 1903 roku 425 hektarów, czyli mniej więcej tyle samo. Jeśli wiadomość z 1908 roku dotyczy tego majątku, przez cztery lata cena wzrosła o 100 000 marek. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGKMXPFH4LE7UMPKVO2XBC5C7KW5X5GA?issuepage=10) [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up) [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up) [82](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+
+W sierpniu 1913 roku z Marienhof sprzedawano pięć suczek krótkowłosego wyżła niemieckiego. Miały po dziewięć tygodni i kosztowały od 20 do 25 marek. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FZL6ZODQTHUQL7YWMJGPGZLO2DWCNSMC?issuepage=7) W styczniu 1914 roku majątek miał do sprzedania około 500 cetnarów pszenicy na siew, po dziesięć i pół marki. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LTAVBO67ORL6WE3LWCXKKA7ITFKATQNX?issuepage=19)
+
+W spisie telefonów z października 1914 roku Kumm jest już właścicielem majątku. Do Marienhof dzwoniło się pod numer 121 w sieci Czarnego. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
+
+![Numer 121, Kumm](assets/tel14.webp)
+
+Spis telefonów z października 1914 r., s. 87, wycinek. W środku Kumm, Marienhof. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
+
+Na niemieckich listach strat z lat 1914–1919 jest siedem wpisów „Marienhof, Schlochau”. Dotyczą co najmniej czterech osób. Lekko ranni byli Otto Beier i Emil Beier. Johann Breitzke, ranny 3 maja 1915 roku, w styczniu 1916 roku został podany jako poległy. Karl Breitzke miał w 1915 roku lekki wypadek, a w czerwcu 1918 roku na liście poległych jest człowiek o tym samym imieniu i nazwisku. Przy nazwisku podawano zwykle miejsce urodzenia. Indeks przypisał wszystkie wpisy do Marienhof pod Człuchowem, ale w druku tego nie rozstrzygnięto. Nazwisko Breitzke mają też trzy wpisy przypisane do sąsiedniego Falkenwalde. To poszlaka, nie dowód. Czy ktoś z tych ludzi urodził się w Kijnie, nie wiemy. [89](https://des.genealogy.net/eingabe-verlustlisten/search) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173)
+
+18 czerwca 1915 roku w szturmie zginął Kurt Kumm, strzelec 2. batalionu, trafiony w głowę. Miał 25 lat. Zawiadomienie podpisał O. Kumm z Marienhof, który nazwał go synem. Miejsca bitwy nie podano, w druku są tylko kropki. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTHH5JTC2WQHFYNIBKB3EXJ7QUM4NTVA?issuepage=4)
+
+W lipcu 1919 roku majątek sprzedawał dwa sześcioletnie woły pociągowe. Ważyły po około dwanaście i pół cetnara. Za oba chciano 5000 marek. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=12)
 
 ### Szkoła w Sokolu
 
@@ -294,21 +294,11 @@ Po wojnie z osadą łączono co najmniej trzy polskie nazwy. Jedna z nich, Mar
 
 W powiecie były co najmniej dwa majątki o nazwie Marienhof: nasz, koło Sokola, i drugi, pod [Krępskiem](https://adamzorib.github.io/krepsk/). Po wojnie urzędnicy najpewniej je mylili, dlatego w wykazach nazwa Kijno trafia raz tu, raz tam. Dziś Kijno leży koło Sokola, a pod Krępskiem są Kujanki. Poniżej szczegóły dla dociekliwych. [97](https://archive.org/details/pbc.gda.pl.Verzeichnis_samtlicher_Ortschaften_in_der_Provinz_Westpreussen/page/n93/mode/1up) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
-Językoznawca Andrzej Chludziński odnotował dla lat 1945–1950 nazwy Marianów i Sokole I. Pierwsza z nich w urzędowym wykazie dotyczy jednak innej osady, o czym niżej. Przy Kijnie podał zapis z 1951 roku. O rok wcześniejszy przykład znajdujemy w „Monitorze Polskim”. W wykazie nazw powiatu człuchowskiego, ogłoszonym w Szczecinie 28 kwietnia 1947 roku, jest jeszcze jedna. Przy Marienhof stoi tam **Jarzygniew**, w drugim przypadku „Jarzygniewa”, a wiersz niżej, przy Marienhof Gut, Kujanki. [93](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14/mode/1up) Trzy lata później „Monitor Polski” rozdzielił te same dwie niemieckie nazwy między Kijno i Kujanki. Jarzygniew to więc prawdopodobnie Kijno. Pewności nie ma, bo żaden z tych dwóch wykazów nie podaje gminy ani sąsiedniej wsi. Nie wiemy, czy ktoś tej nazwy używał ani w jakiej kolejności następowały po sobie pozostałe. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+Językoznawca Andrzej Chludziński odnotował dla lat 1945–1950 nazwy Marianów i Sokole I. Pierwsza z nich w urzędowym wykazie dotyczy jednak innej osady, o czym niżej. Przy Kijnie podał zapis z 1951 roku. O rok wcześniejszy przykład znajdujemy w „Monitorze Polskim”. W wykazie nazw powiatu człuchowskiego, ogłoszonym w Szczecinie 28 kwietnia 1947 roku, jest jeszcze jedna nazwa. Przy Marienhof stoi tam **Jarzygniew**, w drugim przypadku „Jarzygniewa”, a wiersz niżej, przy Marienhof Gut, Kujanki. [93](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14/mode/1up) Trzy lata później „Monitor Polski” rozdzielił te same dwie niemieckie nazwy między Kijno i Kujanki. Jarzygniew to więc prawdopodobnie Kijno. Pewności nie ma, bo żaden z tych dwóch wykazów nie podaje gminy ani sąsiedniej wsi. Nie wiemy, czy ktoś tej nazwy używał ani w jakiej kolejności następowały po sobie pozostałe. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
 ![Pod literą M](assets/marian.jpg)
 
 Acta Cassubiana, t. 19, s. 389. Rzymska jedynka po nazwie Sokole przeszła do drugiego wiersza. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16)
-
-### Marianów leżał pod Krępskiem
-
-Nazwa Marianów budzi wątpliwość. W wykazie z sierpnia 1948 roku Marianów, dawniej Marienhof, to osiedle w gromadzie Krępsk, w gminie Gwieździn. To okolica drugiego majątku, dzisiejszych Kujanek. W czerwcu 1950 roku ogłoszono, że Marianów w gminie Gwieździn będzie się nazywał Kijno. Sokole należało wtedy do gminy Cierznie. [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [95](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
-
-Może urzędnik pomylił majątki o tej samej niemieckiej nazwie. Spis z 1914 roku zna w powiecie tylko dwa: koło Czarnego i koło Stolzenfelde. Możliwe też, że w 1950 roku nazwę Kijno naprawdę nadano osadzie pod Krępskiem, a na naszą przeszła później. Wykazy tego nie rozstrzygają. [97](https://archive.org/details/pbc.gda.pl.Verzeichnis_samtlicher_Ortschaften_in_der_Provinz_Westpreussen/page/n93/mode/1up) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
-
-Zagadki dokłada spis obwodów głosowania z 1952 roku. Kijno stoi w nim wśród wybudowań miasta Debrzno, a Kujanki w gminie Gwieździn. Przy gminie Cierznie są Sokole i Mokrzenica, bez Kijna. To nie pierwszy taki zapis. Już wykaz z 1948 roku ma przy Debrznie majątek Bartoszówka, dawniej Marienhof. W 1950 roku ogłoszono, że Bartoszówka będzie się nazywać Kujanki, a Marianów pod Krępskiem Kijno. Dwa lata później jest odwrotnie. Czy nazwy zamieniono miejscami i czy przy Debrznie był osobny, trzeci Marienhof, nie wiemy. Przy Sokolu żaden z tych trzech wykazów Kijna nie wymienia. [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [95](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up) [96](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
-
-Podobnie jest w spisie telefonów na 1954 rok. PGR Kijno stoi w nim w sieci Debrzno, a nie Czarne. [106](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) To najpewniej to samo Kijno, które w 1952 roku dopisano do Debrzna. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up) W sieci Czarne są dwa gospodarstwa z Sokolem w nazwie: Sokole 1, numer 19, i Sokole 2, numer 17. Należały do zespołu Wyczechy. [106](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) Nazwę Sokole I Chludziński łączy z naszą osadą, ale tylko dla lat 1945–1950. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) Z kolei opis studni z 2004 roku zestawia Kijno z nazwą Sokole II. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) Dzisiejsze Kijno mogło więc być jednym z tych dwóch gospodarstw. Którym i czy na pewno, spis nie mówi.
 
 Nazwę Sokole dla Falkenwalde ogłoszono w 1947 roku. W 1948 roku przy gromadzie nr 7, czyli jednej z części gminy Cierznie, zestawiono Sokole i Mokrzenicę. Dla Kijna zabrakło odrębnej pozycji. [17](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3) [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
@@ -320,6 +310,16 @@ Monitor Polski z 22 sierpnia, s. 3. Powiat pomaga wybrać właściwe Sokole. [1
 
 Szczeciński Dziennik Wojewódzki, s. 181. W gminie Cierznie w jednym miejscu wykazu spotykamy wieś i majątek. [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
+### Marianów leżał pod Krępskiem
+
+Nazwa Marianów budzi wątpliwość. W wykazie z sierpnia 1948 roku Marianów, dawniej Marienhof, to osiedle w gromadzie Krępsk, w gminie Gwieździn. To okolica drugiego majątku, dzisiejszych Kujanek. W czerwcu 1950 roku ogłoszono, że Marianów w gminie Gwieździn będzie się nazywał Kijno. Sokole należało wtedy do gminy Cierznie. [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [95](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
+
+Może urzędnik pomylił majątki o tej samej niemieckiej nazwie. Spis z 1914 roku zna w powiecie tylko dwa: koło Czarnego i koło Stolzenfelde. Możliwe też, że w 1950 roku nazwę Kijno naprawdę nadano osadzie pod Krępskiem, a na naszą przeszła później. Wykazy tego nie rozstrzygają. [97](https://archive.org/details/pbc.gda.pl.Verzeichnis_samtlicher_Ortschaften_in_der_Provinz_Westpreussen/page/n93/mode/1up) [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+
+Zagadki dokłada spis obwodów głosowania z 1952 roku. Kijno stoi w nim wśród wybudowań miasta Debrzno, a Kujanki w gminie Gwieździn. Przy gminie Cierznie są Sokole i Mokrzenica, bez Kijna. To nie pierwszy taki zapis. Już wykaz z 1948 roku ma przy Debrznie majątek Bartoszówka, dawniej Marienhof. W 1950 roku ogłoszono, że Bartoszówka będzie się nazywać Kujanki, a Marianów pod Krępskiem Kijno. Dwa lata później jest odwrotnie. Czy nazwy zamieniono miejscami i czy przy Debrznie był osobny, trzeci Marienhof, nie wiemy. Przy Sokolu żaden z tych trzech wykazów Kijna nie wymienia. [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [95](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up) [96](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
+
+Podobnie jest w spisie telefonów na 1954 rok. PGR Kijno stoi w nim w sieci Debrzno, a nie Czarne. [106](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) To najpewniej to samo Kijno, które w 1952 roku dopisano do Debrzna. [96](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up) W sieci Czarne są dwa gospodarstwa z Sokolem w nazwie: Sokole 1, numer 19, i Sokole 2, numer 17. Należały do zespołu Wyczechy. [106](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) Nazwę Sokole I Chludziński łączy z naszą osadą, ale tylko dla lat 1945–1950. [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) Z kolei opis studni z 2004 roku zestawia Kijno z nazwą Sokole II. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) Dzisiejsze Kijno mogło więc być jednym z tych dwóch gospodarstw. Którym i czy na pewno, spis nie mówi.
+
 ### Dwa majątki w tym samym powiecie
 
 Na stronie 74 „Monitora Polskiego” z 1950 roku stoją blisko siebie Kijno, Wągrodno i Kujanki. Pierwsze i trzecie leżą w powiecie człuchowskim. Przy pierwszym zapisano Marienhof, przy trzecim Marienhof Gut. Gminy w tym wykazie nie podano. Samo słowo *Gut* na starej mapie Kijna mogłoby więc zmylić. [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) [14](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
@@ -329,6 +329,18 @@ Na stronie 74 „Monitora Polskiego” z 1950 roku stoją blisko siebie Kijno, 
 W lewej kolumnie spójrz na końcówkę drugiego przypadku i na przymiotnik. Dwa wiersze niżej znajdziesz Kujanki. [19](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
 Rozstrzygają sąsiedzi. Kujanki przypisano do gminy Kramsk i urzędu stanu cywilnego Stolzenfelde. Na naszym arkuszu poniżej majątku jest Sierpowo, powyżej Sokole. To ostatnie potwierdza odsyłacz w leksykonie Meyersa. [37](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=4173) [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033) [14](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+
+### Siedmioro dzieci z majątku
+
+W sierpniu 1946 roku nauczycielka Klementyna Dominas zapisała do szkoły w sąsiednim Sokolu, zwanym wtedy Sokolą Dąbrową, jedenaścioro dzieci ze wsi i siedmioro z majątku. [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+Nauczycielka nie podała nazwy majątku. Dawne spisy przy Sokolu wymieniały i Kijno, i Mokrzenicę. Z którego majątku przyszły dzieci, nie wiemy. Samo otwarcie szkoły Dominas opisała szczegółowo. Można o nim przeczytać w [kronice Sokola](https://adamzorib.github.io/sokole/#zapisy). [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+### Dwie drogi do nazwisk osadników
+
+Gdyby w dzienniku zapisano po prostu „Sokole”, warto byłoby sprawdzić, czy te same rodziny występują w wykazach ludności starostwa człuchowskiego. W Słupsku są to sygnatury 27/794/0 od 39 do 43. Materiały o ruchu ludności znajdują się dalej, w grupie od 44 do 52. Przy poszukiwaniu dawnego adresu przydadzą się też teczki dotyczące nazw miejscowych. [57](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76960)
+
+Druga droga prowadzi przez gminę [Cierznie](https://adamzorib.github.io/cierznie/). W jej aktach z lat 1946–1954 zachowały się protokoły i zestawienia gospodarcze. Zanim potraktujemy liczbę gospodarstw w rubryce „Sokole” jako wynik dla samej wsi, sprawdźmy nagłówek. W spisie z 1948 roku pod jednym numerem gromady mieściły się także inne zabudowania. [56](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76966) [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
 ### Jak zmieniały się granice
 
@@ -346,27 +358,15 @@ Paragraf 2 pkt 5 uchwały z 29 września. Zmiana dotyczyła całych gromad. [22
 
 Uchwała z 9 grudnia. Pomiędzy Sierpowem a Wyczechami jest Sokole. [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
-## 1968–1998 · Ogłoszenie dla trzech pracowników
+## 1964–1999 · Ogłoszenie dla trzech pracowników
 
-W 1973 roku zakład w Kijnie poszukiwał magazyniera i dwóch traktorzystów. Do pracy mogli zgłosić się także członkowie ich rodzin. Kto chciał zapytać o warunki, musiał przyjechać osobiście i na własny koszt. [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
+W 1973 roku zakład w Kijnie poszukiwał magazyniera i dwóch traktorzystów. Do pracy mogli zgłosić się także członkowie ich rodzin. Kto chciał zapytać o warunki, musiał przyjechać osobiście i na własny koszt. Magazynier miał mieć średnie wykształcenie i dwa lata stażu. W ogłoszeniu są nazwa Kijno, adres poczty w Czarnem i nazwa człuchowskiego przedsiębiorstwa rolniczo-przemysłowego. [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
-W Kijnie wtedy budowano. W listopadzie 1972 roku słupskie przedsiębiorstwo instalacyjne PRIM wymieniło PGR Kijno wśród prac już oddanych, obok [Wyczech](https://adamzorib.github.io/wyczechy/) i Boboszewa. Przyszło tu ze Słupska, bo firma z Koszalina nie nadążała z zamówieniami. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72148) Jaki budynek dostał instalacje, gazeta nie napisała.
+Rok wcześniej w Kijnie budowano. W listopadzie 1972 roku słupskie przedsiębiorstwo instalacyjne PRIM wymieniło PGR Kijno wśród prac już oddanych, obok [Wyczech](https://adamzorib.github.io/wyczechy/) i Boboszewa. Przyszło tu ze Słupska, bo firma z Koszalina nie nadążała z zamówieniami. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72148) Jaki budynek dostał instalacje, gazeta nie napisała.
 
-### Z której strony przyszło siedmioro dzieci
+### PGR Kijno i PGR Sokole I
 
-W sierpniu 1946 roku nauczycielka Klementyna Dominas zapisała do szkoły w sąsiednim Sokolu, zwanym wtedy Sokolą Dąbrową, jedenaścioro dzieci ze wsi i siedmioro z majątku. Siedmioro to dość mała grupa, żeby na szkolnym zdjęciu ktoś mógł rozpoznać wszystkich po kolei. Dość duża, by szukać kilku rodzin naraz. [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
-
-Nauczycielka nie podała nazwy majątku. Dawne spisy przy Sokolu wymieniały i Kijno, i Mokrzenicę. Najcenniejsza byłaby więc pierwsza strona dziennika z rubryką na adres albo podpisane zdjęcie z nazwiskami i nazwą osady. Samo otwarcie szkoły Dominas opisała szczegółowo. Można o nim przeczytać w [kronice Sokola](https://adamzorib.github.io/sokole/#zapisy). [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [58](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
-
-### Dwie drogi do nazwisk osadników
-
-Gdyby w dzienniku zapisano po prostu „Sokole”, warto byłoby sprawdzić, czy te same rodziny występują w wykazach ludności starostwa człuchowskiego. W Słupsku są to sygnatury 27/794/0 od 39 do 43. Materiały o ruchu ludności znajdują się dalej, w grupie od 44 do 52. Przy poszukiwaniu dawnego adresu przydadzą się też teczki dotyczące nazw miejscowych. [57](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76960)
-
-Druga droga prowadzi przez gminę [Cierznie](https://adamzorib.github.io/cierznie/). W jej aktach z lat 1946–1954 zachowały się protokoły i zestawienia gospodarcze. Zanim potraktujemy liczbę gospodarstw w rubryce „Sokole” jako wynik dla samej wsi, sprawdźmy nagłówek. W spisie z 1948 roku pod jednym numerem gromady mieściły się także inne zabudowania. [56](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76966) [18](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
-
-### Od Sokola I do zakładu w Kijnie
-
-W 1968 roku magazyniera szukał PGR Sokole I. Obiecywał mieszkanie. Językoznawca Andrzej Chludziński łączy tę nazwę z powojennym Kijnem. W 1968 roku chodziło jednak najpewniej o inne gospodarstwo. W spisie telefonów na 1954 rok PGR Kijno i Sokole 1 to dwa osobne wpisy. [106](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) W 1969 roku gazeta też używała obu nazw. [110](https://bibliotekacyfrowa.eu/Content/69863/PDF/74774.pdf#page=6) [156](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4) W ogłoszeniu z 1973 roku o naborze do magazynu występują obok siebie nazwa Kijno, adres poczty w Czarnem i nazwa człuchowskiego przedsiębiorstwa rolniczo-przemysłowego. Kandydat miał mieć średnie wykształcenie i dwa lata stażu. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16) [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
+W 1968 roku magazyniera szukał PGR Sokole I. Obiecywał mieszkanie. Językoznawca Andrzej Chludziński łączy tę nazwę z powojennym Kijnem. W 1968 roku chodziło jednak najpewniej o inne gospodarstwo. W spisie telefonów na 1954 rok PGR Kijno i Sokole 1 to dwa osobne wpisy. [106](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n31/mode/1up) W 1969 roku gazeta też używała obu nazw. [110](https://bibliotekacyfrowa.eu/Content/69863/PDF/74774.pdf#page=6) [156](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4) [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) [40](https://bazhum.muzhp.pl/media/texts/acta-cassubiana/2017-tom-19/acta_cassubiana-r2017-t19-s375-396.pdf#page=16)
 
 Z Kijna wychodziła droga lokalna numer 424. Według spisu z końca 1966 roku biegła przez Mokrzenicę i Lubnicki Młyn do miejscowości Skoki. W spisie z końca 1971 roku już jej nie ma. Jest za to dojazd od szosy do „PGR Kijnowo”, który utrzymywał PGR Sokole. To najpewniej Kijno, choć pod nieco inną nazwą. [98](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [99](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
@@ -374,7 +374,37 @@ Z Kijna wychodziła droga lokalna numer 424. Według spisu z końca 1966 roku bi
 
 W projekcie strategii zaliczono obszar między pięcioma miejscowościami do trzech kompleksów o największym potencjale rolniczym w gminie. [33](https://rada.czarne.pl/pliki/czarne/zalaczniki/67/strategia-rozwoju-gminy-czarne-do-roku-2032.pdf#page=42)
 
-### Dwie studnie i druga rzymska cyfra
+### Do pracy potrzebne dwie rodziny
+
+W maju 1969 roku Państwowe Gospodarstwo Rolne Kijno szukało rodziny do obory. To najwcześniejsze ogłoszenie, jakie znaleźliśmy. Obora była zmechanizowana, a krowy dojono maszynowo. Do pracy potrzebne były dwie osoby. Oprócz mieszkania rodzina dostawała działkę pod ziemniaki. [110](https://bibliotekacyfrowa.eu/Content/69863/PDF/74774.pdf#page=6)
+
+Następne ogłoszenie ukazało się 3 lutego 1970 roku. Do obory szukano już dwóch rodzin. Z każdej miały pracować dwie osoby. Obiecano mieszkanie rodzinne. Na miejscu miały być szkoła, przedszkole, sklep i autobus. Której szkoły to dotyczyło, ogłoszenie nie mówi. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4)
+
+W październiku 1971 roku czekano już na jedną rodzinę. To ogłoszenie też zapewnia, że obora wydojowa jest zmechanizowana. We wrześniu 1972 roku powrócił wymóg dwóch osób z każdej z dwóch rodzin. Tym razem podano staż pracy od trzech do pięciu lat. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
+
+### Najlepsi za kierownicą kombajnu
+
+Kijno miało dobrych kombajnistów. W kwietniu 1970 roku wyróżniono w województwie Leona Wnuka. W konkursie brało udział ponad 900 osób z samych pegeerów. [124](https://bibliotekacyfrowa.eu/Content/70458/PDF/75110.pdf#page=5)
+
+W czerwcu Ryszard Leśniak z tutejszego PGR odebrał w Sopocie dyplom i nagrodę. Znalazł się wśród trzydziestu najlepszych kombajnistów w kraju. [123](https://bibliotekacyfrowa.eu/Content/70511/PDF/75187-0001.pdf#page=3)
+
+Za wykopki z 1971 roku drugie miejsce w województwie zajęli Andrzej Pawlik i Wiktor Kutz. Obsługiwali w Kijnie kombajny do ziemniaków. Dostali dyplomy, proporczyki i nagrody pieniężne. [125](https://bibliotekacyfrowa.eu/Content/71661/PDF/77574.pdf#page=4)
+
+Gazeta wydrukowała ich zdjęcie i krótkie życiorysy. Pawlik pracował w Kijnie od sześciu lat. Jesienią 1971 roku zebrał ziemniaki z około 50 hektarów, razem 550 ton. Kutz był tu od 1961 roku i chodził na kurs mistrzowski. [126](https://bibliotekacyfrowa.eu/Content/71673/PDF/77586.pdf#page=5)
+
+### Ile ziemi miały Kijno i Sokole w 1970 roku?
+
+W gminnym opisie gruntów ornych Sokola i Kijna w 1970 roku podano 1239 hektarów. Dwie składowe, 1171 hektarów w PGR i 168 u rolników indywidualnych, dają 1339. Różnica wynosi równe sto hektarów. [1](https://czarne.pl/solectwo-sokole.html)
+
+Rozstrzyga to rocznik statystyczny powiatu człuchowskiego z 1971 roku. Kijno i Sokole miały razem 1239 hektarów ziemi ornej, w tym 168 w gospodarstwach indywidualnych. Rocznik dzieli tę ziemię na klasy i ich powierzchnie dodają się dokładnie do 1239. Poprawna jest więc suma. Na gospodarstwa państwowe wypadało najwyżej 1071 hektarów. Liczba 1171 w gminnym opisie to najpewniej pomyłka w jednej cyfrze. [129](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+W archiwum w Koszalinie jest teczka 26/136/0/26/1084 z materiałami o gospodarstwach do roku 1969/70. Czy są w niej dane o Kijnie, jeszcze nie sprawdzono. [64](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10819472)
+
+### Projekt dla pięciuset krów
+
+W październiku 1973 roku gazeta wymieniła w rubryce rolniczej Kijno wśród miejsc wytypowanych do budowy fermy według projektu UO-500 warszawskiego Bisprolu. Trzy pawilony miał łączyć z halą udojową korytarz dla krów. Liczba 500 oznaczała projektowaną obsadę. Czy fermę w Kijnie zbudowano, nie wiemy. [42](https://bibliotekacyfrowa.eu/Content/72832/PDF/78896s.pdf#page=6)
+
+### Dwie studnie i nazwa Sokole II
 
 W opisie studni z 2004 roku ujęcie wody w Kijnie nazwano Kijno–Sokole II. Studnie wywiercono w 1964 i 1971 roku. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33) W wykazie dróg z 1988 roku Kijno i Sokole II to jednak dwa różne miejsca. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) Jak dzielił się tu PGR, mogą wyjaśnić akta zjednoczenia w Koszalinie z lat 1962–1976. [63](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/77682?_Zespol_cur=7&_Zespol_delta=60&_Zespol_javax.portlet.action=zmienWidok&_Zespol_nameofjsp=jednostki&_Zespol_resetCur=false)
 
@@ -384,43 +414,9 @@ Jak osada wyglądała w czasach PGR, pokazuje mapa ze stanem na 1986 rok. Całe 
 
 Wykaz dróg, pozycje 24 i 25. Wiersz wyżej kończy się droga z Nadziejewa do Sokola. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
-### Do pracy potrzebne dwie rodziny
-
-W maju 1969 roku Państwowe Gospodarstwo Rolne Kijno szukało rodziny do obory. To najwcześniejsze ogłoszenie, jakie znaleźliśmy. Obora była zmechanizowana, a krowy dojono maszynowo. Do pracy potrzebne były dwie osoby. Oprócz mieszkania rodzina dostawała działkę pod ziemniaki. [110](https://bibliotekacyfrowa.eu/Content/69863/PDF/74774.pdf#page=6)
-
-Następne ogłoszenie ukazało się 3 lutego 1970 roku. Do obory szukano już dwóch rodzin. Z każdej miały pracować dwie osoby. Obiecano mieszkanie rodzinne. W kilku ostatnich słowach zmieściło się to, co mogło przesądzić o przeprowadzce z dziećmi. Szkoła, przedszkole, sklep i autobus. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4)
-
-W październiku 1971 roku czekano już na jedną rodzinę. To ogłoszenie też zapewnia, że obora wydojowa jest zmechanizowana. We wrześniu 1972 roku powrócił wymóg dwóch osób z każdej z dwóch rodzin. Tym razem podano staż pracy od trzech do pięciu lat. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
-
-Dokąd rano wychodziły dzieci? Pracodawca zapewniał, że potrzebne rodzinie usługi są na miejscu. W ogłoszeniu nie podano numeru szkoły ani adresu budynku. Takie zdanie nabiera znaczenia, jeżeli ktoś z dawnych mieszkańców ma jeszcze świadectwo szkolne i pamięta drogę spod domu do klasy. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4) [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
-
-### Najlepsi za kierownicą kombajnu
-
-Kijno miało dobrych kombajnistów. W czerwcu 1970 roku Ryszard Leśniak z tutejszego PGR odebrał w Sopocie dyplom i nagrodę. Znalazł się wśród trzydziestu najlepszych kombajnistów w kraju. [123](https://bibliotekacyfrowa.eu/Content/70511/PDF/75187-0001.pdf#page=3)
-
-W kwietniu tego samego roku wyróżniono w województwie innego kombajnistę z Kijna, Leona Wnuka. W konkursie brało udział ponad 900 osób z samych pegeerów. [124](https://bibliotekacyfrowa.eu/Content/70458/PDF/75110.pdf#page=5)
-
-Za wykopki z 1971 roku drugie miejsce w województwie zajęli Andrzej Pawlik i Wiktor Kutz. Obsługiwali w Kijnie kombajny do ziemniaków. Dostali dyplomy, proporczyki i nagrody pieniężne. [125](https://bibliotekacyfrowa.eu/Content/71661/PDF/77574.pdf#page=4)
-
-Gazeta wydrukowała ich zdjęcie i krótkie życiorysy. Pawlik pracował w Kijnie od sześciu lat. Jesienią 1971 roku zebrał ziemniaki z około 50 hektarów, razem 550 ton. Kutz był tu od 1961 roku i chodził na kurs mistrzowski. [126](https://bibliotekacyfrowa.eu/Content/71673/PDF/77586.pdf#page=5)
-
-### Sto hektarów na trzy sposoby
-
-W gminnym opisie gruntów ornych Sokola i Kijna w 1970 roku podano 1239 hektarów. Dwie składowe, 1171 hektarów w PGR i 168 u rolników indywidualnych, dają 1339. Różnica wynosi równe sto hektarów. [1](https://czarne.pl/solectwo-sokole.html)
-
-Rozstrzyga to rocznik statystyczny powiatu człuchowskiego z 1971 roku. Kijno i Sokole miały razem 1239 hektarów ziemi ornej, w tym 168 w gospodarstwach indywidualnych. Rocznik dzieli tę ziemię na klasy i ich powierzchnie dodają się dokładnie do 1239. Poprawna jest więc suma. Na gospodarstwa państwowe wypadało najwyżej 1071 hektarów. Liczba 1171 w gminnym opisie to najpewniej pomyłka w jednej cyfrze. [129](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
-
-W Koszalinie warto zacząć od jednostki o numerze 26/136/0/26/1084. W opisie figuruje Człuchów, a ostatni z ujętych lat gospodarczych to 1969/70. Trzeba będzie sprawdzić, czy dane schodzą do poziomu zakładu i czy wykazano osobno grunty orne. Zestawienie wszystkich użytków rolnych z samą ziemią orną wprowadziłoby kolejną różnicę. [64](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/10819472)
-
-### Projekt dla pięciuset krów
-
-W październiku 1973 roku gazeta wymieniła w rubryce rolniczej Kijno wśród miejsc wytypowanych do budowy fermy według projektu UO-500 warszawskiego Bisprolu. Trzy pawilony miał łączyć z halą udojową korytarz dla krów. Liczba 500 oznaczała projektowaną obsadę. Brakuje protokołu odbioru obiektów w Kijnie i zestawienia rzeczywistej liczebności stada. [42](https://bibliotekacyfrowa.eu/Content/72832/PDF/78896s.pdf#page=6)
-
-Z wcześniejszego ogłoszenia wiemy już, że w Kijnie szukano pracowników do zmechanizowanej obory. Taką informację można teraz zestawić z rysunkiem projektowanej fermy. Mieszkańcy mogą pomóc odróżnić starszy budynek od nowych pawilonów, wskazując na zdjęciu miejsce doju i drogę, którą przepędzano zwierzęta. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6) [42](https://bibliotekacyfrowa.eu/Content/72832/PDF/78896s.pdf#page=6)
-
 ### Co zostało z folwarku?
 
-W programie opieki nad zabytkami opisano rozbiórkę dworu. Z dawnego parku trudno już było odczytać układ zieleni. W czasach PGR zmieniło się rozplanowanie zabudowy. W tym samym opracowaniu pod numerem 16 figuruje jeszcze zespół dworsko-folwarczny. Sama obecność nazwy w spisie nie przesądza o zachowaniu budynków. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+W programie opieki nad zabytkami z 2015 roku opisano rozbiórkę dworu. Z dawnego parku trudno już było odczytać układ zieleni. W czasach PGR zmieniło się rozplanowanie zabudowy. W tym samym opracowaniu pod numerem 16 figuruje jeszcze zespół dworsko-folwarczny. Sama obecność nazwy w spisie nie przesądza o zachowaniu budynków. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
 
 ![Opis dawnego podwórza](assets/plan34.jpg)
 
@@ -440,29 +436,43 @@ Zakład miał własny dojazd. Z notatki z 18 lutego 1986 roku o planach spółdz
 
 20 października 1987 roku w „Głosie Pomorza” ukazały się kondolencje dla rodziny Stanisława Stachowiaka, wieloletniego magazyniera Zakładu Rolnego Kijno. Podpisały je m.in. dyrekcja i przedstawiciele załogi PGR Wyczechy oraz zakład w Kijnie. Nie znamy daty, kiedy podjął tu pracę. [45](https://bibliotekacyfrowa.eu/Content/5576/Image001.pdf#page=6)
 
-### Dwie pensje od jednego pracodawcy
+### Zasiłki w 1994 roku
 
 W styczniu 1995 roku „Głos Czarnego” podsumował pomoc udzieloną w poprzednim roku. Kijno wymieniono obok Wyczech, Bińcza, Krzemieniewa i Domisławia wśród miejscowości o największych potrzebach. W całej gminie z zasiłków celowych skorzystało 508 rodzin. Ilu rodzinom pomogły te pieniądze w samym Kijnie, tego z artykułu nie wiadomo. [67](https://bibliotekacyfrowa.eu/Content/29314/29436-0001.pdf#page=7)
 
-Wróćmy na chwilę do ogłoszenia z 1970 roku. Od jednej rodziny przyjmowano do pracy dwie osoby, a zakład zapewniał mieszkanie. Taki układ pozwala lepiej zrozumieć, dlaczego w osadach związanych z gospodarstwem państwowym utrata jednego pracodawcy mogła uderzyć w kilka osób przy tym samym stole. [60](https://bibliotekacyfrowa.eu/Content/70210/PDF/75014.pdf#page=4) [67](https://bibliotekacyfrowa.eu/Content/29314/29436-0001.pdf#page=7)
-
-### W świetlicy Krzemieniewa
+### Protest w Krzemieniewie w 1998 roku
 
 W lutym 1998 roku Robert Małolepszy opisał protest mieszkańców, którzy domagali się pracy lub zasiłków pozwalających utrzymać rodzinę. Do wystąpienia w Krzemieniewie włączyli się ludzie z Kijna. Ich wspólny głos zachował się w reportażu „Została tylko cebula”. [27](https://bibliotekacyfrowa.eu/Content/13383/outimg-0001.pdf#page=10)
-
-## 2001–2026 · Po co dziś skręca się z szosy?
-
-Do mieszkań, na boisko i do świetlicy. Tak można streścić uzasadnienie projektu drogi w Kijnie z 2025 roku. Każde z tych miejsc ma już własną historię. [50](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=109)
 
 ### Co działo się w oborach
 
 W grudniu 1999 roku prasa wspomniała o opiece weterynaryjnej nad oborami spółki w [Bińczu](https://adamzorib.github.io/bincze/), [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/) i Kijnie. Obory należały więc już do spółki. Kiedy dokładnie zlikwidowano gospodarstwo państwowe w Kijnie i ilu dawnych pracowników znalazło w spółce pracę, nie ustaliliśmy. [68](https://bibliotekacyfrowa.eu/Content/14732/8477-0001.pdf#page=8)
 
-### Spółdzielnia „Nowość” i żółta woda
+## 1995–2026 · Po co dziś skręca się z szosy?
 
-W Kijnie działała spółdzielnia mieszkaniowa „Nowość”. W 2007 roku zarządzała też wodociągiem w Krzemieniewie. Ludzie narzekali tam na żółtą wodę, a burmistrz radził oddać wodociąg gminie. [112](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3)
+Do mieszkań, na boisko i do świetlicy. Tak można streścić uzasadnienie projektu drogi w Kijnie z 2025 roku. [50](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=109)
 
-Spółdzielnia odpowiedziała dwa tygodnie później. Rury płukała co tydzień, w poniedziałki. Badania wykazały, że żelaza w wodzie było tylko trochę ponad normę. [113](https://bibliotekacyfrowa.eu/Content/82258/89382.pdf#page=3)
+### Własne sołectwo od 1995 roku
+
+W październiku 1994 roku miejscowa gazeta wyliczyła osiem sołectw. Kijna na tej liście brakuje. Brakuje także Sokola, choć znamy je z wcześniejszego urzędowego wykazu. Trudno więc traktować prasowe wyliczenie jako pełny spis. [66](https://bibliotekacyfrowa.eu/Content/27362/29327-0001.pdf#page=7) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+Wiosną 1995 roku mieszkańcy Kijna złożyli wniosek o własne sołectwo. Poparło go zebranie ogólne sołectwa Sokole, a Rada Miejska podjęła uchwałę. 5 lipca gazeta podała, że sołectwo Sokole podzielono na dwa i gmina ma ich odtąd dziesięć. Daty samej uchwały nie zapisano. [74](https://bibliotekacyfrowa.eu/Content/29495/29578-0001.pdf#page=6)
+
+Rada Miejska w Czarnem przyjęła w 2007 roku osobny statut dla Kijna. Załącznik szósty zamyka opis granic w jednym zdaniu. W skład sołectwa wchodziła jedna miejscowość. Dla porównania w załączniku piątym dla Krzemieniewa wyliczono ich sześć, w dziesiątym dla Nadziejewa pięć. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+
+![Własny statut Kijna](assets/kij07.jpg)
+
+Załącznik nr 6, pierwszy paragraf. Uchwałę podjęto w 2007 roku, a ogłoszono w maju następnego roku. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+
+Gdzie szukać wcześniejszego statutu? W drugim paragrafie uchwały głównej rada wskazała, że poprzednio obowiązywała uchwała XIV/68/99 z 26 października 1999 roku. Odszukanie jej załączników i późniejszych zmian pokazałoby, jaki statut miało sołectwo w pierwszych latach. Dzień jego utworzenia powinna podać uchwała z 1995 roku. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+
+### Kijno w obrębie Sokole
+
+W opublikowanym w 2016 roku programie ochrony zabytków przy opisie zespołu folwarcznego w Kijnie powraca Sokole. Tym razem chodzi o obręb ewidencyjny. To w nim szuka się działek na mapie gruntów. Granice wspólnoty wybierającej swojego sołtysa opisano gdzie indziej, w statucie. Oba zapisy można czytać równocześnie. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+
+![Folwark w obrębie Sokole](assets/folwark16.jpg)
+
+Fragment programu opieki nad zabytkami, s. 34, punkt 4. Przy nazwie osady wskazano obręb. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
 
 ### Kuchnia pod ziemią
 
@@ -476,27 +486,19 @@ Na swoją wygraną Kijno poczekało do września 2010 roku. W Wyczechach obchodz
 
 Z 2016 roku pochodzi jeszcze inny ślad wiejskiego święta. Na stronie sołectwa gmina udostępnia film [„Dożynki w Gminie Czarne – Kijno 2016” ↗](https://www.youtube.com/watch?v=NyH4qPQSUog). [51](https://czarne.pl/solectwo-kijno.html) [52](https://www.youtube.com/watch?v=NyH4qPQSUog)
 
-### Kiedy Kijno miało już własnego sołtysa
+### „Ludzie nie wierzą w obietnice”
 
-W październiku 1994 roku miejscowa gazeta wyliczyła osiem sołectw. Kijna na tej liście brakuje. Brakuje także Sokola, choć znamy je z wcześniejszego urzędowego wykazu. Trudno więc traktować prasowe wyliczenie jako pełny spis. [66](https://bibliotekacyfrowa.eu/Content/27362/29327-0001.pdf#page=7) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+Jesienią 2002 roku Telewizja Czarne zaprosiła na debatę czterech kandydatów na burmistrza: Jana Zieniuka, Ireneusza Witkowskiego, Romana Grapiniaka i Tadeusza Ogrodnika. Gazeta wydrukowała fragmenty. Jedno z pytań brzmiało: jak ożywić wieś, skoro „w takich miejscowościach jak Krzemieniewo czy Kijno ludzie nie wierzą w obietnice składane przed wyborami”? [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
-Odpowiedź przyniosło lato następnego roku. Wiosną 1995 roku mieszkańcy Kijna złożyli wniosek o własne sołectwo. Poparło go zebranie ogólne sołectwa Sokole, a Rada Miejska podjęła uchwałę. 5 lipca gazeta podała, że sołectwo Sokole podzielono na dwa i gmina ma ich odtąd dziesięć. Daty samej uchwały nie zapisano. W 2002 roku w relacji z zawodów w Domisławiu osobno wspomniano już sołtysa Kijna. [74](https://bibliotekacyfrowa.eu/Content/29495/29578-0001.pdf#page=6) [48](https://bibliotekacyfrowa.eu/Content/67406/PDF/74138-0001.pdf#page=8)
+Zieniuk odpowiedział, że trzeba znaleźć ludzi, którzy pociągną za sobą innych, i miejsce do spotkań. Ogrodnik mówił, że wieś jest bardzo uboga i powinna sama myśleć o sobie. Szansę widział w agroturystyce. Witkowski zgadzał się z nim, ale uważał, że w każdej wsi potrzeba trzech albo czterech takich gospodarstw. Chciał też, żeby mieszkańcy wiedzieli więcej o sprawach gminy. Grapiniak proponował więcej uprawnień dla sołtysów. Mieszkańcy mieliby też „odhaczać się” u siebie na miejscu. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Tak nazywano comiesięczne zgłaszanie się bezrobotnych w urzędzie pracy. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933)
 
-Rada Miejska w Czarnem przyjęła w 2007 roku osobny statut dla Kijna. Załącznik szósty zamyka opis granic w jednym zdaniu. W skład sołectwa wchodziła jedna miejscowość. Dla porównania w załączniku piątym dla Krzemieniewa wyliczono ich sześć, w dziesiątym dla Nadziejewa pięć. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+Burmistrzem został Zieniuk, który rządził gminą już wcześniej. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
 
-![Własny statut Kijna](assets/kij07.jpg)
+### Spółdzielnia „Nowość” i żółta woda
 
-Załącznik nr 6, pierwszy paragraf. Uchwałę podjęto w 2007 roku, a ogłoszono w maju następnego roku. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
+W Kijnie działała spółdzielnia mieszkaniowa „Nowość”. W 2007 roku zarządzała też wodociągiem w Krzemieniewie. Ludzie narzekali tam na żółtą wodę, a burmistrz radził oddać wodociąg gminie. [112](https://bibliotekacyfrowa.eu/Content/82256/89380.pdf#page=3)
 
-Gdzie szukać wcześniejszego statutu? W drugim paragrafie uchwały głównej rada wskazała, że poprzednio obowiązywała uchwała XIV/68/99 z 26 października 1999 roku. Odszukanie jej załączników i późniejszych zmian pokazałoby, jaki statut miało sołectwo w pierwszych latach. Dzień jego utworzenia powinna podać uchwała z 1995 roku. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
-
-### Dlaczego na kartce nadal jest Sokole
-
-W opublikowanym w 2016 roku programie ochrony zabytków przy opisie zespołu folwarcznego w Kijnie powraca Sokole. Tym razem chodzi o obręb ewidencyjny. To w nim szuka się działek na mapie gruntów. Granice wspólnoty wybierającej swojego sołtysa opisano gdzie indziej, w statucie. Oba zapisy można czytać równocześnie. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
-
-![Folwark w obrębie Sokole](assets/folwark16.jpg)
-
-Fragment programu opieki nad zabytkami, s. 34, punkt 4. Przy nazwie osady wskazano obręb. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+Spółdzielnia odpowiedziała dwa tygodnie później. Rury płukała co tydzień, w poniedziałki. Badania wykazały, że żelaza w wodzie było tylko trochę ponad normę. [113](https://bibliotekacyfrowa.eu/Content/82258/89382.pdf#page=3)
 
 ### Trzy wieczory w świetlicy
 
@@ -523,14 +525,6 @@ Paragraf dwunasty statutu z 2007 roku wskazuje, że sporządzano dwa egzemplarz
 ![Dwa egzemplarze protokołu](assets/protokol07.jpg)
 
 Historyczny statut Kijna, § 12. W protokole zapisywano m.in. datę i miejsce zebrania oraz podjęte decyzje. [70](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=51)
-
-### „Ludzie nie wierzą w obietnice”
-
-Jesienią 2002 roku Telewizja Czarne zaprosiła na debatę czterech kandydatów na burmistrza: Jana Zieniuka, Ireneusza Witkowskiego, Romana Grapiniaka i Tadeusza Ogrodnika. Gazeta wydrukowała fragmenty. Jedno z pytań brzmiało: jak ożywić wieś, skoro „w takich miejscowościach jak Krzemieniewo czy Kijno ludzie nie wierzą w obietnice składane przed wyborami”? [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
-
-Zieniuk odpowiedział, że trzeba znaleźć ludzi, którzy pociągną za sobą innych, i miejsce do spotkań. Ogrodnik mówił, że wieś jest bardzo uboga i powinna sama myśleć o sobie. Szansę widział w agroturystyce. Witkowski zgadzał się z nim, ale uważał, że w każdej wsi potrzeba trzech albo czterech takich gospodarstw. Chciał też, żeby mieszkańcy wiedzieli więcej o sprawach gminy. Grapiniak proponował więcej uprawnień dla sołtysów. Mieszkańcy mieliby też „odhaczać się” u siebie na miejscu. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) Tak nazywano comiesięczne zgłaszanie się bezrobotnych w urzędzie pracy. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59933)
-
-Burmistrzem został Zieniuk, który rządził gminą już wcześniej. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
 
 ### Zanim powiat zaplanował zatokę
 
@@ -571,6 +565,8 @@ W kwietniu 2008 roku burmistrz Jan Zieniuk mówił, że kanalizacja w Kijnie, Si
 Dwa lata później kanalizację budowano już w innych wsiach gminy. Zostały Sierpowo, Kijno i Sokole. Jeśli znajdą się pieniądze z zewnątrz, mówił Zieniuk, budowę można by zacząć w 2012 albo 2013 roku. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622) W grudniu 2010 roku, po wygranych wyborach, mówił, że gmina „być może” zacznie ją budować, jeśli zdobędzie pieniądze. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82664)
 
 Na 28 lutego 2022 roku wyznaczono końcowy odbiór kanalizacji w Kijnie, Sokolu i Sierpowie. Trzy miejscowości dostały razem 18,1 kilometra sieci i 88 podłączeń. Całość kosztowała 8 116 555,19 zł. Ile z tego przypadło na Kijno, raport nie podaje. [103](https://bip.czarne.pl/pobierz/9964)
+
+### Wiatraki, które miały tu stanąć
 
 W grudniu 2008 roku pisano o wiatrakach. W okolicach Kijna, Sierpowa, Domisławia, Biernatki i Raciniewa miało ich stanąć nawet pięćdziesiąt. [122](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=4)
 
@@ -636,7 +632,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 XII 1864** — Pierwszy znany spis Marienhof: cztery domy i 66 osób. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
-**VII 1869** — Zaręczyny Elise Gamp z Marienhof. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6OWTKAFIYEIY2Q2OOIY6G5FJJHEOJMHR?issuepage=7)
+**XII 1871** — Spis: 62 osoby w czterech domach. [137](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 **1874** — Pierwsza mapa z nazwą Marienhof. Jedno podwórze przy krótkiej drodze. [135](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
@@ -646,15 +642,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 XI 1889** — Gamp, zarządca Marienhof, wylosowany na ławnika sądu w Czarnem. [127](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3)
 
-**1894** — Gamp z Marienhof szuka ucznia do gospodarstwa. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_055_246728/page/n10/mode/1up)
-
 **2 XII 1895** — Spis: 77 mieszkańców w sześciu domach. [128](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **4 VIII 1897** — Termin rozmów z kupcami na podwórzu majątku, zapowiedziany w ogłoszeniu. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_174_264659/page/n9/mode/1up)
 
 **15 VII 1899** — Zapowiedziane ostre strzelanie między Falkenwalde a Marienhof. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
-
-**V 1900** — Dwie klacze z Marienhof na sprzedaż. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_103_260200/page/n4/mode/1up)
 
 **XII 1900** — Gamp z Marienhof wybrany do sejmiku powiatowego. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_294_260985/page/n4/mode/1up)
 
@@ -666,15 +658,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1908** — Splettstößer kupuje Marienhof, najpewniej tutejszy, za 350 000 marek. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JGKMXPFH4LE7UMPKVO2XBC5C7KW5X5GA?issuepage=10)
 
-**14 VII 1910** — Ktoś wpisuje w Chojnicach tę datę na egzemplarzu mapy z nazwą Marienhof. Sam rysunek jest o wiele starszy. [38](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Hammerstein_1910_UW.jpg)
-
-**1910** — Urząd stanu cywilnego w Czarnem. [9](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+**1910** — Spis: 408 mieszkańców całej gminy Falkenwalde. Urząd stanu cywilnego jest w Czarnem. [9](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 **1911–1912** — Buraki cukrowe i urzędnicy, którzy mówią po polsku. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EGA2KS7ZMIYNTKSVTPGPI6WPO74CN54N?issuepage=4) [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2J2Z6SWAULVB4BMUGM4SPOYGDSEFOHA6?issuepage=4)
 
 **XII 1912** — Splettstößer sprzedaje majątek Kummowi za 450 000 marek. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_302_166801/page/n5/mode/1up)
 
-**1912–1913** — Dwa tomy leksykonu prowadzą do majątku. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033)
+**1912–1913** — Leksykon Meyersa podaje dla Marienhof 81 mieszkańców. [35](https://www.meyersgaz.org/place/20141081) [36](https://www.meyersgaz.org/place/10472033)
 
 **X 1914** — Kumm w Marienhof ma telefon numer 121. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
 
@@ -683,8 +673,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1925** — Trzy miejscowości pod numerem 25. [10](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 **1927** — W wykazie szkoły w Sokolu 29 chłopców i 40 dziewcząt. [11](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
-
-**1935** — Na arkuszu Hammerstein widać dojazd do podwórza. [14](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
 
 **1939–1945** — Świadectwa pracy przymusowej w sąsiednim Sokolu. [1](https://czarne.pl/solectwo-sokole.html)
 
@@ -706,11 +694,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1954–1972** — Kolejne zmiany granic gromad wokół Sokola. [20](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [22](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [23](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
-**1964** — Rok wykonania otworu 110 według tabeli A. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
+**1964** — Pierwsza z dwóch studni w Kijnie. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
 
 **31 XII 1966** — Droga lokalna z Kijna przez Mokrzenicę w urzędowym spisie. [98](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up)
-
-**1968** — PGR Sokole I poszukuje magazyniera. [21](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
 
 **20 V 1969** — PGR Kijno szuka rodziny do zmechanizowanej obory. Daje mieszkanie i działkę pod ziemniaki. [110](https://bibliotekacyfrowa.eu/Content/69863/PDF/74774.pdf#page=6)
 
@@ -720,29 +706,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1970** — Kijno i Sokole mają razem 1239 hektarów ziemi ornej, z tego 168 u rolników indywidualnych. [129](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
-**1971** — Rok wykonania otworu 5 według tabeli 1a. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
-
-**15 X 1971** — Ogłoszenie o pracy w zmechanizowanej oborze. [61](https://bibliotekacyfrowa.eu/Content/71321/PDF/77404-0001.pdf#page=6)
-
-**31 XII 1971** — „PGR Kijnowo” w spisie dróg zakładowych. [99](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
+**1971** — Druga studnia w Kijnie. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
 
 **IV 1972** — Gazeta drukuje zdjęcie Andrzeja Pawlika i Wiktora Kutza, najlepszych w kopaniu ziemniaków kombajnem. [126](https://bibliotekacyfrowa.eu/Content/71673/PDF/77586.pdf#page=5)
-
-**29 IX 1972** — Wymagany staż od trzech do pięciu lat. [62](https://bibliotekacyfrowa.eu/Content/72013/PDF/77897.pdf#page=6)
 
 **21 XI 1972** — Przedsiębiorstwo PRIM ze Słupska wymienia Kijno wśród ukończonych budów w PGR. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72148)
 
 **1973** — Ogłoszenie o trzech miejscach pracy w Kijnie. [41](https://www.bibliotekacyfrowa.eu/Content/72608/PDF/78684.pdf#page=8)
 
-**1978** — Rok ochrony granitowego głazu według wykazu geologów. [32](https://bazadata.pgi.gov.pl/data/mgsp/txt/mgsp0199.pdf#page=38)
+**4 XII 1978** — Wojewoda słupski ogłasza granitowy głaz pomnikiem przyrody. Centralny rejestr podaje 20 listopada. [100](https://bip2.lasy.gov.pl/pl/bip/px_dg~rdlp_szczecinek~nadl_czarne_czluchowskie~program_ochrony_przyrody__nadlesnictwa_czarne_czluchowskie.pdf) [101](https://crfop.gdos.gov.pl/CRFOP/widok/viewpomnikprzyrody.jsf?fop=PL.ZIPOP.1393.PP.2203023.7314)
 
 **1983 i 1986** — Przed przetargami można obejrzeć maszyny w Kijnie. [43](https://bibliotekacyfrowa.eu/Content/4127/Image001.pdf#page=13) [44](https://bibliotekacyfrowa.eu/Content/6064/Image001.pdf#page=11)
 
 **20 X 1987** — Pożegnanie wieloletniego magazyniera w prasie. [45](https://bibliotekacyfrowa.eu/Content/5576/Image001.pdf#page=6)
 
-**11 VII 1988** — Dwa odcinki dróg w wykazie, do zakładu w Kijnie i do Sokola II. [46](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
-
-**15 IX 1988** — Przetarg na kosiarkę z Kijna. [65](https://bibliotekacyfrowa.eu/Content/5596/Image001.pdf#page=6)
+**1988** — Spis powszechny: 142 mieszkańców. [107](https://bdl.stat.gov.pl/bdl/start)
 
 **18 I 1995** — Gazeta pisze o potrzebach rodzin w pięciu miejscowościach. [67](https://bibliotekacyfrowa.eu/Content/29314/29436-0001.pdf#page=7)
 
@@ -760,7 +738,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 XII 2002** — Zapowiedź remontu drogi w Kijnie. [69](https://bibliotekacyfrowa.eu/Content/67440/PDF/74157.pdf#page=18)
 
-**2004** — Publikacja objaśnień do arkusza Okonek. [59](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf#page=33)
+**2002** — Spis powszechny: 158 mieszkańców, najwięcej ze znanych spisów. [107](https://bdl.stat.gov.pl/bdl/start)
 
 **2005** — Świetlica wymaga kapitalnego remontu. [104](https://bip.czarne.pl/dokumenty/2096)
 
@@ -778,17 +756,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2015** — W programie ochrony zabytków informacja o rozebranym dworze. [34](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
 
-**11 II 2015** — Pierwszy termin zebrania wyznaczono na godzinę 17. [71](https://bip.czarne.pl/pobierz/572)
-
 **2016** — Dożynki w Kijnie. [51](https://czarne.pl/solectwo-kijno.html) [52](https://www.youtube.com/watch?v=NyH4qPQSUog)
 
-**21 I 2019** — Wybory w świetlicy zapowiedziane na godzinę 16.30. [72](https://bip.czarne.pl/pobierz/6520)
+**2021** — Spis powszechny: 117 mieszkańców. [107](https://bdl.stat.gov.pl/bdl/start)
 
 **28 II 2022** — Termin odbioru kanalizacji w trzech miejscowościach. [103](https://bip.czarne.pl/pobierz/9964)
 
 **2023–2024** — Rozbudowa świetlicy i spotkania klubu. [53](https://ops.czarne.pl/klub-senior-w-kijnie-opis-zrealizowanego-zadania-2023-rok.html) [54](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-kijnie-w-2024-r.html)
-
-**24 VI 2024** — Letnie zebranie zwołano na godzinę 19.30. [73](https://bip.czarne.pl/pobierz/11743)
 
 **2025** — 105 osób zameldowanych na koniec roku. [25](https://bip.czarne.pl/pobierz/13669#page=14)
 
