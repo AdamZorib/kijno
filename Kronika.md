@@ -802,7 +802,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| przed 1867 | 66 | Kolonia Marienhof, cztery domy mieszkalne. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| 1864 | 66 | Kolonia Marienhof, cztery domy mieszkalne. Druk z 1868 roku, liczby ze spisu z 3 grudnia 1864 roku. [6](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1871 | 62 | Folwark Marienhof, cztery domy. Liczba z przypisu do spisu. [137](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 69 | Osoby w czterech domach w Marienhof, wyodrębnione w przypisie do spisu. [7](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1895 | 77 | Osoby w sześciu domach w Marienhof, z przypisu do spisu. [128](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
