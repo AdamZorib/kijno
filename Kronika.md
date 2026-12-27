@@ -476,7 +476,7 @@ Fragment programu opieki nad zabytkami, s. 34, punkt 4. Przy nazwie osady wskaza
 
 ### Kuchnia pod ziemią
 
-W lasach koło Sierpowa stała do końca wojny wieś Lędyczek III. W 2001 roku mieszkaniec Kijna opowiadał reporterom, co tam wykopał. Trafił na całą kuchnię z piecem chlebowym i wędzarnią oraz na butelki z przedwojennych browarów. Mówił, że wieś spalili Rosjanie w odwecie za Podgaje. Sołtys Sierpowa nie wiedział, czy zrobili to Niemcy, czy Rosjanie. [111](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
+W lasach koło Sierpowa stała do końca wojny wieś Lędyczek III. W 2001 roku mieszkaniec Kijna opowiadał reporterom, co tam wykopał. Trafił na całą kuchnię z piecem chlebowym i wędzarnią oraz na butelki z przedwojennych browarów. Mówił, że wieś spalili Rosjanie w odwecie za Podgaje. Sołtys Sierpowa nie wiedział, czy zrobili to Niemcy, czy Rosjanie. Co zostało ze wsi, opisuje [kronika Sierpowa](https://adamzorib.github.io/sierpowo/#ledyczek3). [111](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
 
 ### Ferie, turniej wsi i dożynki
 
