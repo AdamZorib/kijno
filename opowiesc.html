@@ -40,7 +40,7 @@ h1{font-size:clamp(4rem,11vw,8.4rem);line-height:.98;letter-spacing:-.06em;margi
 .toc h2{font-size:1.9rem;text-align:center;margin-bottom:1.3rem}
 .toc ol{list-style:none;padding:0;max-width:760px;margin:auto;columns:2;column-gap:48px}
 .toc li{break-inside:avoid}.toc a{display:grid;grid-template-columns:3.4rem 1fr;gap:0 .3rem;padding:.5rem 0;border-bottom:1px solid #e4dac4}
-.toc .n{font:700 1.05rem/1.5 var(--serif);color:var(--gold)}.toc .t{font:1.02rem/1.4 var(--text);color:var(--dark)}.toc .w{grid-column:2;font-size:.8rem;color:#7a705c;letter-spacing:.03em}
+.toc .n{font:700 1.05rem/1.5 var(--serif);color:var(--gold)}.toc .t{font:1.02rem/1.4 var(--text);color:var(--dark)}.toc .w{grid-column:2;font-size:.8rem;color:#6a604d;letter-spacing:.03em}
 .toc a:hover .t{color:var(--gold)}
 main{padding-bottom:40px}
 .ch{width:min(90%,700px);margin:auto;padding:clamp(60px,8vw,96px) 0 0}
@@ -55,7 +55,7 @@ main{padding-bottom:40px}
 .ch:not(.epilog)>.chh+p:first-letter{font:700 4.5rem/.8 var(--serif);float:left;padding:.5rem .6rem 0 0;color:var(--dark)}
 .ch em{font-style:italic}
 sup.r{font:700 .66rem/0 DM,Arial,sans-serif;margin-left:2px;letter-spacing:.02em;white-space:nowrap}
-sup.r a{color:#a67138;padding:0 1px}sup.r a:hover{color:var(--dark);text-decoration:underline}
+sup.r a{color:#88551f;padding:0 1px}sup.r a:hover{color:var(--dark);text-decoration:underline}
 p.pull{font:italic 700 clamp(1.5rem,3.2vw,1.95rem)/1.35 var(--serif);color:var(--dark);text-align:center;border-block:1px solid var(--line);padding:1.5rem .5rem;margin:2.4rem 0;letter-spacing:-.02em;hyphens:none}
 blockquote{text-align:center;color:#674821;font:700 clamp(1.7rem,6vw,2.6rem) var(--serif);letter-spacing:.14em;border-block:1px solid var(--line);background:#f4efe2;padding:26px 8px;margin:34px 0}
 blockquote.cytat{font:italic 1.5rem/1.5 var(--text);letter-spacing:0;padding:28px 24px}
@@ -286,4 +286,15 @@ footer{border-top:1px solid var(--line);margin-top:70px;padding:30px 0;color:var
 (function(){var b=document.getElementById('bar');function u(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?h.scrollTop/m*100:0)+'%'}addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u()})();
 </script>
 <script data-goatcounter="https://ziemiaczarne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<!--lektura--><style>.wznow{margin:1.4rem auto 0;font-size:.95rem;line-height:1.5;color:#585649}.wznow a{color:var(--dark,#193e33);font-weight:700;text-decoration:underline;text-underline-offset:4px}.wznow button{border:0;background:none;padding:.35rem .5rem;margin-left:.3rem;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:4px}.beznagrania{margin-top:1rem;font-size:.92rem;color:#585649}@media print{.wznow,.beznagrania{display:none}}</style><script>(function(){var S="kijno",N="Kijno",K='ziemia-czarne.lektura.1',hero=document.querySelector('.hero .meta,.hero .duration'),R=[].slice.call(document.querySelectorAll('main section[id]')).filter(function(s){return s.querySelector('h2')&&!s.parentNode.closest('section')});
+if(!hero||!R.length)return;var W=hero.parentNode;
+if(!document.getElementById('lektor')){var g=document.createElement('p');g.className='beznagrania';g.textContent='Ta opowieść nie ma jeszcze nagrania.';W.appendChild(g)}
+function czytaj(){try{return JSON.parse(localStorage.getItem(K)||'{}')||{}}catch(e){return{}}}
+function zapisz(f){try{var o=czytaj();f(o);localStorage.setItem(K,JSON.stringify(o))}catch(e){}}
+function tytul(s){var n=s.querySelector('.no'),x=n&&!/orn/.test(n.className)?n.textContent.trim()+'. ':'';return x+s.querySelector('h2').textContent.trim()}
+var z=czytaj()[S],stary=z&&R.filter(function(s){return s.id===z.id})[0];
+if(stary){var p=document.createElement('p'),a=document.createElement('a'),b=document.createElement('button');p.className='wznow';a.href='#'+stary.id;a.textContent='Wróć do rozdziału: '+tytul(stary);b.type='button';b.textContent='Zapomnij';b.setAttribute('aria-label','Zapomnij, gdzie skończono czytać');
+b.onclick=function(){zapisz(function(o){delete o[S]});p.remove();var m=document.querySelector('main');m.tabIndex=-1;m.focus({preventScroll:true})};p.appendChild(a);p.appendChild(b);W.appendChild(p)}
+var czeka=false,ost='';function gdzie(){czeka=false;var h=innerHeight*.45,s=R.filter(function(x){var r=x.getBoundingClientRect();return r.top<h&&r.bottom>h})[0];if(s&&s.id!==ost){ost=s.id;zapisz(function(o){o[S]={id:s.id,t:tytul(s),n:N,d:Date.now()}})}}
+addEventListener('scroll',function(){if(!czeka){czeka=true;requestAnimationFrame(gdzie)}},{passive:true})})();</script><!--/lektura-->
 </body></html>
